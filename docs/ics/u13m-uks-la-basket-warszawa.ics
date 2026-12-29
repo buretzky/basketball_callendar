@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233226@wozkosz
+DTSTAMP:20261004T110000Z
+DTSTART:20261004T110000Z
+DTEND:20261004T123000Z
+SUMMARY:uks LA BASKET Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233226/uks-la-bas
+ ket-warszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233228@wozkosz
+DTSTAMP:20261011T090000Z
+DTSTART:20261011T090000Z
+DTEND:20261011T103000Z
+SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - uks LA BASKET Wars
+ zawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233228/uczniowski
+ -klub-sportowy-new-basket-gostynin-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233235@wozkosz
+DTSTAMP:20261107T133000Z
+DTSTART:20261107T133000Z
+DTEND:20261107T150000Z
+SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233235/akademia-k
+ oszykowki-ozarow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233231@wozkosz
+DTSTAMP:20261115T080000Z
+DTSTART:20261115T080000Z
+DTEND:20261115T093000Z
+SUMMARY:uks LA BASKET Warszawa - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233231/uks-la-bas
+ ket-warszawa-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233236@wozkosz
+DTSTAMP:20261122T120000Z
+DTSTART:20261122T120000Z
+DTEND:20261122T133000Z
+SUMMARY:uks LA BASKET Warszawa - Miejski Klub Koszykówki w Górze Kalwar
+ ii
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233236/uks-la-bas
+ ket-warszawa-miejski-klub-koszykowki-w-gorze-kalwarii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233241@wozkosz
+DTSTAMP:20261201T160000Z
+DTSTART:20261201T160000Z
+DTEND:20261201T173000Z
+SUMMARY:SKS Basket Siedlce - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233241/sks-basket
+ -siedlce-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233243@wozkosz
+DTSTAMP:20261213T103000Z
+DTSTART:20261213T103000Z
+DTEND:20261213T120000Z
+SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy New Basket Gost
+ ynin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233243/uks-la-bas
+ ket-warszawa-uczniowski-klub-sportowy-new-basket-gostynin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233246@wozkosz
+DTSTAMP:20270109T130000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T143000Z
+SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233246/polonia-wa
+ rszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233250@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233250/uks-la-bas
+ ket-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233251@wozkosz
+DTSTAMP:20270122T170000Z
+DTSTART:20270122T170000Z
+DTEND:20270122T183000Z
+SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - uks LA BASKET Warsza
+ wa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233251/miejski-kl
+ ub-koszykowki-w-gorze-kalwarii-uks-la-basket-warszawa
+END:VEVENT
+END:VCALENDAR

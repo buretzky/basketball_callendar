@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:AK Legii Warszawa SJ U15K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233538@wozkosz
+DTSTAMP:20261003T130000Z
+DTSTART:20261003T130000Z
+DTEND:20261003T143000Z
+SUMMARY:AK Legii Warszawa SJ - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233538/ak-legii-w
+ arszawa-sj-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233540@wozkosz
+DTSTAMP:20261010T120000Z
+DTSTART:20261010T120000Z
+DTEND:20261010T133000Z
+SUMMARY:Warsaw Basketball Select - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233540/warsaw-bas
+ ketball-select-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233543@wozkosz
+DTSTAMP:20261017T130000Z
+DTSTART:20261017T130000Z
+DTEND:20261017T143000Z
+SUMMARY:AK Legii Warszawa SJ - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233543/ak-legii-w
+ arszawa-sj-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233547@wozkosz
+DTSTAMP:20261024T080000Z
+DTSTART:20261024T080000Z
+DTEND:20261024T093000Z
+SUMMARY:Wawerians Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233547/wawerians-
+ warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233553@wozkosz
+DTSTAMP:20261114T093000Z
+DTSTART:20261114T093000Z
+DTEND:20261114T110000Z
+SUMMARY:KS Trójka Żyrardów - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233553/ks-trojka-
+ zyrardow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233555@wozkosz
+DTSTAMP:20261128T130000Z
+DTSTART:20261128T130000Z
+DTEND:20261128T143000Z
+SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233555/ak-legii-w
+ arszawa-sj-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233558@wozkosz
+DTSTAMP:20261205T090000Z
+DTSTART:20261205T090000Z
+DTEND:20261205T103000Z
+SUMMARY:UKS Huragan Wołomin - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233558/uks-huraga
+ n-wolomin-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233562@wozkosz
+DTSTAMP:20261220T124500Z
+DTSTART:20261220T124500Z
+DTEND:20261220T141500Z
+SUMMARY:AK Legii Warszawa SJ - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233562/ak-legii-w
+ arszawa-sj-wawerians-warszawa
+END:VEVENT
+END:VCALENDAR

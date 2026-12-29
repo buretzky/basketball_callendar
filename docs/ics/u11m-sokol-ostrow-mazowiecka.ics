@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Sokół Ostrów Mazowiecka U11M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239047@wozkosz
+DTSTAMP:20261128T170000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T183000Z
+SUMMARY:Sokół Ostrów Mazowiecka - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239047/sokol-ostr
+ ow-mazowiecka-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239051@wozkosz
+DTSTAMP:20261205T110000Z
+DTSTART:20261205T110000Z
+DTEND:20261205T123000Z
+SUMMARY:uks LA BASKET Warszawa - Sokół Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239051/uks-la-bas
+ ket-warszawa-sokol-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239054@wozkosz
+DTSTAMP:20270109T130000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - A2R Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239054/sokol-ostr
+ ow-mazowiecka-a2r-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239060@wozkosz
+DTSTAMP:20270123T100000Z
+DTSTART:20270123T100000Z
+DTEND:20270123T113000Z
+SUMMARY:GOSiR Dębe Wielkie - Sokół Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239060/gosir-debe
+ -wielkie-sokol-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239061@wozkosz
+DTSTAMP:20270220T100000Z
+DTSTART:20270220T100000Z
+DTEND:20270220T113000Z
+SUMMARY:Sokół Ostrów Mazowiecka - UKS Probasket MOSiR Mińsk Mazowieck
+ i
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239061/sokol-ostr
+ ow-mazowiecka-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239068@wozkosz
+DTSTAMP:20270306T100000Z
+DTSTART:20270306T100000Z
+DTEND:20270306T113000Z
+SUMMARY:Sokół Ostrów Mazowiecka - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239068/sokol-ostr
+ ow-mazowiecka-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239070@wozkosz
+DTSTAMP:20270313T100000Z
+DTSTART:20270313T100000Z
+DTEND:20270313T113000Z
+SUMMARY:GDS Wilki Radzymin - Sokół Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239070/gds-wilki-
+ radzymin-sokol-ostrow-mazowiecka
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Warsaw Basketball Select U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233078@wozkosz
+DTSTAMP:20261004T130000Z
+DTSTART:20261004T130000Z
+DTEND:20261004T143000Z
+SUMMARY:Warsaw Basketball Select - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233078/warsaw-bas
+ ketball-select-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233075@wozkosz
+DTSTAMP:20261011T100000Z
+DTSTART:20261011T100000Z
+DTEND:20261011T113000Z
+SUMMARY:KKS Polonia II Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233075/kks-poloni
+ a-ii-warszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233082@wozkosz
+DTSTAMP:20261018T130000Z
+DTSTART:20261018T130000Z
+DTEND:20261018T143000Z
+SUMMARY:SPEED sport Basketball Academy - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233082/speed-spor
+ t-basketball-academy-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233088@wozkosz
+DTSTAMP:20261108T113000Z
+DTSTART:20261108T113000Z
+DTEND:20261108T130000Z
+SUMMARY:Warsaw Basketball Select - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233088/warsaw-bas
+ ketball-select-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233090@wozkosz
+DTSTAMP:20261115T140000Z
+DTSTART:20261115T140000Z
+DTEND:20261115T153000Z
+SUMMARY:Warsaw Basketball Select - KKS Polonia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233090/warsaw-bas
+ ketball-select-kks-polonia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233093@wozkosz
+DTSTAMP:20261122T173000Z
+DTSTART:20261122T173000Z
+DTEND:20261122T190000Z
+SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233093/kks-redcit
+ y-zyrardow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233097@wozkosz
+DTSTAMP:20261206T154500Z
+DTSTART:20261206T154500Z
+DTEND:20261206T171500Z
+SUMMARY:Warsaw Basketball Select - SPEED sport Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233097/warsaw-bas
+ ketball-select-speed-sport-basketball-academy
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233103@wozkosz
+DTSTAMP:20261220T173000Z
+DTSTART:20261220T173000Z
+DTEND:20261220T190000Z
+SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233103/uks-bialol
+ eka-warszawa-warsaw-basketball-select
+END:VEVENT
+END:VCALENDAR

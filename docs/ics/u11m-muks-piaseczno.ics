@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MUKS Piaseczno U11M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239017@wozkosz
+DTSTAMP:20261126T153000Z
+DTSTART:20261126T153000Z
+DTEND:20261126T170000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239017/kks-redcit
+ y-zyrardow-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239021@wozkosz
+DTSTAMP:20261213T170000Z
+DTSTART:20261213T170000Z
+DTEND:20261213T183000Z
+SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239021/muks-piase
+ czno-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239025@wozkosz
+DTSTAMP:20270109T130000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T143000Z
+SUMMARY:MKS Grójec - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239025/mks-grojec
+ -muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239029@wozkosz
+DTSTAMP:20270124T163000Z
+DTSTART:20270124T163000Z
+DTEND:20270124T180000Z
+SUMMARY:MUKS Piaseczno - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239029/muks-piase
+ czno-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239033@wozkosz
+DTSTAMP:20270221T140000Z
+DTSTART:20270221T140000Z
+DTEND:20270221T153000Z
+SUMMARY:Team Tigers Radom - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239033/team-tiger
+ s-radom-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239037@wozkosz
+DTSTAMP:20270307T163000Z
+DTSTART:20270307T163000Z
+DTEND:20270307T180000Z
+SUMMARY:MUKS Piaseczno - GKK Grodzisk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239037/muks-piase
+ czno-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239041@wozkosz
+DTSTAMP:20270313T111500Z
+DTSTART:20270313T111500Z
+DTEND:20270313T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239041/uks-gim-92
+ -ursynow-warszawa-muks-piaseczno
+END:VEVENT
+END:VCALENDAR

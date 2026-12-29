@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Lajkers U11M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-238929@wozkosz
+DTSTAMP:20261122T090000Z
+DTSTART:20261122T090000Z
+DTEND:20261122T103000Z
+SUMMARY:MUKS Basket Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238929/muks-baske
+ t-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238934@wozkosz
+DTSTAMP:20261128T144500Z
+DTSTART:20261128T144500Z
+DTEND:20261128T161500Z
+SUMMARY:Lajkers - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238934/lajkers-uk
+ s-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238940@wozkosz
+DTSTAMP:20261205T113000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T130000Z
+SUMMARY:Warsaw Basketball Select - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238940/warsaw-bas
+ ketball-select-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238943@wozkosz
+DTSTAMP:20261213T150000Z
+DTSTART:20261213T150000Z
+DTEND:20261213T163000Z
+SUMMARY:Wawerriors Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238943/wawerriors
+ -warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238951@wozkosz
+DTSTAMP:20261220T144500Z
+DTSTART:20261220T144500Z
+DTEND:20261220T161500Z
+SUMMARY:AK Legii Warszawa SJ - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238951/ak-legii-w
+ arszawa-sj-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238961@wozkosz
+DTSTAMP:20270116T144500Z
+DTSTART:20270116T144500Z
+DTEND:20270116T161500Z
+SUMMARY:Lajkers - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238961/lajkers-mk
+ s-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238963@wozkosz
+DTSTAMP:20270124T100000Z
+DTSTART:20270124T100000Z
+DTEND:20270124T113000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238963/akademia-m
+ lodych-dzikow-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238970@wozkosz
+DTSTAMP:20270221T103000Z
+DTSTART:20270221T103000Z
+DTEND:20270221T120000Z
+SUMMARY:Lajkers - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238970/lajkers-mk
+ s-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238974@wozkosz
+DTSTAMP:20270228T113000Z
+DTSTART:20270228T113000Z
+DTEND:20270228T130000Z
+SUMMARY:Lajkers - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238974/lajkers-mu
+ ks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238979@wozkosz
+DTSTAMP:20270313T230000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238979/uks-bialol
+ eka-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238985@wozkosz
+DTSTAMP:20270321T101500Z
+DTSTART:20270321T101500Z
+DTEND:20270321T114500Z
+SUMMARY:Lajkers - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238985/lajkers-wa
+ rsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238988@wozkosz
+DTSTAMP:20270404T150000Z
+DTSTART:20270404T150000Z
+DTEND:20270404T163000Z
+SUMMARY:Lajkers - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238988/lajkers-wa
+ werriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-238996@wozkosz
+DTSTAMP:20270409T220000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:(godzina nieustalona) Lajkers - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238996/lajkers-ak
+ -legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239006@wozkosz
+DTSTAMP:20270425T110000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T123000Z
+SUMMARY:MKS Piotrówka Radom - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239006/mks-piotro
+ wka-radom-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239008@wozkosz
+DTSTAMP:20270507T220000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:(godzina nieustalona) Lajkers - Akademia Młodych Dzików Warszaw
+ a
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239008/lajkers-ak
+ ademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239015@wozkosz
+DTSTAMP:20270525T160000Z
+DTSTART:20270525T160000Z
+DTEND:20270525T173000Z
+SUMMARY:MKS Pruszków - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239015/mks-pruszk
+ ow-lajkers
+END:VEVENT
+END:VCALENDAR

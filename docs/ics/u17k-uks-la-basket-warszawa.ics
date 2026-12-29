@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U17K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233596@wozkosz
+DTSTAMP:20261003T143000Z
+DTSTART:20261003T143000Z
+DTEND:20261003T160000Z
+SUMMARY:UKS Olimpijczyk 2008 Mszczonów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233596/uks-olimpi
+ jczyk-2008-mszczonow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233599@wozkosz
+DTSTAMP:20261011T073000Z
+DTSTART:20261011T073000Z
+DTEND:20261011T090000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233599/uks-la-bas
+ ket-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233602@wozkosz
+DTSTAMP:20261017T103000Z
+DTSTART:20261017T103000Z
+DTEND:20261017T120000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233602/uczniowski
+ -klub-sportowy-4-lomza-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233605@wozkosz
+DTSTAMP:20261028T183000Z
+DTSTART:20261028T183000Z
+DTEND:20261028T200000Z
+SUMMARY:uks LA BASKET Warszawa - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233605/uks-la-bas
+ ket-warszawa-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233608@wozkosz
+DTSTAMP:20261108T140000Z
+DTSTART:20261108T140000Z
+DTEND:20261108T153000Z
+SUMMARY:UKS PWiK Huragan Wołomin - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233608/uks-pwik-h
+ uragan-wolomin-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233611@wozkosz
+DTSTAMP:20261115T090000Z
+DTSTART:20261115T090000Z
+DTEND:20261115T103000Z
+SUMMARY:uks LA BASKET Warszawa - UKS Olimpijczyk 2008 Mszczonów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233611/uks-la-bas
+ ket-warszawa-uks-olimpijczyk-2008-mszczonow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233614@wozkosz
+DTSTAMP:20261122T090000Z
+DTSTART:20261122T090000Z
+DTEND:20261122T103000Z
+SUMMARY:MKS Pruszków - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233614/mks-pruszk
+ ow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233617@wozkosz
+DTSTAMP:20261129T083000Z
+DTSTART:20261129T083000Z
+DTEND:20261129T100000Z
+SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233617/uks-la-bas
+ ket-warszawa-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233620@wozkosz
+DTSTAMP:20261212T191500Z
+DTSTART:20261212T191500Z
+DTEND:20261212T204500Z
+SUMMARY:SKK Polonia Warszawa U16 - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233620/skk-poloni
+ a-warszawa-u16-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233623@wozkosz
+DTSTAMP:20261220T080000Z
+DTSTART:20261220T080000Z
+DTEND:20261220T093000Z
+SUMMARY:uks LA BASKET Warszawa - UKS PWiK Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233623/uks-la-bas
+ ket-warszawa-uks-pwik-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240567@wozkosz
+DTSTAMP:20270110T110000Z
+DTSTART:20270110T110000Z
+DTEND:20270110T123000Z
+SUMMARY:uks LA BASKET Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240567/uks-la-bas
+ ket-warszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240572@wozkosz
+DTSTAMP:20270124T110000Z
+DTSTART:20270124T110000Z
+DTEND:20270124T123000Z
+SUMMARY:uks LA BASKET Warszawa - Młodzieżowy Klub Sportowy \,\, Batory 
+ 18"
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240572/uks-la-bas
+ ket-warszawa-mlodziezowy-klub-sportowy-batory-18
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240573@wozkosz
+DTSTAMP:20270219T163000Z
+DTSTART:20270219T163000Z
+DTEND:20270219T180000Z
+SUMMARY:SKS Basket Siedlce - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240573/sks-basket
+ -siedlce-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240578@wozkosz
+DTSTAMP:20270307T100000Z
+DTSTART:20270307T100000Z
+DTEND:20270307T113000Z
+SUMMARY:Młodzieżowy Klub Sportowy \,\, Batory 18" - uks LA BASKET Warsz
+ awa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240578/mlodziezow
+ y-klub-sportowy-batory-18-uks-la-basket-warszawa
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MUKS Pivot Piastów U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233256@wozkosz
+DTSTAMP:20261001T163000Z
+DTSTART:20261001T163000Z
+DTEND:20261001T180000Z
+SUMMARY:MUKS Pivot Piastów - UKS Olimpijczyk 2008 Mszczonów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233256/muks-pivot
+ -piastow-uks-olimpijczyk-2008-mszczonow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233258@wozkosz
+DTSTAMP:20261028T180000Z
+DTSTART:20261028T180000Z
+DTEND:20261028T193000Z
+SUMMARY:Klub Sportowy Raszyn - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233258/klub-sport
+ owy-raszyn-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233261@wozkosz
+DTSTAMP:20261029T171500Z
+DTSTART:20261029T171500Z
+DTEND:20261029T184500Z
+SUMMARY:MUKS Pivot Piastów - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233261/muks-pivot
+ -piastow-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233266@wozkosz
+DTSTAMP:20261119T173000Z
+DTSTART:20261119T173000Z
+DTEND:20261119T190000Z
+SUMMARY:MUKS Pivot Piastów - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233266/muks-pivot
+ -piastow-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233271@wozkosz
+DTSTAMP:20261129T150000Z
+DTSTART:20261129T150000Z
+DTEND:20261129T163000Z
+SUMMARY:UKS Olimpijczyk 2008 Mszczonów - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233271/uks-olimpi
+ jczyk-2008-mszczonow-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233273@wozkosz
+DTSTAMP:20261210T173000Z
+DTSTART:20261210T173000Z
+DTEND:20261210T190000Z
+SUMMARY:MUKS Pivot Piastów - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233273/muks-pivot
+ -piastow-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233276@wozkosz
+DTSTAMP:20270110T093000Z
+DTSTART:20270110T093000Z
+DTEND:20270110T110000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233276/kks-redcit
+ y-zyrardow-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233281@wozkosz
+DTSTAMP:20270124T130000Z
+DTSTART:20270124T130000Z
+DTEND:20270124T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233281/akademia-m
+ lodych-dzikow-warszawa-orange-muks-pivot-piastow
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236109@wozkosz
+DTSTAMP:20261017T090000Z
+DTSTART:20261017T090000Z
+DTEND:20261017T103000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236109/akademia-k
+ oszykowki-warriors-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236116@wozkosz
+DTSTAMP:20261107T090000Z
+DTSTART:20261107T090000Z
+DTEND:20261107T103000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236116/uks-la-bas
+ ket-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236120@wozkosz
+DTSTAMP:20261120T153000Z
+DTSTART:20261120T153000Z
+DTEND:20261120T170000Z
+SUMMARY:Akademia Sportu Trójka Legionowo - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236120/akademia-s
+ portu-trojka-legionowo-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236131@wozkosz
+DTSTAMP:20261210T163000Z
+DTSTART:20261210T163000Z
+DTEND:20261210T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236131/klub-sport
+ owy-greens-slupno-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236125@wozkosz
+DTSTAMP:20261212T090000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T103000Z
+SUMMARY:uks LA BASKET Warszawa - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236125/uks-la-bas
+ ket-warszawa-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236134@wozkosz
+DTSTAMP:20261219T090000Z
+DTSTART:20261219T090000Z
+DTEND:20261219T103000Z
+SUMMARY:uks LA BASKET Warszawa - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236134/uks-la-bas
+ ket-warszawa-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236142@wozkosz
+DTSTAMP:20270110T150000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T163000Z
+SUMMARY:UKS MKK Siedlce - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236142/uks-mkk-si
+ edlce-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236143@wozkosz
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236143/akademia-k
+ oszykowki-ozarow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236152@wozkosz
+DTSTAMP:20270123T090000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:uks LA BASKET Warszawa - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236152/uks-la-bas
+ ket-warszawa-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236154@wozkosz
+DTSTAMP:20270220T090000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T103000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236154/uks-la-bas
+ ket-warszawa-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236161@wozkosz
+DTSTAMP:20270227T093000Z
+DTSTART:20270227T093000Z
+DTEND:20270227T110000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236161/akademia-m
+ lodych-dzikow-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236165@wozkosz
+DTSTAMP:20270313T090000Z
+DTSTART:20270313T090000Z
+DTEND:20270313T103000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Sportu Trójka Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236165/uks-la-bas
+ ket-warszawa-akademia-sportu-trojka-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236170@wozkosz
+DTSTAMP:20270317T153000Z
+DTSTART:20270317T153000Z
+DTEND:20270317T170000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236170/gkk-grodzi
+ sk-mazowiecki-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236176@wozkosz
+DTSTAMP:20270410T080000Z
+DTSTART:20270410T080000Z
+DTEND:20270410T093000Z
+SUMMARY:uks LA BASKET Warszawa - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236176/uks-la-bas
+ ket-warszawa-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236179@wozkosz
+DTSTAMP:20270422T220000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - uks LA BASKET Wa
+ rszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236179/sp-65-wars
+ zawa-zoliborz-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236187@wozkosz
+DTSTAMP:20270508T080000Z
+DTSTART:20270508T080000Z
+DTEND:20270508T093000Z
+SUMMARY:uks LA BASKET Warszawa - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236187/uks-la-bas
+ ket-warszawa-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236188@wozkosz
+DTSTAMP:20270515T080000Z
+DTSTART:20270515T080000Z
+DTEND:20270515T093000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236188/uks-la-bas
+ ket-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236197@wozkosz
+DTSTAMP:20270523T140000Z
+DTSTART:20270523T140000Z
+DTEND:20270523T153000Z
+SUMMARY:AK KUSY Łomianki - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236197/ak-kusy-lo
+ mianki-uks-la-basket-warszawa
+END:VEVENT
+END:VCALENDAR

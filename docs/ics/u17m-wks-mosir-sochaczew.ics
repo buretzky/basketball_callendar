@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:WKS MOSiR Sochaczew U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233105@wozkosz
+DTSTAMP:20260927T080000Z
+DTSTART:20260927T080000Z
+DTEND:20260927T093000Z
+SUMMARY:Warsaw Basketball Elite - WKS MOSiR Sochaczew
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233105/warsaw-bas
+ ketball-elite-wks-mosir-sochaczew
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233108@wozkosz
+DTSTAMP:20261004T160000Z
+DTSTART:20261004T160000Z
+DTEND:20261004T173000Z
+SUMMARY:WKS MOSiR Sochaczew - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233108/wks-mosir-
+ sochaczew-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233112@wozkosz
+DTSTAMP:20261018T170000Z
+DTSTART:20261018T170000Z
+DTEND:20261018T183000Z
+SUMMARY:WKS MOSiR Sochaczew - GDS Wilki Radzymin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233112/wks-mosir-
+ sochaczew-gds-wilki-radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233118@wozkosz
+DTSTAMP:20261108T184500Z
+DTSTART:20261108T184500Z
+DTEND:20261108T201500Z
+SUMMARY:WKS MOSiR Sochaczew - Akademia Koszykówki Ożarów II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233118/wks-mosir-
+ sochaczew-akademia-koszykowki-ozarow-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233120@wozkosz
+DTSTAMP:20261115T184500Z
+DTSTART:20261115T184500Z
+DTEND:20261115T201500Z
+SUMMARY:WKS MOSiR Sochaczew - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233120/wks-mosir-
+ sochaczew-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233123@wozkosz
+DTSTAMP:20261128T090000Z
+DTSTART:20261128T090000Z
+DTEND:20261128T103000Z
+SUMMARY:Wisła Płock Basketball - WKS MOSiR Sochaczew
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233123/wisla-ploc
+ k-basketball-wks-mosir-sochaczew
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233127@wozkosz
+DTSTAMP:20261205T174500Z
+DTSTART:20261205T174500Z
+DTEND:20261205T191500Z
+SUMMARY:GDS Wilki Radzymin - WKS MOSiR Sochaczew
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233127/gds-wilki-
+ radzymin-wks-mosir-sochaczew
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233133@wozkosz
+DTSTAMP:20261219T113000Z
+DTSTART:20261219T113000Z
+DTEND:20261219T130000Z
+SUMMARY:Akademia Koszykówki Ożarów II - WKS MOSiR Sochaczew
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233133/akademia-k
+ oszykowki-ozarow-ii-wks-mosir-sochaczew
+END:VEVENT
+END:VCALENDAR

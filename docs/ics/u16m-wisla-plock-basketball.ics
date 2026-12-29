@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wisła Płock Basketball U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235022@wozkosz
+DTSTAMP:20261008T140000Z
+DTSTART:20261008T140000Z
+DTEND:20261008T153000Z
+SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235022/uks-olimpi
+ jczyk-2008-mszczonow-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235018@wozkosz
+DTSTAMP:20261011T093000Z
+DTSTART:20261011T093000Z
+DTEND:20261011T110000Z
+SUMMARY:Lajkers - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235018/lajkers-wi
+ sla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235025@wozkosz
+DTSTAMP:20261018T140000Z
+DTSTART:20261018T140000Z
+DTEND:20261018T153000Z
+SUMMARY:Wisła Płock Basketball - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235025/wisla-ploc
+ k-basketball-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235031@wozkosz
+DTSTAMP:20261024T100000Z
+DTSTART:20261024T100000Z
+DTEND:20261024T113000Z
+SUMMARY:Polonia Warszawa - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235031/polonia-wa
+ rszawa-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235046@wozkosz
+DTSTAMP:20261128T110000Z
+DTSTART:20261128T110000Z
+DTEND:20261128T123000Z
+SUMMARY:Wisła Płock Basketball - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235046/wisla-ploc
+ k-basketball-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235039@wozkosz
+DTSTAMP:20261128T133000Z
+DTSTART:20261128T133000Z
+DTEND:20261128T150000Z
+SUMMARY:Wisła Płock Basketball - Legia Basket Schools
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235039/wisla-ploc
+ k-basketball-legia-basket-schools
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235050@wozkosz
+DTSTAMP:20261205T100000Z
+DTSTART:20261205T100000Z
+DTEND:20261205T113000Z
+SUMMARY:Wisła Płock Basketball - UKS Olimpijczyk 2008 Mszczonów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235050/wisla-ploc
+ k-basketball-uks-olimpijczyk-2008-mszczonow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235041@wozkosz
+DTSTAMP:20261207T182500Z
+DTSTART:20261207T182500Z
+DTEND:20261207T195500Z
+SUMMARY:UKS La Basket Warszawa - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235041/uks-la-bas
+ ket-warszawa-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235053@wozkosz
+DTSTAMP:20261209T184000Z
+DTSTART:20261209T184000Z
+DTEND:20261209T201000Z
+SUMMARY:MUKS Basket Warszawa - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235053/muks-baske
+ t-warszawa-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235059@wozkosz
+DTSTAMP:20270114T190000Z
+DTSTART:20270114T190000Z
+DTEND:20270114T203000Z
+SUMMARY:Wisła Płock Basketball - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235059/wisla-ploc
+ k-basketball-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235067@wozkosz
+DTSTAMP:20270116T140000Z
+DTSTART:20270116T140000Z
+DTEND:20270116T153000Z
+SUMMARY:Legia Basket Schools - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235067/legia-bask
+ et-schools-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235069@wozkosz
+DTSTAMP:20270123T100000Z
+DTSTART:20270123T100000Z
+DTEND:20270123T113000Z
+SUMMARY:Wisła Płock Basketball - UKS La Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235069/wisla-ploc
+ k-basketball-uks-la-basket-warszawa
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wisła Płock Basketball U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234231@wozkosz
+DTSTAMP:20261001T170000Z
+DTSTART:20261001T170000Z
+DTEND:20261001T183000Z
+SUMMARY:Wisła Płock Basketball - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234231/wisla-ploc
+ k-basketball-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234233@wozkosz
+DTSTAMP:20261004T110000Z
+DTSTART:20261004T110000Z
+DTEND:20261004T123000Z
+SUMMARY:Warsaw Basketball Select - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234233/warsaw-bas
+ ketball-select-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234236@wozkosz
+DTSTAMP:20261018T100000Z
+DTSTART:20261018T100000Z
+DTEND:20261018T113000Z
+SUMMARY:Wisła Płock Basketball - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234236/wisla-ploc
+ k-basketball-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234241@wozkosz
+DTSTAMP:20261107T110000Z
+DTSTART:20261107T110000Z
+DTEND:20261107T123000Z
+SUMMARY:Wisła Płock Basketball - Wawerriors Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234241/wisla-ploc
+ k-basketball-wawerriors-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234246@wozkosz
+DTSTAMP:20261114T111500Z
+DTSTART:20261114T111500Z
+DTEND:20261114T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234246/uks-gim-92
+ -ursynow-warszawa-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234248@wozkosz
+DTSTAMP:20261128T170000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T183000Z
+SUMMARY:Wisła Płock Basketball - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234248/wisla-ploc
+ k-basketball-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234251@wozkosz
+DTSTAMP:20261206T100000Z
+DTSTART:20261206T100000Z
+DTEND:20261206T113000Z
+SUMMARY:KKS RedCity Żyrardów - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234251/kks-redcit
+ y-zyrardow-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234256@wozkosz
+DTSTAMP:20261219T120000Z
+DTSTART:20261219T120000Z
+DTEND:20261219T133000Z
+SUMMARY:Wawerriors Warszawa II - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234256/wawerriors
+ -warszawa-ii-wisla-plock-basketball
+END:VEVENT
+END:VCALENDAR

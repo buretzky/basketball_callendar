@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U11M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239046@wozkosz
+DTSTAMP:20261129T113000Z
+DTSTART:20261129T113000Z
+DTEND:20261129T130000Z
+SUMMARY:GOSiR Dębe Wielkie - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239046/gosir-debe
+ -wielkie-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239051@wozkosz
+DTSTAMP:20261205T110000Z
+DTSTART:20261205T110000Z
+DTEND:20261205T123000Z
+SUMMARY:uks LA BASKET Warszawa - Sokół Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239051/uks-la-bas
+ ket-warszawa-sokol-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239058@wozkosz
+DTSTAMP:20270123T090000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:uks LA BASKET Warszawa - GDS Wilki Radzymin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239058/uks-la-bas
+ ket-warszawa-gds-wilki-radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239055@wozkosz
+DTSTAMP:20270124T120000Z
+DTSTART:20270124T120000Z
+DTEND:20270124T133000Z
+SUMMARY:AZS UW-MBA Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239055/azs-uw-mba
+ -warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239064@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239064/polonia-wa
+ rszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239065@wozkosz
+DTSTAMP:20270307T090000Z
+DTSTART:20270307T090000Z
+DTEND:20270307T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239065/uks-probas
+ ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239072@wozkosz
+DTSTAMP:20270313T090000Z
+DTSTART:20270313T090000Z
+DTEND:20270313T103000Z
+SUMMARY:uks LA BASKET Warszawa - A2R Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239072/uks-la-bas
+ ket-warszawa-a2r-warszawa
+END:VEVENT
+END:VCALENDAR

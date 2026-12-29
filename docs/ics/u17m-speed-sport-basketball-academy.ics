@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:SPEED sport Basketball Academy U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233076@wozkosz
+DTSTAMP:20261011T160000Z
+DTSTART:20261011T160000Z
+DTEND:20261011T173000Z
+SUMMARY:KKS RedCity Żyrardów - SPEED sport Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233076/kks-redcit
+ y-zyrardow-speed-sport-basketball-academy
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233082@wozkosz
+DTSTAMP:20261018T130000Z
+DTSTART:20261018T130000Z
+DTEND:20261018T143000Z
+SUMMARY:SPEED sport Basketball Academy - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233082/speed-spor
+ t-basketball-academy-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233084@wozkosz
+DTSTAMP:20261025T140000Z
+DTSTART:20261025T140000Z
+DTEND:20261025T153000Z
+SUMMARY:SPEED sport Basketball Academy - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233084/speed-spor
+ t-basketball-academy-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233087@wozkosz
+DTSTAMP:20261107T140000Z
+DTSTART:20261107T140000Z
+DTEND:20261107T153000Z
+SUMMARY:SPEED sport Basketball Academy - KKS Polonia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233087/speed-spor
+ t-basketball-academy-kks-polonia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233091@wozkosz
+DTSTAMP:20261128T140000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T153000Z
+SUMMARY:SPEED sport Basketball Academy - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233091/speed-spor
+ t-basketball-academy-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233097@wozkosz
+DTSTAMP:20261206T154500Z
+DTSTART:20261206T154500Z
+DTEND:20261206T171500Z
+SUMMARY:Warsaw Basketball Select - SPEED sport Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233097/warsaw-bas
+ ketball-select-speed-sport-basketball-academy
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233099@wozkosz
+DTSTAMP:20261213T112000Z
+DTSTART:20261213T112000Z
+DTEND:20261213T125000Z
+SUMMARY:UKS Białołęka Warszawa - SPEED sport Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233099/uks-bialol
+ eka-warszawa-speed-sport-basketball-academy
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233102@wozkosz
+DTSTAMP:20261219T150000Z
+DTSTART:20261219T150000Z
+DTEND:20261219T163000Z
+SUMMARY:KKS Polonia II Warszawa - SPEED sport Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233102/kks-poloni
+ a-ii-warszawa-speed-sport-basketball-academy
+END:VEVENT
+END:VCALENDAR

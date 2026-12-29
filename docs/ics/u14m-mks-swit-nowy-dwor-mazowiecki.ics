@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MKS Świt Nowy Dwór Mazowiecki U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236023@wozkosz
+DTSTAMP:20261013T170000Z
+DTSTART:20261013T170000Z
+DTEND:20261013T183000Z
+SUMMARY:GKK Grodzisk Mazowiecki - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236023/gkk-grodzi
+ sk-mazowiecki-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236031@wozkosz
+DTSTAMP:20261108T151500Z
+DTSTART:20261108T151500Z
+DTEND:20261108T164500Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - MKS Świt Nowy Dwór Maz
+ owiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236031/akademia-k
+ oszykowki-warriors-warszawa-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236030@wozkosz
+DTSTAMP:20261114T150000Z
+DTSTART:20261114T150000Z
+DTEND:20261114T163000Z
+SUMMARY:Legia Basket Schools - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236030/legia-bask
+ et-schools-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236038@wozkosz
+DTSTAMP:20261128T133000Z
+DTSTART:20261128T133000Z
+DTEND:20261128T150000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - GKK Grodzisk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236038/mks-swit-n
+ owy-dwor-mazowiecki-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236041@wozkosz
+DTSTAMP:20261129T170000Z
+DTSTART:20261129T170000Z
+DTEND:20261129T183000Z
+SUMMARY:KS Legion Legionowo - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236041/ks-legion-
+ legionowo-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236026@wozkosz
+DTSTAMP:20261205T143000Z
+DTSTART:20261205T143000Z
+DTEND:20261205T160000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236026/mks-swit-n
+ owy-dwor-mazowiecki-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236045@wozkosz
+DTSTAMP:20261212T170000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T183000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Legia Basket Schools
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236045/mks-swit-n
+ owy-dwor-mazowiecki-legia-basket-schools
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236046@wozkosz
+DTSTAMP:20261219T173000Z
+DTSTART:20261219T173000Z
+DTEND:20261219T190000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Akademia Koszykówki Warriors W
+ arszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236046/mks-swit-n
+ owy-dwor-mazowiecki-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+END:VCALENDAR

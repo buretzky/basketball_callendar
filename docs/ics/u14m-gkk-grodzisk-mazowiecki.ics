@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:GKK Grodzisk Mazowiecki U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236023@wozkosz
+DTSTAMP:20261013T170000Z
+DTSTART:20261013T170000Z
+DTEND:20261013T183000Z
+SUMMARY:GKK Grodzisk Mazowiecki - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236023/gkk-grodzi
+ sk-mazowiecki-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236028@wozkosz
+DTSTAMP:20261027T171500Z
+DTSTART:20261027T171500Z
+DTEND:20261027T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236028/gkk-grodzi
+ sk-mazowiecki-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236033@wozkosz
+DTSTAMP:20261110T171500Z
+DTSTART:20261110T171500Z
+DTEND:20261110T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236033/gkk-grodzi
+ sk-mazowiecki-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236035@wozkosz
+DTSTAMP:20261115T180000Z
+DTSTART:20261115T180000Z
+DTEND:20261115T193000Z
+SUMMARY:Legia Basket Schools - GKK Grodzisk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236035/legia-bask
+ et-schools-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236038@wozkosz
+DTSTAMP:20261128T133000Z
+DTSTART:20261128T133000Z
+DTEND:20261128T150000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - GKK Grodzisk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236038/mks-swit-n
+ owy-dwor-mazowiecki-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236043@wozkosz
+DTSTAMP:20261206T151500Z
+DTSTART:20261206T151500Z
+DTEND:20261206T164500Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - GKK Grodzisk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236043/akademia-k
+ oszykowki-warriors-warszawa-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236048@wozkosz
+DTSTAMP:20261215T180000Z
+DTSTART:20261215T180000Z
+DTEND:20261215T193000Z
+SUMMARY:KS Legion Legionowo - GKK Grodzisk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236048/ks-legion-
+ legionowo-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236050@wozkosz
+DTSTAMP:20261222T171500Z
+DTSTART:20261222T171500Z
+DTEND:20261222T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - Legia Basket Schools
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236050/gkk-grodzi
+ sk-mazowiecki-legia-basket-schools
+END:VEVENT
+END:VCALENDAR

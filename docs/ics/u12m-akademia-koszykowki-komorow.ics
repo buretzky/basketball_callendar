@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Koszykówki Komorów U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225905@wozkosz
+DTSTAMP:20260926T080000Z
+DTSTART:20260926T080000Z
+DTEND:20260926T093000Z
+SUMMARY:MUKS Piaseczno - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225905/muks-piase
+ czno-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225907@wozkosz
+DTSTAMP:20260926T123000Z
+DTSTART:20260926T123000Z
+DTEND:20260926T140000Z
+SUMMARY:Akademia Koszykówki Komorów - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225907/akademia-k
+ oszykowki-komorow-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225909@wozkosz
+DTSTAMP:20260927T080000Z
+DTSTART:20260927T080000Z
+DTEND:20260927T093000Z
+SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225909/mks-pruszk
+ ow-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236463@wozkosz
+DTSTAMP:20261017T070000Z
+DTSTART:20261017T070000Z
+DTEND:20261017T083000Z
+SUMMARY:Polonia Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236463/polonia-wa
+ rszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236468@wozkosz
+DTSTAMP:20261024T070000Z
+DTSTART:20261024T070000Z
+DTEND:20261024T083000Z
+SUMMARY:Akademia Koszykówki Komorów - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236468/akademia-k
+ oszykowki-komorow-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236474@wozkosz
+DTSTAMP:20261114T170000Z
+DTSTART:20261114T170000Z
+DTEND:20261114T183000Z
+SUMMARY:Warsaw Basketball Select - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236474/warsaw-bas
+ ketball-select-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236477@wozkosz
+DTSTAMP:20261121T083000Z
+DTSTART:20261121T083000Z
+DTEND:20261121T100000Z
+SUMMARY:Akademia Koszykówki Komorów - Akademia Młodych Dzików Warszaw
+ a
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236477/akademia-k
+ oszykowki-komorow-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236485@wozkosz
+DTSTAMP:20261122T093000Z
+DTSTART:20261122T093000Z
+DTEND:20261122T110000Z
+SUMMARY:Lajkers - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236485/lajkers-ak
+ ademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236486@wozkosz
+DTSTAMP:20261206T160000Z
+DTSTART:20261206T160000Z
+DTEND:20261206T173000Z
+SUMMARY:MKS Piotrówka Radom - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236486/mks-piotro
+ wka-radom-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236495@wozkosz
+DTSTAMP:20261223T083000Z
+DTSTART:20261223T083000Z
+DTEND:20261223T100000Z
+SUMMARY:Akademia Koszykówki Komorów - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236495/akademia-k
+ oszykowki-komorow-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236497@wozkosz
+DTSTAMP:20270109T110000Z
+DTSTART:20270109T110000Z
+DTEND:20270109T123000Z
+SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236497/muks-baske
+ t-warszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236504@wozkosz
+DTSTAMP:20270116T083000Z
+DTSTART:20270116T083000Z
+DTEND:20270116T100000Z
+SUMMARY:Akademia Koszykówki Komorów - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236504/akademia-k
+ oszykowki-komorow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236508@wozkosz
+DTSTAMP:20270123T083000Z
+DTSTART:20270123T083000Z
+DTEND:20270123T100000Z
+SUMMARY:Akademia Koszykówki Komorów - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236508/akademia-k
+ oszykowki-komorow-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236513@wozkosz
+DTSTAMP:20270218T160000Z
+DTSTART:20270218T160000Z
+DTEND:20270218T173000Z
+SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236513/kks-redcit
+ y-zyrardow-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236519@wozkosz
+DTSTAMP:20270227T083000Z
+DTSTART:20270227T083000Z
+DTEND:20270227T100000Z
+SUMMARY:Akademia Koszykówki Komorów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236519/akademia-k
+ oszykowki-komorow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236522@wozkosz
+DTSTAMP:20270314T090000Z
+DTSTART:20270314T090000Z
+DTEND:20270314T103000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Komoró
+ w
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236522/akademia-m
+ lodych-dzikow-warszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236530@wozkosz
+DTSTAMP:20270320T083000Z
+DTSTART:20270320T083000Z
+DTEND:20270320T100000Z
+SUMMARY:Akademia Koszykówki Komorów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236530/akademia-k
+ oszykowki-komorow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236531@wozkosz
+DTSTAMP:20270403T073000Z
+DTSTART:20270403T073000Z
+DTEND:20270403T090000Z
+SUMMARY:Akademia Koszykówki Komorów - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236531/akademia-k
+ oszykowki-komorow-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236540@wozkosz
+DTSTAMP:20270414T163000Z
+DTSTART:20270414T163000Z
+DTEND:20270414T180000Z
+SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236540/mks-pruszk
+ ow-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236542@wozkosz
+DTSTAMP:20270508T073000Z
+DTSTART:20270508T073000Z
+DTEND:20270508T090000Z
+SUMMARY:Akademia Koszykówki Komorów - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236542/akademia-k
+ oszykowki-komorow-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236549@wozkosz
+DTSTAMP:20270522T103000Z
+DTSTART:20270522T103000Z
+DTEND:20270522T120000Z
+SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236549/ak-legii-w
+ arszawa-sj-akademia-koszykowki-komorow
+END:VEVENT
+END:VCALENDAR

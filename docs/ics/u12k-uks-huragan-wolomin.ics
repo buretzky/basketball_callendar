@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Huragan Wołomin U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236054@wozkosz
+DTSTAMP:20261017T110000Z
+DTSTART:20261017T110000Z
+DTEND:20261017T123000Z
+SUMMARY:UKS Huragan Wołomin - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236054/uks-huraga
+ n-wolomin-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236063@wozkosz
+DTSTAMP:20261122T093000Z
+DTSTART:20261122T093000Z
+DTEND:20261122T110000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236063/mpkk-sokol
+ ow-s-a-sokolow-podlaski-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236057@wozkosz
+DTSTAMP:20261128T090000Z
+DTSTART:20261128T090000Z
+DTEND:20261128T103000Z
+SUMMARY:UKS Huragan Wołomin - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236057/uks-huraga
+ n-wolomin-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236073@wozkosz
+DTSTAMP:20270108T090000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T103000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236073/uczniowski
+ -klub-sportowy-4-lomza-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236071@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:UKS Huragan Wołomin - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236071/uks-huraga
+ n-wolomin-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236078@wozkosz
+DTSTAMP:20270123T090000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:UKS Huragan Wołomin - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236078/uks-huraga
+ n-wolomin-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236082@wozkosz
+DTSTAMP:20270220T090000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T103000Z
+SUMMARY:MUKS Piaseczno - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236082/muks-piase
+ czno-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236085@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - UKS Huragan Woł
+ omin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236085/warsaw-bas
+ ketball-select-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236091@wozkosz
+DTSTAMP:20270313T090000Z
+DTSTART:20270313T090000Z
+DTEND:20270313T103000Z
+SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236091/uks-huraga
+ n-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236099@wozkosz
+DTSTAMP:20270422T143000Z
+DTSTART:20270422T143000Z
+DTEND:20270422T160000Z
+SUMMARY:MUKS Pivot Piastów - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236099/muks-pivot
+ -piastow-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236101@wozkosz
+DTSTAMP:20270508T080000Z
+DTSTART:20270508T080000Z
+DTEND:20270508T093000Z
+SUMMARY:UKS Huragan Wołomin - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236101/uks-huraga
+ n-wolomin-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236106@wozkosz
+DTSTAMP:20270520T150000Z
+DTSTART:20270520T150000Z
+DTEND:20270520T163000Z
+SUMMARY:KS Trójka Żyrardów - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236106/ks-trojka-
+ zyrardow-uks-huragan-wolomin
+END:VEVENT
+END:VCALENDAR

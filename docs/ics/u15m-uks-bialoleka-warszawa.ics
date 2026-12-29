@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Białołęka Warszawa U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-226352@wozkosz
+DTSTAMP:20260911T161500Z
+DTSTART:20260911T161500Z
+DTEND:20260911T174500Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - UKS Białołęka
+  Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/226352/carglass-a
+ kademia-koszykowki-hydrotruck-radom-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-226355@wozkosz
+DTSTAMP:20260912T141500Z
+DTSTART:20260912T141500Z
+DTEND:20260912T154500Z
+SUMMARY:UKS Białołęka Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/226355/uks-bialol
+ eka-warszawa-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-226356@wozkosz
+DTSTAMP:20260913T180000Z
+DTSTART:20260913T180000Z
+DTEND:20260913T193000Z
+SUMMARY:Akademia Koszykówki Komorów - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/226356/akademia-k
+ oszykowki-komorow-uks-bialoleka-warszawa
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MUKS Piaseczno U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236054@wozkosz
+DTSTAMP:20261017T110000Z
+DTSTART:20261017T110000Z
+DTEND:20261017T123000Z
+SUMMARY:UKS Huragan Wołomin - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236054/uks-huraga
+ n-wolomin-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236058@wozkosz
+DTSTAMP:20261105T153000Z
+DTSTART:20261105T153000Z
+DTEND:20261105T170000Z
+SUMMARY:MUKS Pivot Piastów - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236058/muks-pivot
+ -piastow-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236061@wozkosz
+DTSTAMP:20261130T160000Z
+DTSTART:20261130T160000Z
+DTEND:20261130T173000Z
+SUMMARY:MUKS Piaseczno - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236061/muks-piase
+ czno-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236067@wozkosz
+DTSTAMP:20261217T160000Z
+DTSTART:20261217T160000Z
+DTEND:20261217T173000Z
+SUMMARY:KS Trójka Żyrardów - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236067/ks-trojka-
+ zyrardow-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236075@wozkosz
+DTSTAMP:20270110T150000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T163000Z
+SUMMARY:MUKS Piaseczno - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236075/muks-piase
+ czno-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236077@wozkosz
+DTSTAMP:20270124T093000Z
+DTSTART:20270124T093000Z
+DTEND:20270124T110000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236077/mpkk-sokol
+ ow-s-a-sokolow-podlaski-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236082@wozkosz
+DTSTAMP:20270220T090000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T103000Z
+SUMMARY:MUKS Piaseczno - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236082/muks-piase
+ czno-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236086@wozkosz
+DTSTAMP:20270307T150000Z
+DTSTART:20270307T150000Z
+DTEND:20270307T163000Z
+SUMMARY:MUKS Piaseczno - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236086/muks-piase
+ czno-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236089@wozkosz
+DTSTAMP:20270312T090000Z
+DTSTART:20270312T090000Z
+DTEND:20270312T103000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236089/uczniowski
+ -klub-sportowy-4-lomza-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236095@wozkosz
+DTSTAMP:20270411T140000Z
+DTSTART:20270411T140000Z
+DTEND:20270411T153000Z
+SUMMARY:MUKS Piaseczno - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236095/muks-piase
+ czno-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236103@wozkosz
+DTSTAMP:20270507T220000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236103/warsaw-bas
+ ketball-select-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236105@wozkosz
+DTSTAMP:20270523T140000Z
+DTSTART:20270523T140000Z
+DTEND:20270523T153000Z
+SUMMARY:MUKS Piaseczno - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236105/muks-piase
+ czno-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+END:VCALENDAR

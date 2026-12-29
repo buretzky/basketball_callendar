@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:AZS UW-MBA Warszawa U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225929@wozkosz
+DTSTAMP:20260918T180000Z
+DTSTART:20260918T180000Z
+DTEND:20260918T193000Z
+SUMMARY:AZS UW-MBA Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225929/azs-uw-mba
+ -warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225931@wozkosz
+DTSTAMP:20260919T093000Z
+DTSTART:20260919T093000Z
+DTEND:20260919T110000Z
+SUMMARY:AZS UW-MBA Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225931/azs-uw-mba
+ -warszawa-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225934@wozkosz
+DTSTAMP:20260920T154500Z
+DTSTART:20260920T154500Z
+DTEND:20260920T171500Z
+SUMMARY:Akademia Koszykówki Komorów - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225934/akademia-k
+ oszykowki-komorow-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235875@wozkosz
+DTSTAMP:20261011T102000Z
+DTSTART:20261011T102000Z
+DTEND:20261011T115000Z
+SUMMARY:UKS Białołęka Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235875/uks-bialol
+ eka-warszawa-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235887@wozkosz
+DTSTAMP:20261106T173000Z
+DTSTART:20261106T173000Z
+DTEND:20261106T190000Z
+SUMMARY:KKS RedCity Żyrardów - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235887/kks-redcit
+ y-zyrardow-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235886@wozkosz
+DTSTAMP:20261107T150000Z
+DTSTART:20261107T150000Z
+DTEND:20261107T163000Z
+SUMMARY:MKS Grójec - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235886/mks-grojec
+ -azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235878@wozkosz
+DTSTAMP:20261108T123000Z
+DTSTART:20261108T123000Z
+DTEND:20261108T140000Z
+SUMMARY:AZS UW-MBA Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235878/azs-uw-mba
+ -warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235896@wozkosz
+DTSTAMP:20261115T143000Z
+DTSTART:20261115T143000Z
+DTEND:20261115T160000Z
+SUMMARY:AZS UW-MBA Warszawa - Trybański Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235896/azs-uw-mba
+ -warszawa-trybanski-basketball-academy
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235898@wozkosz
+DTSTAMP:20261122T180000Z
+DTSTART:20261122T180000Z
+DTEND:20261122T193000Z
+SUMMARY:Akademia Koszykówki Komorów - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235898/akademia-k
+ oszykowki-komorow-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235909@wozkosz
+DTSTAMP:20261213T140000Z
+DTSTART:20261213T140000Z
+DTEND:20261213T153000Z
+SUMMARY:Warsaw Basketball Elite - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235909/warsaw-bas
+ ketball-elite-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235905@wozkosz
+DTSTAMP:20261215T170000Z
+DTSTART:20261215T170000Z
+DTEND:20261215T183000Z
+SUMMARY:MUKS Basket Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235905/muks-baske
+ t-warszawa-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235914@wozkosz
+DTSTAMP:20261220T143000Z
+DTSTART:20261220T143000Z
+DTEND:20261220T160000Z
+SUMMARY:AZS UW-MBA Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235914/azs-uw-mba
+ -warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235920@wozkosz
+DTSTAMP:20270110T143000Z
+DTSTART:20270110T143000Z
+DTEND:20270110T160000Z
+SUMMARY:AZS UW-MBA Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235920/azs-uw-mba
+ -warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235923@wozkosz
+DTSTAMP:20270116T140000Z
+DTSTART:20270116T140000Z
+DTEND:20270116T153000Z
+SUMMARY:AK Legii Warszawa SJ - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235923/ak-legii-w
+ arszawa-sj-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235931@wozkosz
+DTSTAMP:20270124T143000Z
+DTSTART:20270124T143000Z
+DTEND:20270124T160000Z
+SUMMARY:AZS UW-MBA Warszawa - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235931/azs-uw-mba
+ -warszawa-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235932@wozkosz
+DTSTAMP:20270221T143000Z
+DTSTART:20270221T143000Z
+DTEND:20270221T160000Z
+SUMMARY:AZS UW-MBA Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235932/azs-uw-mba
+ -warszawa-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235941@wozkosz
+DTSTAMP:20270224T180000Z
+DTSTART:20270224T180000Z
+DTEND:20270224T193000Z
+SUMMARY:Trybański Basketball Academy - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235941/trybanski-
+ basketball-academy-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235943@wozkosz
+DTSTAMP:20270307T143000Z
+DTSTART:20270307T143000Z
+DTEND:20270307T160000Z
+SUMMARY:AZS UW-MBA Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235943/azs-uw-mba
+ -warszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235950@wozkosz
+DTSTAMP:20270411T100000Z
+DTSTART:20270411T100000Z
+DTEND:20270411T113000Z
+SUMMARY:AZS UW-MBA Warszawa - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235950/azs-uw-mba
+ -warszawa-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235954@wozkosz
+DTSTAMP:20270418T133000Z
+DTSTART:20270418T133000Z
+DTEND:20270418T150000Z
+SUMMARY:AZS UW-MBA Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235954/azs-uw-mba
+ -warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235959@wozkosz
+DTSTAMP:20270424T220000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - AZS UW
+ -MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235959/akademia-m
+ lodych-dzikow-warszawa-azs-uw-mba-warszawa
+END:VEVENT
+END:VCALENDAR

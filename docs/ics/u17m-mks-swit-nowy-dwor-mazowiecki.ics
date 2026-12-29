@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MKS Świt Nowy Dwór Mazowiecki U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233046@wozkosz
+DTSTAMP:20261011T130000Z
+DTSTART:20261011T130000Z
+DTEND:20261011T143000Z
+SUMMARY:MUKS Piaseczno - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233046/muks-piase
+ czno-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233052@wozkosz
+DTSTAMP:20261017T120000Z
+DTSTART:20261017T120000Z
+DTEND:20261017T133000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Akademia Młodych Dzików Warsz
+ awa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233052/mks-swit-n
+ owy-dwor-mazowiecki-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233057@wozkosz
+DTSTAMP:20261107T180000Z
+DTSTART:20261107T180000Z
+DTEND:20261107T193000Z
+SUMMARY:Wawerriors Warszawa - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233057/wawerriors
+ -warszawa-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233054@wozkosz
+DTSTAMP:20261115T140000Z
+DTSTART:20261115T140000Z
+DTEND:20261115T153000Z
+SUMMARY:SKS Basket Siedlce - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233054/sks-basket
+ -siedlce-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233061@wozkosz
+DTSTAMP:20261205T123000Z
+DTSTART:20261205T123000Z
+DTEND:20261205T140000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233061/mks-swit-n
+ owy-dwor-mazowiecki-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233067@wozkosz
+DTSTAMP:20261206T130000Z
+DTSTART:20261206T130000Z
+DTEND:20261206T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - MKS Świt Nowy Dwór 
+ Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233067/akademia-m
+ lodych-dzikow-warszawa-orange-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233069@wozkosz
+DTSTAMP:20261212T123000Z
+DTSTART:20261212T123000Z
+DTEND:20261212T140000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233069/mks-swit-n
+ owy-dwor-mazowiecki-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233072@wozkosz
+DTSTAMP:20261220T133000Z
+DTSTART:20261220T133000Z
+DTEND:20261220T150000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233072/mks-swit-n
+ owy-dwor-mazowiecki-wawerriors-warszawa
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Orły Basketu U11K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239075@wozkosz
+DTSTAMP:20261122T163000Z
+DTSTART:20261122T163000Z
+DTEND:20261122T180000Z
+SUMMARY:UKS 4 Łomża - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239075/uks-4-lomz
+ a-orly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239089@wozkosz
+DTSTAMP:20270110T163000Z
+DTSTART:20270110T163000Z
+DTEND:20270110T180000Z
+SUMMARY:Orły Basketu - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239089/orly-baske
+ tu-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239086@wozkosz
+DTSTAMP:20270117T093000Z
+DTSTART:20270117T093000Z
+DTEND:20270117T110000Z
+SUMMARY:Lajkers - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239086/lajkers-or
+ ly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239080@wozkosz
+DTSTAMP:20270117T163000Z
+DTSTART:20270117T163000Z
+DTEND:20270117T180000Z
+SUMMARY:Orły Basketu - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239080/orly-baske
+ tu-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239097@wozkosz
+DTSTAMP:20270124T160000Z
+DTSTART:20270124T160000Z
+DTEND:20270124T173000Z
+SUMMARY:Wawerians Warszawa - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239097/wawerians-
+ warszawa-orly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239107@wozkosz
+DTSTAMP:20270226T133000Z
+DTSTART:20270226T133000Z
+DTEND:20270226T150000Z
+SUMMARY:Orły Basketu - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239107/orly-baske
+ tu-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239109@wozkosz
+DTSTAMP:20270307T150000Z
+DTSTART:20270307T150000Z
+DTEND:20270307T163000Z
+SUMMARY:AK Kusy Łomianki - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239109/ak-kusy-lo
+ mianki-orly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239116@wozkosz
+DTSTAMP:20270320T230000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:(godzina nieustalona) Orły Basketu - Ks Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239116/orly-baske
+ tu-ks-trojka-zyrardow
+END:VEVENT
+END:VCALENDAR

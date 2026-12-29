@@ -1,0 +1,195 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Jedynka Marki U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225509@wozkosz
+DTSTAMP:20260911T154000Z
+DTSTART:20260911T154000Z
+DTEND:20260911T171000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225509/uks-gim-92
+ -ursynow-warszawa-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225511@wozkosz
+DTSTAMP:20260912T094000Z
+DTSTART:20260912T094000Z
+DTEND:20260912T111000Z
+SUMMARY:UKS Jedynka Marki - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225511/uks-jedynk
+ a-marki-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225514@wozkosz
+DTSTAMP:20260913T164000Z
+DTSTART:20260913T164000Z
+DTEND:20260913T181000Z
+SUMMARY:Akademia Koszykówki Komorów - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225514/akademia-k
+ oszykowki-komorow-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233135@wozkosz
+DTSTAMP:20261004T143000Z
+DTSTART:20261004T143000Z
+DTEND:20261004T160000Z
+SUMMARY:AK Legii Warszawa SJ - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233135/ak-legii-w
+ arszawa-sj-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233142@wozkosz
+DTSTAMP:20261010T083000Z
+DTSTART:20261010T083000Z
+DTEND:20261010T100000Z
+SUMMARY:UKS Jedynka Marki - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233142/uks-jedynk
+ a-marki-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233146@wozkosz
+DTSTAMP:20261018T133000Z
+DTSTART:20261018T133000Z
+DTEND:20261018T150000Z
+SUMMARY:AZS UW-MBA Warszawa - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233146/azs-uw-mba
+ -warszawa-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233151@wozkosz
+DTSTAMP:20261029T190000Z
+DTSTART:20261029T190000Z
+DTEND:20261029T203000Z
+SUMMARY:UKS Jedynka Marki - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233151/uks-jedynk
+ a-marki-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233157@wozkosz
+DTSTAMP:20261109T174000Z
+DTSTART:20261109T174000Z
+DTEND:20261109T191000Z
+SUMMARY:MKS Pruszków - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233157/mks-pruszk
+ ow-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233160@wozkosz
+DTSTAMP:20261114T084500Z
+DTSTART:20261114T084500Z
+DTEND:20261114T101500Z
+SUMMARY:UKS Jedynka Marki - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233160/uks-jedynk
+ a-marki-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233168@wozkosz
+DTSTAMP:20261121T090000Z
+DTSTART:20261121T090000Z
+DTEND:20261121T103000Z
+SUMMARY:UKS Białołęka Warszawa - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233168/uks-bialol
+ eka-warszawa-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233169@wozkosz
+DTSTAMP:20261129T100000Z
+DTSTART:20261129T100000Z
+DTEND:20261129T113000Z
+SUMMARY:MKS Piotrówka Radom - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233169/mks-piotro
+ wka-radom-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233178@wozkosz
+DTSTAMP:20261205T093000Z
+DTSTART:20261205T093000Z
+DTEND:20261205T110000Z
+SUMMARY:UKS Jedynka Marki - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233178/uks-jedynk
+ a-marki-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233180@wozkosz
+DTSTAMP:20261212T093000Z
+DTSTART:20261212T093000Z
+DTEND:20261212T110000Z
+SUMMARY:UKS Jedynka Marki - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233180/uks-jedynk
+ a-marki-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233187@wozkosz
+DTSTAMP:20261221T180000Z
+DTSTART:20261221T180000Z
+DTEND:20261221T193000Z
+SUMMARY:MUKS Basket Warszawa - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233187/muks-baske
+ t-warszawa-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233191@wozkosz
+DTSTAMP:20270109T093000Z
+DTSTART:20270109T093000Z
+DTEND:20270109T110000Z
+SUMMARY:UKS Jedynka Marki - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233191/uks-jedynk
+ a-marki-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233196@wozkosz
+DTSTAMP:20270116T150000Z
+DTSTART:20270116T150000Z
+DTEND:20270116T163000Z
+SUMMARY:Warsaw Basketball Select - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233196/warsaw-bas
+ ketball-select-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233202@wozkosz
+DTSTAMP:20270123T093000Z
+DTSTART:20270123T093000Z
+DTEND:20270123T110000Z
+SUMMARY:UKS Jedynka Marki - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233202/uks-jedynk
+ a-marki-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233205@wozkosz
+DTSTAMP:20270220T083000Z
+DTSTART:20270220T083000Z
+DTEND:20270220T100000Z
+SUMMARY:Akademia Koszykówki Komorów - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233205/akademia-k
+ oszykowki-komorow-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233213@wozkosz
+DTSTAMP:20270227T093000Z
+DTSTART:20270227T093000Z
+DTEND:20270227T110000Z
+SUMMARY:UKS Jedynka Marki - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233213/uks-jedynk
+ a-marki-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233214@wozkosz
+DTSTAMP:20270306T093000Z
+DTSTART:20270306T093000Z
+DTEND:20270306T110000Z
+SUMMARY:UKS Jedynka Marki - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233214/uks-jedynk
+ a-marki-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233223@wozkosz
+DTSTAMP:20270321T090000Z
+DTSTART:20270321T090000Z
+DTEND:20270321T103000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233223/akademia-m
+ lodych-dzikow-warszawa-uks-jedynka-marki
+END:VEVENT
+END:VCALENDAR

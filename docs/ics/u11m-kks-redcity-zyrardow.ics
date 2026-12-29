@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KKS RedCity Żyrardów U11M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239017@wozkosz
+DTSTAMP:20261126T153000Z
+DTSTART:20261126T153000Z
+DTEND:20261126T170000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239017/kks-redcit
+ y-zyrardow-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239026@wozkosz
+DTSTAMP:20270110T140000Z
+DTSTART:20270110T140000Z
+DTEND:20270110T153000Z
+SUMMARY:Team Tigers Radom - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239026/team-tiger
+ s-radom-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239024@wozkosz
+DTSTAMP:20270114T153000Z
+DTSTART:20270114T153000Z
+DTEND:20270114T170000Z
+SUMMARY:KKS RedCity Żyrardów - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239024/kks-redcit
+ y-zyrardow-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239031@wozkosz
+DTSTAMP:20270121T153000Z
+DTSTART:20270121T153000Z
+DTEND:20270121T170000Z
+SUMMARY:KKS RedCity Żyrardów - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239031/kks-redcit
+ y-zyrardow-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239035@wozkosz
+DTSTAMP:20270220T090000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T103000Z
+SUMMARY:MKS Ochota Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239035/mks-ochota
+ -warszawa-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239038@wozkosz
+DTSTAMP:20270304T153000Z
+DTSTART:20270304T153000Z
+DTEND:20270304T170000Z
+SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239038/kks-redcit
+ y-zyrardow-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239044@wozkosz
+DTSTAMP:20270311T170000Z
+DTSTART:20270311T170000Z
+DTEND:20270311T183000Z
+SUMMARY:GKK Grodzisk Mazowiecki - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239044/gkk-grodzi
+ sk-mazowiecki-kks-redcity-zyrardow
+END:VEVENT
+END:VCALENDAR

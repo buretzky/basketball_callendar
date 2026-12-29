@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wawerians Warszawa U13K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233316@wozkosz
+DTSTAMP:20261003T122500Z
+DTSTART:20261003T122500Z
+DTEND:20261003T135500Z
+SUMMARY:UKS Białołęka Warszawa - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233316/uks-bialol
+ eka-warszawa-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233322@wozkosz
+DTSTAMP:20261018T130000Z
+DTSTART:20261018T130000Z
+DTEND:20261018T143000Z
+SUMMARY:Wawerians Warszawa - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233322/wawerians-
+ warszawa-orly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233324@wozkosz
+DTSTAMP:20261025T093000Z
+DTSTART:20261025T093000Z
+DTEND:20261025T110000Z
+SUMMARY:KS Trójka Żyradów - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233324/ks-trojka-
+ zyradow-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233327@wozkosz
+DTSTAMP:20261108T090000Z
+DTSTART:20261108T090000Z
+DTEND:20261108T103000Z
+SUMMARY:Wawerians Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233327/wawerians-
+ warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233331@wozkosz
+DTSTAMP:20261121T100000Z
+DTSTART:20261121T100000Z
+DTEND:20261121T113000Z
+SUMMARY:Wawerians Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233331/wawerians-
+ warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233337@wozkosz
+DTSTAMP:20261202T193000Z
+DTSTART:20261202T193000Z
+DTEND:20261202T210000Z
+SUMMARY:Orły Basketu - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233337/orly-baske
+ tu-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233339@wozkosz
+DTSTAMP:20261215T164500Z
+DTSTART:20261215T164500Z
+DTEND:20261215T181500Z
+SUMMARY:Wawerians Warszawa - KS Trójka Żyradów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233339/wawerians-
+ warszawa-ks-trojka-zyradow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233342@wozkosz
+DTSTAMP:20261220T130000Z
+DTSTART:20261220T130000Z
+DTEND:20261220T143000Z
+SUMMARY:MUKS Piaseczno - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233342/muks-piase
+ czno-wawerians-warszawa
+END:VEVENT
+END:VCALENDAR

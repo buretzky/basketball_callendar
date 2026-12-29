@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MPKK Sokołów S.A. Sokołów Podlaski U11K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239076@wozkosz
+DTSTAMP:20261213T163000Z
+DTSTART:20261213T163000Z
+DTEND:20261213T180000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239076/mpkk-sokol
+ ow-s-a-sokolow-podlaski-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239085@wozkosz
+DTSTAMP:20261220T093000Z
+DTSTART:20261220T093000Z
+DTEND:20261220T110000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239085/mpkk-sokol
+ ow-s-a-sokolow-podlaski-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239091@wozkosz
+DTSTAMP:20270110T150000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T163000Z
+SUMMARY:AK Kusy Łomianki - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239091/ak-kusy-lo
+ mianki-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239080@wozkosz
+DTSTAMP:20270117T163000Z
+DTSTART:20270117T163000Z
+DTEND:20270117T180000Z
+SUMMARY:Orły Basketu - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239080/orly-baske
+ tu-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239094@wozkosz
+DTSTAMP:20270124T120000Z
+DTSTART:20270124T120000Z
+DTEND:20270124T133000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Ks Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239094/mpkk-sokol
+ ow-s-a-sokolow-podlaski-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239102@wozkosz
+DTSTAMP:20270221T093000Z
+DTSTART:20270221T093000Z
+DTEND:20270221T110000Z
+SUMMARY:UKS 4 Łomża - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239102/uks-4-lomz
+ a-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239112@wozkosz
+DTSTAMP:20270307T120000Z
+DTSTART:20270307T120000Z
+DTEND:20270307T133000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239112/mpkk-sokol
+ ow-s-a-sokolow-podlaski-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239114@wozkosz
+DTSTAMP:20270321T090000Z
+DTSTART:20270321T090000Z
+DTEND:20270321T103000Z
+SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239114/uks-huraga
+ n-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+END:VCALENDAR

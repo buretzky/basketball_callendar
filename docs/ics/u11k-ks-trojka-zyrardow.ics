@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Ks Trójka Żyrardów U11K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239074@wozkosz
+DTSTAMP:20261119T153000Z
+DTSTART:20261119T153000Z
+DTEND:20261119T170000Z
+SUMMARY:Ks Trójka Żyrardów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239074/ks-trojka-
+ zyrardow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239082@wozkosz
+DTSTAMP:20261206T150000Z
+DTSTART:20261206T150000Z
+DTEND:20261206T163000Z
+SUMMARY:AK Kusy Łomianki - Ks Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239082/ak-kusy-lo
+ mianki-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239092@wozkosz
+DTSTAMP:20270107T173000Z
+DTSTART:20270107T173000Z
+DTEND:20270107T190000Z
+SUMMARY:Ks Trójka Żyrardów - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239092/ks-trojka-
+ zyrardow-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239094@wozkosz
+DTSTAMP:20270124T120000Z
+DTSTART:20270124T120000Z
+DTEND:20270124T133000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Ks Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239094/mpkk-sokol
+ ow-s-a-sokolow-podlaski-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239101@wozkosz
+DTSTAMP:20270218T173000Z
+DTSTART:20270218T173000Z
+DTEND:20270218T190000Z
+SUMMARY:Ks Trójka Żyrardów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239101/ks-trojka-
+ zyrardow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239105@wozkosz
+DTSTAMP:20270228T090000Z
+DTSTART:20270228T090000Z
+DTEND:20270228T103000Z
+SUMMARY:UKS Huragan Wołomin - Ks Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239105/uks-huraga
+ n-wolomin-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239110@wozkosz
+DTSTAMP:20270304T173000Z
+DTSTART:20270304T173000Z
+DTEND:20270304T190000Z
+SUMMARY:Ks Trójka Żyrardów - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239110/ks-trojka-
+ zyrardow-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239116@wozkosz
+DTSTAMP:20270320T230000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:(godzina nieustalona) Orły Basketu - Ks Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239116/orly-baske
+ tu-ks-trojka-zyrardow
+END:VEVENT
+END:VCALENDAR

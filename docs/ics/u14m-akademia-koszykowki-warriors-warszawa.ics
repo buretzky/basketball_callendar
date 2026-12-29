@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Koszykówki Warriors Warszawa U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236025@wozkosz
+DTSTAMP:20261018T110000Z
+DTSTART:20261018T110000Z
+DTEND:20261018T123000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - Legia Basket Schools
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236025/akademia-k
+ oszykowki-warriors-warszawa-legia-basket-schools
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236028@wozkosz
+DTSTAMP:20261027T171500Z
+DTSTART:20261027T171500Z
+DTEND:20261027T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236028/gkk-grodzi
+ sk-mazowiecki-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236031@wozkosz
+DTSTAMP:20261108T151500Z
+DTSTART:20261108T151500Z
+DTEND:20261108T164500Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - MKS Świt Nowy Dwór Maz
+ owiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236031/akademia-k
+ oszykowki-warriors-warszawa-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236034@wozkosz
+DTSTAMP:20261121T170000Z
+DTSTART:20261121T170000Z
+DTEND:20261121T183000Z
+SUMMARY:KS Legion Legionowo - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236034/ks-legion-
+ legionowo-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236040@wozkosz
+DTSTAMP:20261129T124500Z
+DTSTART:20261129T124500Z
+DTEND:20261129T141500Z
+SUMMARY:Legia Basket Schools - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236040/legia-bask
+ et-schools-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236043@wozkosz
+DTSTAMP:20261206T151500Z
+DTSTART:20261206T151500Z
+DTEND:20261206T164500Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - GKK Grodzisk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236043/akademia-k
+ oszykowki-warriors-warszawa-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236046@wozkosz
+DTSTAMP:20261219T173000Z
+DTSTART:20261219T173000Z
+DTEND:20261219T190000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Akademia Koszykówki Warriors W
+ arszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236046/mks-swit-n
+ owy-dwor-mazowiecki-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236049@wozkosz
+DTSTAMP:20261220T111500Z
+DTSTART:20261220T111500Z
+DTEND:20261220T124500Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236049/akademia-k
+ oszykowki-warriors-warszawa-ks-legion-legionowo
+END:VEVENT
+END:VCALENDAR

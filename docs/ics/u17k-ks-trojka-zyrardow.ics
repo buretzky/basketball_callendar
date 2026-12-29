@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KS Trójka Żyrardów U17K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233654@wozkosz
+DTSTAMP:20261002T130000Z
+DTSTART:20261002T130000Z
+DTEND:20261002T143000Z
+SUMMARY:KS Trójka Żyrardów - Młodzieżowy Klub Sportowy \,\, Batory 1
+ 8"
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233654/ks-trojka-
+ zyrardow-mlodziezowy-klub-sportowy-batory-18
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233627@wozkosz
+DTSTAMP:20261004T110000Z
+DTSTART:20261004T110000Z
+DTEND:20261004T123000Z
+SUMMARY:KS Trójka Żyrardów - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233627/ks-trojka-
+ zyrardow-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233631@wozkosz
+DTSTAMP:20261010T080000Z
+DTSTART:20261010T080000Z
+DTEND:20261010T093000Z
+SUMMARY:SKK Polonia Warszawa 2010 - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233631/skk-poloni
+ a-warszawa-2010-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233637@wozkosz
+DTSTAMP:20261025T160000Z
+DTSTART:20261025T160000Z
+DTEND:20261025T173000Z
+SUMMARY:KS Trójka Żyrardów - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233637/ks-trojka-
+ zyrardow-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233639@wozkosz
+DTSTAMP:20261108T100000Z
+DTSTART:20261108T100000Z
+DTEND:20261108T113000Z
+SUMMARY:Młodzieżowy Klub Sportowy \,\, Batory 18" - KS Trójka Żyrard
+ ów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233639/mlodziezow
+ y-klub-sportowy-batory-18-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233642@wozkosz
+DTSTAMP:20261113T153000Z
+DTSTART:20261113T153000Z
+DTEND:20261113T170000Z
+SUMMARY:SKS Basket Siedlce - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233642/sks-basket
+ -siedlce-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233646@wozkosz
+DTSTAMP:20261122T160000Z
+DTSTART:20261122T160000Z
+DTEND:20261122T173000Z
+SUMMARY:KS Trójka Żyrardów - SKK Polonia Warszawa 2010
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233646/ks-trojka-
+ zyrardow-skk-polonia-warszawa-2010
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233652@wozkosz
+DTSTAMP:20261205T094500Z
+DTSTART:20261205T094500Z
+DTEND:20261205T111500Z
+SUMMARY:Warsaw Basketball Elite - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233652/warsaw-bas
+ ketball-elite-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240550@wozkosz
+DTSTAMP:20270110T140000Z
+DTSTART:20270110T140000Z
+DTEND:20270110T153000Z
+SUMMARY:UKS PWiK Huragan Wołomin - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240550/uks-pwik-h
+ uragan-wolomin-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240554@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:KS Trójka Żyrardów - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240554/ks-trojka-
+ zyrardow-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240555@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240555/uczniowski
+ -klub-sportowy-4-lomza-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240559@wozkosz
+DTSTAMP:20270221T120000Z
+DTSTART:20270221T120000Z
+DTEND:20270221T133000Z
+SUMMARY:KS Trójka Żyrardów - UKS PWiK Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240559/ks-trojka-
+ zyrardow-uks-pwik-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240563@wozkosz
+DTSTAMP:20270228T090000Z
+DTSTART:20270228T090000Z
+DTEND:20270228T103000Z
+SUMMARY:MKS Pruszków - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240563/mks-pruszk
+ ow-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240564@wozkosz
+DTSTAMP:20270307T120000Z
+DTSTART:20270307T120000Z
+DTEND:20270307T133000Z
+SUMMARY:KS Trójka Żyrardów - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240564/ks-trojka-
+ zyrardow-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+END:VCALENDAR

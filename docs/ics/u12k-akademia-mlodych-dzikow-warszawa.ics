@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Młodych Dzików Warszawa U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236110@wozkosz
+DTSTAMP:20261024T081500Z
+DTSTART:20261024T081500Z
+DTEND:20261024T094500Z
+SUMMARY:Akademia Młodych Dzików Warszawa - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236110/akademia-m
+ lodych-dzikow-warszawa-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236116@wozkosz
+DTSTAMP:20261107T090000Z
+DTSTART:20261107T090000Z
+DTEND:20261107T103000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236116/uks-la-bas
+ ket-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236119@wozkosz
+DTSTAMP:20261122T100000Z
+DTSTART:20261122T100000Z
+DTEND:20261122T113000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236119/akademia-m
+ lodych-dzikow-warszawa-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236127@wozkosz
+DTSTAMP:20261128T151500Z
+DTSTART:20261128T151500Z
+DTEND:20261128T164500Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - Akademia Młodych Dzikó
+ w Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236127/akademia-k
+ oszykowki-warriors-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236128@wozkosz
+DTSTAMP:20261206T083000Z
+DTSTART:20261206T083000Z
+DTEND:20261206T100000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Ożaró
+ w
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236128/akademia-m
+ lodych-dzikow-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236137@wozkosz
+DTSTAMP:20261219T113000Z
+DTSTART:20261219T113000Z
+DTEND:20261219T130000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Sportu Trójka Legi
+ onowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236137/akademia-m
+ lodych-dzikow-warszawa-akademia-sportu-trojka-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236139@wozkosz
+DTSTAMP:20270113T153000Z
+DTSTART:20270113T153000Z
+DTEND:20270113T170000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236139/gkk-grodzi
+ sk-mazowiecki-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236150@wozkosz
+DTSTAMP:20270121T230000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Młodyc
+ h Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236150/sp-65-wars
+ zawa-zoliborz-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236155@wozkosz
+DTSTAMP:20270221T111500Z
+DTSTART:20270221T111500Z
+DTEND:20270221T124500Z
+SUMMARY:UKS MKK Siedlce - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236155/uks-mkk-si
+ edlce-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236161@wozkosz
+DTSTAMP:20270227T093000Z
+DTSTART:20270227T093000Z
+DTEND:20270227T110000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236161/akademia-m
+ lodych-dzikow-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236146@wozkosz
+DTSTAMP:20270228T130000Z
+DTSTART:20270228T130000Z
+DTEND:20270228T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236146/akademia-m
+ lodych-dzikow-warszawa-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236164@wozkosz
+DTSTAMP:20270314T150000Z
+DTSTART:20270314T150000Z
+DTEND:20270314T163000Z
+SUMMARY:AK KUSY Łomianki - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236164/ak-kusy-lo
+ mianki-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236172@wozkosz
+DTSTAMP:20270320T093000Z
+DTSTART:20270320T093000Z
+DTEND:20270320T110000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Warrior
+ s Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236172/akademia-m
+ lodych-dzikow-warszawa-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236173@wozkosz
+DTSTAMP:20270411T080000Z
+DTSTART:20270411T080000Z
+DTEND:20270411T093000Z
+SUMMARY:Akademia Koszykówki Ożarów - Akademia Młodych Dzików Warszaw
+ a
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236173/akademia-k
+ oszykowki-ozarow-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236182@wozkosz
+DTSTAMP:20270422T220000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - Akademi
+ a Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236182/akademia-s
+ portu-trojka-legionowo-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236184@wozkosz
+DTSTAMP:20270508T083000Z
+DTSTART:20270508T083000Z
+DTEND:20270508T100000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236184/akademia-m
+ lodych-dzikow-warszawa-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236191@wozkosz
+DTSTAMP:20270513T153000Z
+DTSTART:20270513T153000Z
+DTEND:20270513T170000Z
+SUMMARY:Klub Sportowy Greens Słupno - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236191/klub-sport
+ owy-greens-slupno-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236195@wozkosz
+DTSTAMP:20270522T083000Z
+DTSTART:20270522T083000Z
+DTEND:20270522T100000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236195/akademia-m
+ lodych-dzikow-warszawa-sp-65-warszawa-zoliborz
+END:VEVENT
+END:VCALENDAR

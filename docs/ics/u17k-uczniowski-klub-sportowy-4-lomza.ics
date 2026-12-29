@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Uczniowski Klub Sportowy 4 Łomża U17K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233597@wozkosz
+DTSTAMP:20261003T103000Z
+DTSTART:20261003T103000Z
+DTEND:20261003T120000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233597/uczniowski
+ -klub-sportowy-4-lomza-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233601@wozkosz
+DTSTAMP:20261010T130000Z
+DTSTART:20261010T130000Z
+DTEND:20261010T143000Z
+SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Uczniowski Klub Sportowy 4 Łom
+ ża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233601/uks-olimpi
+ jczyk-2008-mszczonow-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233602@wozkosz
+DTSTAMP:20261017T103000Z
+DTSTART:20261017T103000Z
+DTEND:20261017T120000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233602/uczniowski
+ -klub-sportowy-4-lomza-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233607@wozkosz
+DTSTAMP:20261028T163000Z
+DTSTART:20261028T163000Z
+DTEND:20261028T180000Z
+SUMMARY:UKS PWiK Huragan Wołomin - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233607/uks-pwik-h
+ uragan-wolomin-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233609@wozkosz
+DTSTAMP:20261108T113000Z
+DTSTART:20261108T113000Z
+DTEND:20261108T130000Z
+SUMMARY:MKS Pruszków - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233609/mks-pruszk
+ ow-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233616@wozkosz
+DTSTAMP:20261121T113000Z
+DTSTART:20261121T113000Z
+DTEND:20261121T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS Olimpijczyk 2008 Mszczon
+ ów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233616/uczniowski
+ -klub-sportowy-4-lomza-uks-olimpijczyk-2008-mszczonow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233617@wozkosz
+DTSTAMP:20261129T083000Z
+DTSTART:20261129T083000Z
+DTEND:20261129T100000Z
+SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233617/uks-la-bas
+ ket-warszawa-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233612@wozkosz
+DTSTAMP:20261203T183000Z
+DTSTART:20261203T183000Z
+DTEND:20261203T200000Z
+SUMMARY:SKK Polonia Warszawa U16 - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233612/skk-poloni
+ a-warszawa-u16-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233622@wozkosz
+DTSTAMP:20261212T113000Z
+DTSTART:20261212T113000Z
+DTEND:20261212T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS PWiK Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233622/uczniowski
+ -klub-sportowy-4-lomza-uks-pwik-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233624@wozkosz
+DTSTAMP:20261222T163000Z
+DTSTART:20261222T163000Z
+DTEND:20261222T180000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233624/uczniowski
+ -klub-sportowy-4-lomza-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240549@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240549/uczniowski
+ -klub-sportowy-4-lomza-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240552@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:SKK Polonia Warszawa 2010 - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240552/skk-poloni
+ a-warszawa-2010-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240555@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240555/uczniowski
+ -klub-sportowy-4-lomza-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240558@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Uczniowski Klub S
+ portowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240558/warsaw-bas
+ ketball-elite-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240561@wozkosz
+DTSTAMP:20270227T113000Z
+DTSTART:20270227T113000Z
+DTEND:20270227T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - SKK Polonia Warszawa 2010
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240561/uczniowski
+ -klub-sportowy-4-lomza-skk-polonia-warszawa-2010
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240564@wozkosz
+DTSTAMP:20270307T120000Z
+DTSTART:20270307T120000Z
+DTEND:20270307T133000Z
+SUMMARY:KS Trójka Żyrardów - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240564/ks-trojka-
+ zyrardow-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+END:VCALENDAR

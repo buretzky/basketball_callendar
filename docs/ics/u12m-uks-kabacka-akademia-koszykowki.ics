@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Kabacka Akademia Koszykówki U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236552@wozkosz
+DTSTAMP:20261018T090000Z
+DTSTART:20261018T090000Z
+DTEND:20261018T103000Z
+SUMMARY:MKS Grójec - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236552/mks-grojec
+ -uks-kabacka-akademia-koszykowki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236555@wozkosz
+DTSTAMP:20261025T121500Z
+DTSTART:20261025T121500Z
+DTEND:20261025T134500Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236555/uks-kaback
+ a-akademia-koszykowki-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236559@wozkosz
+DTSTAMP:20261109T161500Z
+DTSTART:20261109T161500Z
+DTEND:20261109T174500Z
+SUMMARY:MKS Ochota Warszawa - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236559/mks-ochota
+ -warszawa-uks-kabacka-akademia-koszykowki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236565@wozkosz
+DTSTAMP:20261129T121500Z
+DTSTART:20261129T121500Z
+DTEND:20261129T134500Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - GLKS Orzeł Nadarzyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236565/uks-kaback
+ a-akademia-koszykowki-glks-orzel-nadarzyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236567@wozkosz
+DTSTAMP:20261205T113000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T130000Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236567/uks-kaback
+ a-akademia-koszykowki-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236570@wozkosz
+DTSTAMP:20261219T111500Z
+DTSTART:20261219T111500Z
+DTEND:20261219T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236570/uks-gim-92
+ -ursynow-warszawa-uks-kabacka-akademia-koszykowki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236574@wozkosz
+DTSTAMP:20270110T121500Z
+DTSTART:20270110T121500Z
+DTEND:20270110T134500Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236574/uks-kaback
+ a-akademia-koszykowki-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236580@wozkosz
+DTSTAMP:20270124T113000Z
+DTSTART:20270124T113000Z
+DTEND:20270124T130000Z
+SUMMARY:GLKS Orzeł Nadarzyn - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236580/glks-orzel
+ -nadarzyn-uks-kabacka-akademia-koszykowki
+END:VEVENT
+END:VCALENDAR

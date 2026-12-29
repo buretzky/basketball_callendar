@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MPKK Sokołów S.A. Sokołów Podlaski U13K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233476@wozkosz
+DTSTAMP:20261003T093000Z
+DTSTART:20261003T093000Z
+DTEND:20261003T110000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233476/mpkk-sokol
+ ow-s-a-sokolow-podlaski-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233483@wozkosz
+DTSTAMP:20261016T153000Z
+DTSTART:20261016T153000Z
+DTEND:20261016T170000Z
+SUMMARY:MUKS Pivot Piastów - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233483/muks-pivot
+ -piastow-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233481@wozkosz
+DTSTAMP:20261018T083000Z
+DTSTART:20261018T083000Z
+DTEND:20261018T100000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233481/mpkk-sokol
+ ow-s-a-sokolow-podlaski-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233486@wozkosz
+DTSTAMP:20261024T083000Z
+DTSTART:20261024T083000Z
+DTEND:20261024T100000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233486/mpkk-sokol
+ ow-s-a-sokolow-podlaski-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233490@wozkosz
+DTSTAMP:20261107T100000Z
+DTSTART:20261107T100000Z
+DTEND:20261107T113000Z
+SUMMARY:SKS Basket Siedlce - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233490/sks-basket
+ -siedlce-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233491@wozkosz
+DTSTAMP:20261121T141500Z
+DTSTART:20261121T141500Z
+DTEND:20261121T154500Z
+SUMMARY:MKS Pruszków - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233491/mks-pruszk
+ ow-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233496@wozkosz
+DTSTAMP:20261128T110000Z
+DTSTART:20261128T110000Z
+DTEND:20261128T123000Z
+SUMMARY:Warsaw Basketball Select - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233496/warsaw-bas
+ ketball-select-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233498@wozkosz
+DTSTAMP:20261129T100000Z
+DTSTART:20261129T100000Z
+DTEND:20261129T113000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233498/mpkk-sokol
+ ow-s-a-sokolow-podlaski-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233505@wozkosz
+DTSTAMP:20261219T093000Z
+DTSTART:20261219T093000Z
+DTEND:20261219T110000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233505/mpkk-sokol
+ ow-s-a-sokolow-podlaski-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233501@wozkosz
+DTSTAMP:20261222T150000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T163000Z
+SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233501/uks-huraga
+ n-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+END:VCALENDAR

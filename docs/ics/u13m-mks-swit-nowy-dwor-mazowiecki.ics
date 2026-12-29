@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MKS Świt Nowy Dwór Mazowiecki U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233286@wozkosz
+DTSTAMP:20261018T103000Z
+DTSTART:20261018T103000Z
+DTEND:20261018T120000Z
+SUMMARY:Wawerriors Warszawa - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233286/wawerriors
+ -warszawa-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233287@wozkosz
+DTSTAMP:20261025T130000Z
+DTSTART:20261025T130000Z
+DTEND:20261025T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa White - MKS Świt Nowy Dwór M
+ azowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233287/akademia-m
+ lodych-dzikow-warszawa-white-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233294@wozkosz
+DTSTAMP:20261108T090000Z
+DTSTART:20261108T090000Z
+DTEND:20261108T103000Z
+SUMMARY:Lajkers - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233294/lajkers-mk
+ s-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233297@wozkosz
+DTSTAMP:20261121T120000Z
+DTSTART:20261121T120000Z
+DTEND:20261121T133000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233297/mks-swit-n
+ owy-dwor-mazowiecki-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233301@wozkosz
+DTSTAMP:20261128T113000Z
+DTSTART:20261128T113000Z
+DTEND:20261128T130000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233301/mks-swit-n
+ owy-dwor-mazowiecki-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233302@wozkosz
+DTSTAMP:20261212T140000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T153000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Akademia Młodych Dzików Warsz
+ awa White
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233302/mks-swit-n
+ owy-dwor-mazowiecki-akademia-mlodych-dzikow-warszawa-white
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233309@wozkosz
+DTSTAMP:20270117T170000Z
+DTSTART:20270117T170000Z
+DTEND:20270117T183000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233309/mks-swit-n
+ owy-dwor-mazowiecki-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233312@wozkosz
+DTSTAMP:20270122T173000Z
+DTSTART:20270122T173000Z
+DTEND:20270122T190000Z
+SUMMARY:MUKS Piaseczno - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233312/muks-piase
+ czno-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+END:VCALENDAR

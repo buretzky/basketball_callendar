@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MKS Pruszków U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234053@wozkosz
+DTSTAMP:20260927T110000Z
+DTSTART:20260927T110000Z
+DTEND:20260927T123000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234053/uks-la-bas
+ ket-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234054@wozkosz
+DTSTAMP:20261004T083000Z
+DTSTART:20261004T083000Z
+DTEND:20261004T100000Z
+SUMMARY:MKS Pruszków - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234054/mks-pruszk
+ ow-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234063@wozkosz
+DTSTAMP:20261010T110000Z
+DTSTART:20261010T110000Z
+DTEND:20261010T123000Z
+SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234063/mks-pruszk
+ ow-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234065@wozkosz
+DTSTAMP:20261017T130000Z
+DTSTART:20261017T130000Z
+DTEND:20261017T143000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234065/carglass-a
+ kademia-koszykowki-hydrotruck-radom-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234072@wozkosz
+DTSTAMP:20261027T160000Z
+DTSTART:20261027T160000Z
+DTEND:20261027T173000Z
+SUMMARY:MKS Pruszków - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234072/mks-pruszk
+ ow-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234081@wozkosz
+DTSTAMP:20261114T113000Z
+DTSTART:20261114T113000Z
+DTEND:20261114T130000Z
+SUMMARY:MKS Pruszków - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234081/mks-pruszk
+ ow-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234076@wozkosz
+DTSTAMP:20261117T160000Z
+DTSTART:20261117T160000Z
+DTEND:20261117T173000Z
+SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234076/mks-pruszk
+ ow-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234087@wozkosz
+DTSTAMP:20261122T153000Z
+DTSTART:20261122T153000Z
+DTEND:20261122T170000Z
+SUMMARY:AK Legii Warszawa SJ - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234087/ak-legii-w
+ arszawa-sj-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234121@wozkosz
+DTSTAMP:20261129T090000Z
+DTSTART:20261129T090000Z
+DTEND:20261129T103000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234121/akademia-m
+ lodych-dzikow-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234099@wozkosz
+DTSTAMP:20261201T190000Z
+DTSTART:20261201T190000Z
+DTEND:20261201T203000Z
+SUMMARY:MKS Pruszków - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234099/mks-pruszk
+ ow-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234090@wozkosz
+DTSTAMP:20261205T123000Z
+DTSTART:20261205T123000Z
+DTEND:20261205T140000Z
+SUMMARY:Wawerriors Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234090/wawerriors
+ -warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234098@wozkosz
+DTSTAMP:20261221T183000Z
+DTSTART:20261221T183000Z
+DTEND:20261221T200000Z
+SUMMARY:MKS Pruszków - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234098/mks-pruszk
+ ow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234108@wozkosz
+DTSTAMP:20270103T180000Z
+DTSTART:20270103T180000Z
+DTEND:20270103T193000Z
+SUMMARY:Akademia Koszykówki Komorów - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234108/akademia-k
+ oszykowki-komorow-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234110@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:MKS Pruszków - CarGlass Akademia Koszykówki HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234110/mks-pruszk
+ ow-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234117@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:MUKS Basket Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234117/muks-baske
+ t-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234126@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234126/warsaw-bas
+ ketball-elite-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234132@wozkosz
+DTSTAMP:20270227T113000Z
+DTSTART:20270227T113000Z
+DTEND:20270227T130000Z
+SUMMARY:MKS Pruszków - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234132/mks-pruszk
+ ow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234135@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) MKS Pruszków - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234135/mks-pruszk
+ ow-wawerriors-warszawa
+END:VEVENT
+END:VCALENDAR

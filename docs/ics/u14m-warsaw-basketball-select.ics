@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Warsaw Basketball Select U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235993@wozkosz
+DTSTAMP:20261011T150000Z
+DTSTART:20261011T150000Z
+DTEND:20261011T163000Z
+SUMMARY:Lajkers - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235993/lajkers-wa
+ rsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236000@wozkosz
+DTSTAMP:20261107T153000Z
+DTSTART:20261107T153000Z
+DTEND:20261107T170000Z
+SUMMARY:KKS Polonia Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236000/kks-poloni
+ a-warszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235996@wozkosz
+DTSTAMP:20261114T150000Z
+DTSTART:20261114T150000Z
+DTEND:20261114T163000Z
+SUMMARY:Warsaw Basketball Select - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235996/warsaw-bas
+ ketball-select-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236008@wozkosz
+DTSTAMP:20261122T131500Z
+DTSTART:20261122T131500Z
+DTEND:20261122T144500Z
+SUMMARY:Warsaw Basketball Select - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236008/warsaw-bas
+ ketball-select-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236006@wozkosz
+DTSTAMP:20261128T170000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T183000Z
+SUMMARY:Warsaw Basketball Select - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236006/warsaw-bas
+ ketball-select-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236015@wozkosz
+DTSTAMP:20261206T140000Z
+DTSTART:20261206T140000Z
+DTEND:20261206T153000Z
+SUMMARY:Warsaw Basketball Select - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236015/warsaw-bas
+ ketball-select-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236011@wozkosz
+DTSTAMP:20261213T113000Z
+DTSTART:20261213T113000Z
+DTEND:20261213T130000Z
+SUMMARY:Akademia Koszykówki Ożarów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236011/akademia-k
+ oszykowki-ozarow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236021@wozkosz
+DTSTAMP:20261220T093000Z
+DTSTART:20261220T093000Z
+DTEND:20261220T110000Z
+SUMMARY:uks LA BASKET Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236021/uks-la-bas
+ ket-warszawa-warsaw-basketball-select
+END:VEVENT
+END:VCALENDAR

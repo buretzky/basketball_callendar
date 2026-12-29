@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wawerriors Warszawa U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233045@wozkosz
+DTSTAMP:20260927T130000Z
+DTSTART:20260927T130000Z
+DTEND:20260927T143000Z
+SUMMARY:Wawerriors Warszawa - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233045/wawerriors
+ -warszawa-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233049@wozkosz
+DTSTAMP:20261004T073000Z
+DTSTART:20261004T073000Z
+DTEND:20261004T090000Z
+SUMMARY:SKS Basket Siedlce - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233049/sks-basket
+ -siedlce-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233055@wozkosz
+DTSTAMP:20261025T143000Z
+DTSTART:20261025T143000Z
+DTEND:20261025T160000Z
+SUMMARY:Wawerriors Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233055/wawerriors
+ -warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233057@wozkosz
+DTSTAMP:20261107T180000Z
+DTSTART:20261107T180000Z
+DTEND:20261107T193000Z
+SUMMARY:Wawerriors Warszawa - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233057/wawerriors
+ -warszawa-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233060@wozkosz
+DTSTAMP:20261115T130000Z
+DTSTART:20261115T130000Z
+DTEND:20261115T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233060/akademia-m
+ lodych-dzikow-warszawa-orange-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233064@wozkosz
+DTSTAMP:20261122T140000Z
+DTSTART:20261122T140000Z
+DTEND:20261122T153000Z
+SUMMARY:Wawerriors Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233064/wawerriors
+ -warszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233070@wozkosz
+DTSTAMP:20261219T171500Z
+DTSTART:20261219T171500Z
+DTEND:20261219T184500Z
+SUMMARY:MUKS Piaseczno - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233070/muks-piase
+ czno-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233072@wozkosz
+DTSTAMP:20261220T133000Z
+DTSTART:20261220T133000Z
+DTEND:20261220T150000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233072/mks-swit-n
+ owy-dwor-mazowiecki-wawerriors-warszawa
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:CarGlass Akademia Koszykówki HydroTruck Radom U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234898@wozkosz
+DTSTAMP:20261011T120000Z
+DTSTART:20261011T120000Z
+DTEND:20261011T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234898/carglass-a
+ kademia-koszykowki-hydrotruck-radom-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234904@wozkosz
+DTSTAMP:20261017T094500Z
+DTSTART:20261017T094500Z
+DTEND:20261017T111500Z
+SUMMARY:RKS Skra Warszawa - CarGlass Akademia Koszykówki HydroTruck Rado
+ m
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234904/rks-skra-w
+ arszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234907@wozkosz
+DTSTAMP:20261107T100000Z
+DTSTART:20261107T100000Z
+DTEND:20261107T113000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - GIM92 - AZS UW M
+ BA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234907/carglass-a
+ kademia-koszykowki-hydrotruck-radom-gim92-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234915@wozkosz
+DTSTAMP:20261114T090000Z
+DTSTART:20261114T090000Z
+DTEND:20261114T103000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - UKS Białołęka
+  Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234915/carglass-a
+ kademia-koszykowki-hydrotruck-radom-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234916@wozkosz
+DTSTAMP:20261122T120000Z
+DTSTART:20261122T120000Z
+DTEND:20261122T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Warsaw Basketbal
+ l Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234916/carglass-a
+ kademia-koszykowki-hydrotruck-radom-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234925@wozkosz
+DTSTAMP:20261129T120000Z
+DTSTART:20261129T120000Z
+DTEND:20261129T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Akademia Młodyc
+ h Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234925/carglass-a
+ kademia-koszykowki-hydrotruck-radom-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234927@wozkosz
+DTSTAMP:20261205T090000Z
+DTSTART:20261205T090000Z
+DTEND:20261205T103000Z
+SUMMARY:AK Legii Warszawa SJ - CarGlass Akademia Koszykówki HydroTruck R
+ adom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234927/ak-legii-w
+ arszawa-sj-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234934@wozkosz
+DTSTAMP:20261213T150000Z
+DTSTART:20261213T150000Z
+DTEND:20261213T163000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234934/carglass-a
+ kademia-koszykowki-hydrotruck-radom-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234943@wozkosz
+DTSTAMP:20270111T160000Z
+DTSTART:20270111T160000Z
+DTEND:20270111T173000Z
+SUMMARY:MKS Pruszków - CarGlass Akademia Koszykówki HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234943/mks-pruszk
+ ow-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234949@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - RKS Skra Warszaw
+ a
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234949/carglass-a
+ kademia-koszykowki-hydrotruck-radom-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234938@wozkosz
+DTSTAMP:20270119T193000Z
+DTSTART:20270119T193000Z
+DTEND:20270119T210000Z
+SUMMARY:KKS Polonia Warszawa - CarGlass Akademia Koszykówki HydroTruck R
+ adom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234938/kks-poloni
+ a-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234952@wozkosz
+DTSTAMP:20270123T090000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:GIM92 - AZS UW MBA Warszawa - CarGlass Akademia Koszykówki Hydro
+ Truck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234952/gim92-azs-
+ uw-mba-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234960@wozkosz
+DTSTAMP:20270221T151500Z
+DTSTART:20270221T151500Z
+DTEND:20270221T164500Z
+SUMMARY:UKS Białołęka Warszawa - CarGlass Akademia Koszykówki HydroTr
+ uck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234960/uks-bialol
+ eka-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234961@wozkosz
+DTSTAMP:20270227T230000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - CarGlass Akademia
+  Koszykówki HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234961/warsaw-bas
+ ketball-elite-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234970@wozkosz
+DTSTAMP:20270313T113000Z
+DTSTART:20270313T113000Z
+DTEND:20270313T130000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - CarGlass Akademia Koszykówk
+ i HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234970/akademia-m
+ lodych-dzikow-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234972@wozkosz
+DTSTAMP:20270404T110000Z
+DTSTART:20270404T110000Z
+DTEND:20270404T123000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - AK Legii Warszaw
+ a SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234972/carglass-a
+ kademia-koszykowki-hydrotruck-radom-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234979@wozkosz
+DTSTAMP:20270418T080000Z
+DTSTART:20270418T080000Z
+DTEND:20270418T093000Z
+SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234979/muks-piase
+ czno-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234983@wozkosz
+DTSTAMP:20270425T110000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T123000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - KKS Polonia Wars
+ zawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234983/carglass-a
+ kademia-koszykowki-hydrotruck-radom-kks-polonia-warszawa
+END:VEVENT
+END:VCALENDAR

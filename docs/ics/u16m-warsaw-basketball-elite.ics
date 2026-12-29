@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Warsaw Basketball Elite U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225958@wozkosz
+DTSTAMP:20260917T183000Z
+DTSTART:20260917T183000Z
+DTEND:20260917T200000Z
+SUMMARY:KKS Polonia Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225958/kks-poloni
+ a-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225961@wozkosz
+DTSTAMP:20260919T073000Z
+DTSTART:20260919T073000Z
+DTEND:20260919T090000Z
+SUMMARY:Polonia Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225961/polonia-wa
+ rszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225962@wozkosz
+DTSTAMP:20260920T100000Z
+DTSTART:20260920T100000Z
+DTEND:20260920T113000Z
+SUMMARY:Warsaw Basketball Elite - Sokół-Żubry Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225962/warsaw-bas
+ ketball-elite-sokol-zubry-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234896@wozkosz
+DTSTAMP:20261010T080000Z
+DTSTART:20261010T080000Z
+DTEND:20261010T093000Z
+SUMMARY:GIM92 - AZS UW MBA Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234896/gim92-azs-
+ uw-mba-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234901@wozkosz
+DTSTAMP:20261018T110000Z
+DTSTART:20261018T110000Z
+DTEND:20261018T123000Z
+SUMMARY:Warsaw Basketball Elite - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234901/warsaw-bas
+ ketball-elite-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234906@wozkosz
+DTSTAMP:20261107T111500Z
+DTSTART:20261107T111500Z
+DTEND:20261107T124500Z
+SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234906/uks-bialol
+ eka-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234911@wozkosz
+DTSTAMP:20261115T120000Z
+DTSTART:20261115T120000Z
+DTEND:20261115T133000Z
+SUMMARY:Warsaw Basketball Elite - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234911/warsaw-bas
+ ketball-elite-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234916@wozkosz
+DTSTAMP:20261122T120000Z
+DTSTART:20261122T120000Z
+DTEND:20261122T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Warsaw Basketbal
+ l Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234916/carglass-a
+ kademia-koszykowki-hydrotruck-radom-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234921@wozkosz
+DTSTAMP:20261129T120000Z
+DTSTART:20261129T120000Z
+DTEND:20261129T133000Z
+SUMMARY:Warsaw Basketball Elite - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234921/warsaw-bas
+ ketball-elite-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234926@wozkosz
+DTSTAMP:20261205T113000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T130000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234926/akademia-m
+ lodych-dzikow-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234931@wozkosz
+DTSTAMP:20261212T090000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T103000Z
+SUMMARY:Warsaw Basketball Elite - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234931/warsaw-bas
+ ketball-elite-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234936@wozkosz
+DTSTAMP:20261219T144500Z
+DTSTART:20261219T144500Z
+DTEND:20261219T161500Z
+SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234936/ak-legii-w
+ arszawa-sj-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234941@wozkosz
+DTSTAMP:20270109T110000Z
+DTSTART:20270109T110000Z
+DTEND:20270109T123000Z
+SUMMARY:Warsaw Basketball Elite - GIM92 - AZS UW MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234941/warsaw-bas
+ ketball-elite-gim92-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234946@wozkosz
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T103000Z
+SUMMARY:MUKS Piaseczno - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234946/muks-piase
+ czno-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234951@wozkosz
+DTSTAMP:20270124T100000Z
+DTSTART:20270124T100000Z
+DTEND:20270124T113000Z
+SUMMARY:Warsaw Basketball Elite - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234951/warsaw-bas
+ ketball-elite-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234956@wozkosz
+DTSTAMP:20270218T230000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - Warsaw Basketball El
+ ite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234956/kks-poloni
+ a-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234961@wozkosz
+DTSTAMP:20270227T230000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - CarGlass Akademia
+  Koszykówki HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234961/warsaw-bas
+ ketball-elite-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234966@wozkosz
+DTSTAMP:20270315T160000Z
+DTSTART:20270315T160000Z
+DTEND:20270315T173000Z
+SUMMARY:MKS Pruszków - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234966/mks-pruszk
+ ow-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234971@wozkosz
+DTSTAMP:20270403T220000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Akademia Młodych
+  Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234971/warsaw-bas
+ ketball-elite-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234976@wozkosz
+DTSTAMP:20270417T094500Z
+DTSTART:20270417T094500Z
+DTEND:20270417T111500Z
+SUMMARY:RKS Skra Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234976/rks-skra-w
+ arszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234981@wozkosz
+DTSTAMP:20270424T220000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - AK Legii Warszawa
+  SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234981/warsaw-bas
+ ketball-elite-ak-legii-warszawa-sj
+END:VEVENT
+END:VCALENDAR

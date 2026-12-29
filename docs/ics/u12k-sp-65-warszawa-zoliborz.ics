@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:SP 65 Warszawa Żoliborz U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236111@wozkosz
+DTSTAMP:20261023T150000Z
+DTSTART:20261023T150000Z
+DTEND:20261023T163000Z
+SUMMARY:Akademia Sportu Trójka Legionowo - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236111/akademia-s
+ portu-trojka-legionowo-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236114@wozkosz
+DTSTAMP:20261107T090000Z
+DTSTART:20261107T090000Z
+DTEND:20261107T103000Z
+SUMMARY:SP 65 Warszawa Żoliborz - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236114/sp-65-wars
+ zawa-zoliborz-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236122@wozkosz
+DTSTAMP:20261119T163000Z
+DTSTART:20261119T163000Z
+DTEND:20261119T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236122/klub-sport
+ owy-greens-slupno-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236132@wozkosz
+DTSTAMP:20261205T090000Z
+DTSTART:20261205T090000Z
+DTEND:20261205T103000Z
+SUMMARY:SP 65 Warszawa Żoliborz - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236132/sp-65-wars
+ zawa-zoliborz-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236123@wozkosz
+DTSTAMP:20261213T133000Z
+DTSTART:20261213T133000Z
+DTEND:20261213T150000Z
+SUMMARY:Akademia Koszykówki Ożarów - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236123/akademia-k
+ oszykowki-ozarow-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236134@wozkosz
+DTSTAMP:20261219T090000Z
+DTSTART:20261219T090000Z
+DTEND:20261219T103000Z
+SUMMARY:uks LA BASKET Warszawa - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236134/uks-la-bas
+ ket-warszawa-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236141@wozkosz
+DTSTAMP:20270107T230000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - AK KUSY Łomiank
+ i
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236141/sp-65-wars
+ zawa-zoliborz-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236145@wozkosz
+DTSTAMP:20270116T153000Z
+DTSTART:20270116T153000Z
+DTEND:20270116T170000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236145/akademia-k
+ oszykowki-warriors-warszawa-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236150@wozkosz
+DTSTAMP:20270121T230000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Młodyc
+ h Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236150/sp-65-wars
+ zawa-zoliborz-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236156@wozkosz
+DTSTAMP:20270218T230000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Sportu 
+ Trójka Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236156/sp-65-wars
+ zawa-zoliborz-akademia-sportu-trojka-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236159@wozkosz
+DTSTAMP:20270224T153000Z
+DTSTART:20270224T153000Z
+DTEND:20270224T170000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236159/gkk-grodzi
+ sk-mazowiecki-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236167@wozkosz
+DTSTAMP:20270311T230000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Klub Sportowy Gr
+ eens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236167/sp-65-wars
+ zawa-zoliborz-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236168@wozkosz
+DTSTAMP:20270318T230000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Koszyk
+ ówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236168/sp-65-wars
+ zawa-zoliborz-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236177@wozkosz
+DTSTAMP:20270411T141500Z
+DTSTART:20270411T141500Z
+DTEND:20270411T154500Z
+SUMMARY:UKS MKK Siedlce - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236177/uks-mkk-si
+ edlce-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236179@wozkosz
+DTSTAMP:20270422T220000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - uks LA BASKET Wa
+ rszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236179/sp-65-wars
+ zawa-zoliborz-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236186@wozkosz
+DTSTAMP:20270509T140000Z
+DTSTART:20270509T140000Z
+DTEND:20270509T153000Z
+SUMMARY:AK KUSY Łomianki - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236186/ak-kusy-lo
+ mianki-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236190@wozkosz
+DTSTAMP:20270513T220000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Koszyk
+ ówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236190/sp-65-wars
+ zawa-zoliborz-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236195@wozkosz
+DTSTAMP:20270522T083000Z
+DTSTART:20270522T083000Z
+DTEND:20270522T100000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236195/akademia-m
+ lodych-dzikow-warszawa-sp-65-warszawa-zoliborz
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,201 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:PGE Znicz Basket Pruszków U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225524@wozkosz
+DTSTAMP:20260911T171500Z
+DTSTART:20260911T171500Z
+DTEND:20260911T184500Z
+SUMMARY:KKS Polonia I Warszawa - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225524/kks-poloni
+ a-i-warszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225527@wozkosz
+DTSTAMP:20260912T080000Z
+DTSTART:20260912T080000Z
+DTEND:20260912T093000Z
+SUMMARY:PGE Znicz Basket Pruszków - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225527/pge-znicz-
+ basket-pruszkow-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225528@wozkosz
+DTSTAMP:20260913T101500Z
+DTSTART:20260913T101500Z
+DTEND:20260913T114500Z
+SUMMARY:MUKS Piaseczno - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225528/muks-piase
+ czno-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232961@wozkosz
+DTSTAMP:20261004T100000Z
+DTSTART:20261004T100000Z
+DTEND:20261004T113000Z
+SUMMARY:PGE Znicz Basket Pruszków - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232961/pge-znicz-
+ basket-pruszkow-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232967@wozkosz
+DTSTAMP:20261011T093000Z
+DTSTART:20261011T093000Z
+DTEND:20261011T110000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - PGE Znicz Basket
+  Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232967/carglass-a
+ kademia-koszykowki-hydrotruck-radom-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232970@wozkosz
+DTSTAMP:20261018T103000Z
+DTSTART:20261018T103000Z
+DTEND:20261018T120000Z
+SUMMARY:PGE Znicz Basket Pruszków - GIM92 - AZS UW MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232970/pge-znicz-
+ basket-pruszkow-gim92-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232978@wozkosz
+DTSTAMP:20261025T170000Z
+DTSTART:20261025T170000Z
+DTEND:20261025T183000Z
+SUMMARY:PGE Znicz Basket Pruszków - Profbud Legia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232978/pge-znicz-
+ basket-pruszkow-profbud-legia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232956@wozkosz
+DTSTAMP:20261030T180000Z
+DTSTART:20261030T180000Z
+DTEND:20261030T193000Z
+SUMMARY:Akademia Koszykówki Komorów - Ożarów - PGE Znicz Basket Prusz
+ ków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232956/akademia-k
+ oszykowki-komorow-ozarow-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232979@wozkosz
+DTSTAMP:20261106T173000Z
+DTSTART:20261106T173000Z
+DTEND:20261106T190000Z
+SUMMARY:RKS Skra Warszawa - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232979/rks-skra-w
+ arszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232988@wozkosz
+DTSTAMP:20261115T111500Z
+DTSTART:20261115T111500Z
+DTEND:20261115T124500Z
+SUMMARY:PGE Znicz Basket Pruszków - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232988/pge-znicz-
+ basket-pruszkow-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232990@wozkosz
+DTSTAMP:20261122T113000Z
+DTSTART:20261122T113000Z
+DTEND:20261122T130000Z
+SUMMARY:PGE Znicz Basket Pruszków - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232990/pge-znicz-
+ basket-pruszkow-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233006@wozkosz
+DTSTAMP:20261212T110000Z
+DTSTART:20261212T110000Z
+DTEND:20261212T123000Z
+SUMMARY:Polonia Warszawa - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233006/polonia-wa
+ rszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233001@wozkosz
+DTSTAMP:20261223T130000Z
+DTSTART:20261223T130000Z
+DTEND:20261223T143000Z
+SUMMARY:PGE Znicz Basket Pruszków - Akademia Koszykówki Komorów - Oża
+ rów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233001/pge-znicz-
+ basket-pruszkow-akademia-koszykowki-komorow-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233012@wozkosz
+DTSTAMP:20261228T160000Z
+DTSTART:20261228T160000Z
+DTEND:20261228T173000Z
+SUMMARY:PGE Znicz Basket Pruszków - CarGlass Akademia Koszykówki HydroT
+ ruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233012/pge-znicz-
+ basket-pruszkow-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232997@wozkosz
+DTSTAMP:20270105T150000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T163000Z
+SUMMARY:KS Legion Legionowo - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232997/ks-legion-
+ legionowo-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233023@wozkosz
+DTSTAMP:20270109T143000Z
+DTSTART:20270109T143000Z
+DTEND:20270109T160000Z
+SUMMARY:Profbud Legia Warszawa - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233023/profbud-le
+ gia-warszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233024@wozkosz
+DTSTAMP:20270116T230000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:(godzina nieustalona) PGE Znicz Basket Pruszków - RKS Skra Warsz
+ awa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233024/pge-znicz-
+ basket-pruszkow-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233015@wozkosz
+DTSTAMP:20270121T164500Z
+DTSTART:20270121T164500Z
+DTEND:20270121T181500Z
+SUMMARY:GIM92 - AZS UW MBA Warszawa - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233015/gim92-azs-
+ uw-mba-warszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233033@wozkosz
+DTSTAMP:20270123T230000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:(godzina nieustalona) KKS Polonia I Warszawa - PGE Znicz Basket P
+ ruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233033/kks-poloni
+ a-i-warszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233035@wozkosz
+DTSTAMP:20270221T110000Z
+DTSTART:20270221T110000Z
+DTEND:20270221T123000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233035/akademia-m
+ lodych-dzikow-warszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233042@wozkosz
+DTSTAMP:20270301T180000Z
+DTSTART:20270301T180000Z
+DTEND:20270301T193000Z
+SUMMARY:PGE Znicz Basket Pruszków - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233042/pge-znicz-
+ basket-pruszkow-ks-legion-legionowo
+END:VEVENT
+END:VCALENDAR

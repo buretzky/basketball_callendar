@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MUKS Piaseczno U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235964@wozkosz
+DTSTAMP:20261007T170000Z
+DTSTART:20261007T170000Z
+DTEND:20261007T183000Z
+SUMMARY:MUKS Piaseczno - Rysie Sochaczew
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235964/muks-piase
+ czno-rysie-sochaczew
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235969@wozkosz
+DTSTAMP:20261021T170000Z
+DTSTART:20261021T170000Z
+DTEND:20261021T183000Z
+SUMMARY:MUKS Piaseczno - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235969/muks-piase
+ czno-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235966@wozkosz
+DTSTAMP:20261023T163000Z
+DTSTART:20261023T163000Z
+DTEND:20261023T180000Z
+SUMMARY:MUKS Piaseczno - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235966/muks-piase
+ czno-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235973@wozkosz
+DTSTAMP:20261106T174500Z
+DTSTART:20261106T174500Z
+DTEND:20261106T191500Z
+SUMMARY:MKS Ochota Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235973/mks-ochota
+ -warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235984@wozkosz
+DTSTAMP:20261125T180000Z
+DTSTART:20261125T180000Z
+DTEND:20261125T193000Z
+SUMMARY:MKS Pruszków - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235984/mks-pruszk
+ ow-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235979@wozkosz
+DTSTAMP:20261128T100000Z
+DTSTART:20261128T100000Z
+DTEND:20261128T113000Z
+SUMMARY:Rysie Sochaczew - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235979/rysie-soch
+ aczew-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235988@wozkosz
+DTSTAMP:20261209T180000Z
+DTSTART:20261209T180000Z
+DTEND:20261209T193000Z
+SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235988/muks-piase
+ czno-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235981@wozkosz
+DTSTAMP:20261213T100000Z
+DTSTART:20261213T100000Z
+DTEND:20261213T113000Z
+SUMMARY:Wisła Płock Basketball - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235981/wisla-ploc
+ k-basketball-muks-piaseczno
+END:VEVENT
+END:VCALENDAR

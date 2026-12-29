@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:SKS Basket Siedlce U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225518@wozkosz
+DTSTAMP:20260911T150000Z
+DTSTART:20260911T150000Z
+DTEND:20260911T163000Z
+SUMMARY:SKS Basket Siedlce - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225518/sks-basket
+ -siedlce-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225520@wozkosz
+DTSTAMP:20260912T080000Z
+DTSTART:20260912T080000Z
+DTEND:20260912T093000Z
+SUMMARY:Warsaw Basketball Elite - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225520/warsaw-bas
+ ketball-elite-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225523@wozkosz
+DTSTAMP:20260913T113000Z
+DTSTART:20260913T113000Z
+DTEND:20260913T130000Z
+SUMMARY:Profbud Legia Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225523/profbud-le
+ gia-warszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233049@wozkosz
+DTSTAMP:20261004T073000Z
+DTSTART:20261004T073000Z
+DTEND:20261004T090000Z
+SUMMARY:SKS Basket Siedlce - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233049/sks-basket
+ -siedlce-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233051@wozkosz
+DTSTAMP:20261017T103000Z
+DTSTART:20261017T103000Z
+DTEND:20261017T120000Z
+SUMMARY:MUKS Piaseczno - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233051/muks-piase
+ czno-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233054@wozkosz
+DTSTAMP:20261115T140000Z
+DTSTART:20261115T140000Z
+DTEND:20261115T153000Z
+SUMMARY:SKS Basket Siedlce - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233054/sks-basket
+ -siedlce-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233064@wozkosz
+DTSTAMP:20261122T140000Z
+DTSTART:20261122T140000Z
+DTEND:20261122T153000Z
+SUMMARY:Wawerriors Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233064/wawerriors
+ -warszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233066@wozkosz
+DTSTAMP:20261128T140000Z
+DTSTART:20261128T140000Z
+DTEND:20261128T153000Z
+SUMMARY:SKS Basket Siedlce - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233066/sks-basket
+ -siedlce-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233058@wozkosz
+DTSTAMP:20261201T173000Z
+DTSTART:20261201T173000Z
+DTEND:20261201T190000Z
+SUMMARY:SKS Basket Siedlce - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233058/sks-basket
+ -siedlce-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233069@wozkosz
+DTSTAMP:20261212T123000Z
+DTSTART:20261212T123000Z
+DTEND:20261212T140000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233069/mks-swit-n
+ owy-dwor-mazowiecki-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233073@wozkosz
+DTSTAMP:20261220T133000Z
+DTSTART:20261220T133000Z
+DTEND:20261220T150000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233073/akademia-m
+ lodych-dzikow-warszawa-orange-sks-basket-siedlce
+END:VEVENT
+END:VCALENDAR

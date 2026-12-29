@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Polonia Warszawa U11M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239047@wozkosz
+DTSTAMP:20261128T170000Z
+DTSTART:20261128T170000Z
+DTEND:20261128T183000Z
+SUMMARY:Sokół Ostrów Mazowiecka - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239047/sokol-ostr
+ ow-mazowiecka-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239056@wozkosz
+DTSTAMP:20270109T100000Z
+DTSTART:20270109T100000Z
+DTEND:20270109T113000Z
+SUMMARY:GDS Wilki Radzymin - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239056/gds-wilki-
+ radzymin-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239050@wozkosz
+DTSTAMP:20270117T110000Z
+DTSTART:20270117T110000Z
+DTEND:20270117T123000Z
+SUMMARY:Polonia Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239050/polonia-wa
+ rszawa-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239057@wozkosz
+DTSTAMP:20270124T090000Z
+DTSTART:20270124T090000Z
+DTEND:20270124T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239057/uks-probas
+ ket-mosir-minsk-mazowiecki-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239064@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239064/polonia-wa
+ rszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239066@wozkosz
+DTSTAMP:20270306T103000Z
+DTSTART:20270306T103000Z
+DTEND:20270306T120000Z
+SUMMARY:A2R Warszawa - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239066/a2r-warsza
+ wa-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239071@wozkosz
+DTSTAMP:20270314T110000Z
+DTSTART:20270314T110000Z
+DTEND:20270314T123000Z
+SUMMARY:Polonia Warszawa - GOSiR Dębe Wielkie
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239071/polonia-wa
+ rszawa-gosir-debe-wielkie
+END:VEVENT
+END:VCALENDAR

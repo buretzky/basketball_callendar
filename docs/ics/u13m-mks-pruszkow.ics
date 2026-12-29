@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MKS Pruszków U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233138@wozkosz
+DTSTAMP:20261003T080000Z
+DTSTART:20261003T080000Z
+DTEND:20261003T093000Z
+SUMMARY:Warsaw Basketball Select - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233138/warsaw-bas
+ ketball-select-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233139@wozkosz
+DTSTAMP:20261010T090000Z
+DTSTART:20261010T090000Z
+DTEND:20261010T103000Z
+SUMMARY:MKS Piotrówka Radom - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233139/mks-piotro
+ wka-radom-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233148@wozkosz
+DTSTAMP:20261019T164500Z
+DTSTART:20261019T164500Z
+DTEND:20261019T181500Z
+SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233148/mks-pruszk
+ ow-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233150@wozkosz
+DTSTAMP:20261026T173000Z
+DTSTART:20261026T173000Z
+DTEND:20261026T190000Z
+SUMMARY:MKS Pruszków - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233150/mks-pruszk
+ ow-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233157@wozkosz
+DTSTAMP:20261109T174000Z
+DTSTART:20261109T174000Z
+DTEND:20261109T191000Z
+SUMMARY:MKS Pruszków - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233157/mks-pruszk
+ ow-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233161@wozkosz
+DTSTAMP:20261115T110000Z
+DTSTART:20261115T110000Z
+DTEND:20261115T123000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233161/akademia-m
+ lodych-dzikow-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233166@wozkosz
+DTSTAMP:20261121T093000Z
+DTSTART:20261121T093000Z
+DTEND:20261121T110000Z
+SUMMARY:MKS Pruszków - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233166/mks-pruszk
+ ow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233172@wozkosz
+DTSTAMP:20261129T090000Z
+DTSTART:20261129T090000Z
+DTEND:20261129T103000Z
+SUMMARY:MUKS Basket Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233172/muks-baske
+ t-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233184@wozkosz
+DTSTAMP:20261204T180000Z
+DTSTART:20261204T180000Z
+DTEND:20261204T193000Z
+SUMMARY:MKS Pruszków - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233184/mks-pruszk
+ ow-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233175@wozkosz
+DTSTAMP:20261206T123000Z
+DTSTART:20261206T123000Z
+DTEND:20261206T140000Z
+SUMMARY:AZS UW-MBA Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233175/azs-uw-mba
+ -warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233193@wozkosz
+DTSTAMP:20261223T103000Z
+DTSTART:20261223T103000Z
+DTEND:20261223T120000Z
+SUMMARY:Akademia Koszykówki Komorów - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233193/akademia-k
+ oszykowki-komorow-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233183@wozkosz
+DTSTAMP:20270116T093000Z
+DTSTART:20270116T093000Z
+DTEND:20270116T110000Z
+SUMMARY:MKS Pruszków - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233183/mks-pruszk
+ ow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233195@wozkosz
+DTSTAMP:20270116T112500Z
+DTSTART:20270116T112500Z
+DTEND:20270116T125500Z
+SUMMARY:UKS Białołęka Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233195/uks-bialol
+ eka-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233202@wozkosz
+DTSTAMP:20270123T093000Z
+DTSTART:20270123T093000Z
+DTEND:20270123T110000Z
+SUMMARY:UKS Jedynka Marki - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233202/uks-jedynk
+ a-marki-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233206@wozkosz
+DTSTAMP:20270220T093000Z
+DTSTART:20270220T093000Z
+DTEND:20270220T110000Z
+SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233206/mks-pruszk
+ ow-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233211@wozkosz
+DTSTAMP:20270228T153000Z
+DTSTART:20270228T153000Z
+DTEND:20270228T170000Z
+SUMMARY:AK Legii Warszawa SJ - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233211/ak-legii-w
+ arszawa-sj-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233217@wozkosz
+DTSTAMP:20270306T093000Z
+DTSTART:20270306T093000Z
+DTEND:20270306T110000Z
+SUMMARY:MKS Pruszków - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233217/mks-pruszk
+ ow-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233220@wozkosz
+DTSTAMP:20270321T123000Z
+DTSTART:20270321T123000Z
+DTEND:20270321T140000Z
+SUMMARY:MKS Pruszków - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233220/mks-pruszk
+ ow-azs-uw-mba-warszawa
+END:VEVENT
+END:VCALENDAR

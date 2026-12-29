@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Białołęka Warszawa U13K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233316@wozkosz
+DTSTAMP:20261003T122500Z
+DTSTART:20261003T122500Z
+DTEND:20261003T135500Z
+SUMMARY:UKS Białołęka Warszawa - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233316/uks-bialol
+ eka-warszawa-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233321@wozkosz
+DTSTAMP:20261017T163000Z
+DTSTART:20261017T163000Z
+DTEND:20261017T180000Z
+SUMMARY:UKS Białołęka Warszawa - KS Trójka Żyradów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233321/uks-bialol
+ eka-warszawa-ks-trojka-zyradow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233318@wozkosz
+DTSTAMP:20261023T130000Z
+DTSTART:20261023T130000Z
+DTEND:20261023T143000Z
+SUMMARY:Orły Basketu - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233318/orly-baske
+ tu-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233325@wozkosz
+DTSTAMP:20261025T190000Z
+DTSTART:20261025T190000Z
+DTEND:20261025T203000Z
+SUMMARY:MUKS Piaseczno - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233325/muks-piase
+ czno-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233331@wozkosz
+DTSTAMP:20261121T100000Z
+DTSTART:20261121T100000Z
+DTEND:20261121T113000Z
+SUMMARY:Wawerians Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233331/wawerians-
+ warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233333@wozkosz
+DTSTAMP:20261129T112500Z
+DTSTART:20261129T112500Z
+DTEND:20261129T125500Z
+SUMMARY:UKS Białołęka Warszawa - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233333/uks-bialol
+ eka-warszawa-orly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233340@wozkosz
+DTSTAMP:20261212T133000Z
+DTSTART:20261212T133000Z
+DTEND:20261212T150000Z
+SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233340/uks-bialol
+ eka-warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233336@wozkosz
+DTSTAMP:20261222T143000Z
+DTSTART:20261222T143000Z
+DTEND:20261222T160000Z
+SUMMARY:KS Trójka Żyradów - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233336/ks-trojka-
+ zyradow-uks-bialoleka-warszawa
+END:VEVENT
+END:VCALENDAR

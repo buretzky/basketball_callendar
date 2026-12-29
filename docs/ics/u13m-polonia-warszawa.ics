@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Polonia Warszawa U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233224@wozkosz
+DTSTAMP:20261003T080000Z
+DTSTART:20261003T080000Z
+DTEND:20261003T093000Z
+SUMMARY:Polonia Warszawa - Miejski Klub Koszykówki w Górze Kalwarii
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233224/polonia-wa
+ rszawa-miejski-klub-koszykowki-w-gorze-kalwarii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233229@wozkosz
+DTSTAMP:20261010T100000Z
+DTSTART:20261010T100000Z
+DTEND:20261010T113000Z
+SUMMARY:Polonia Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233229/polonia-wa
+ rszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233234@wozkosz
+DTSTAMP:20261107T090000Z
+DTSTART:20261107T090000Z
+DTEND:20261107T103000Z
+SUMMARY:Polonia Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233234/polonia-wa
+ rszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233231@wozkosz
+DTSTAMP:20261115T080000Z
+DTSTART:20261115T080000Z
+DTEND:20261115T093000Z
+SUMMARY:uks LA BASKET Warszawa - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233231/uks-la-bas
+ ket-warszawa-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233238@wozkosz
+DTSTAMP:20261125T150000Z
+DTSTART:20261125T150000Z
+DTEND:20261125T163000Z
+SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233238/uczniowski
+ -klub-sportowy-new-basket-gostynin-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233239@wozkosz
+DTSTAMP:20261127T170000Z
+DTSTART:20261127T170000Z
+DTEND:20261127T183000Z
+SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233239/miejski-kl
+ ub-koszykowki-w-gorze-kalwarii-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233244@wozkosz
+DTSTAMP:20261220T090000Z
+DTSTART:20261220T090000Z
+DTEND:20261220T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233244/akademia-k
+ oszykowki-ozarow-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233246@wozkosz
+DTSTAMP:20270109T130000Z
+DTSTART:20270109T130000Z
+DTEND:20270109T143000Z
+SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233246/polonia-wa
+ rszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233249@wozkosz
+DTSTAMP:20270116T120000Z
+DTSTART:20270116T120000Z
+DTEND:20270116T133000Z
+SUMMARY:SKS Basket Siedlce - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233249/sks-basket
+ -siedlce-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233253@wozkosz
+DTSTAMP:20270123T090000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:Polonia Warszawa - Uczniowski Klub Sportowy New Basket Gostynin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233253/polonia-wa
+ rszawa-uczniowski-klub-sportowy-new-basket-gostynin
+END:VEVENT
+END:VCALENDAR

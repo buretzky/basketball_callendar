@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U19M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225923@wozkosz
+DTSTAMP:20260911T140000Z
+DTSTART:20260911T140000Z
+DTEND:20260911T153000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - uks LA BASKET Wa
+ rszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225923/carglass-a
+ kademia-koszykowki-hydrotruck-radom-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225924@wozkosz
+DTSTAMP:20260912T073000Z
+DTSTART:20260912T073000Z
+DTEND:20260912T090000Z
+SUMMARY:uks LA BASKET Warszawa - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225924/uks-la-bas
+ ket-warszawa-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232522@wozkosz
+DTSTAMP:20261001T173000Z
+DTSTART:20261001T173000Z
+DTEND:20261001T190000Z
+SUMMARY:uks LA BASKET Warszawa - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232522/uks-la-bas
+ ket-warszawa-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232527@wozkosz
+DTSTAMP:20261105T183000Z
+DTSTART:20261105T183000Z
+DTEND:20261105T200000Z
+SUMMARY:uks LA BASKET Warszawa - KKS Polonia III Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232527/uks-la-bas
+ ket-warszawa-kks-polonia-iii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232529@wozkosz
+DTSTAMP:20261109T180000Z
+DTSTART:20261109T180000Z
+DTEND:20261109T193000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa II - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232529/uks-gim-92
+ -ursynow-warszawa-ii-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232532@wozkosz
+DTSTAMP:20261119T183000Z
+DTSTART:20261119T183000Z
+DTEND:20261119T200000Z
+SUMMARY:uks LA BASKET Warszawa - Profbud Legia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232532/uks-la-bas
+ ket-warszawa-profbud-legia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232536@wozkosz
+DTSTAMP:20261208T193000Z
+DTSTART:20261208T193000Z
+DTEND:20261208T210000Z
+SUMMARY:KKS Polonia II Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232536/kks-poloni
+ a-ii-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232537@wozkosz
+DTSTAMP:20261216T183000Z
+DTSTART:20261216T183000Z
+DTEND:20261216T200000Z
+SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232537/polonia-wa
+ rszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232542@wozkosz
+DTSTAMP:20270114T193000Z
+DTSTART:20270114T193000Z
+DTEND:20270114T210000Z
+SUMMARY:KKS Polonia III Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232542/kks-poloni
+ a-iii-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232544@wozkosz
+DTSTAMP:20270121T183000Z
+DTSTART:20270121T183000Z
+DTEND:20270121T200000Z
+SUMMARY:uks LA BASKET Warszawa - UKS GIM 92 Ursynów Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232544/uks-la-bas
+ ket-warszawa-uks-gim-92-ursynow-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232547@wozkosz
+DTSTAMP:20270228T230000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:(godzina nieustalona) Profbud Legia II Warszawa - uks LA BASKET W
+ arszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232547/profbud-le
+ gia-ii-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232551@wozkosz
+DTSTAMP:20270311T183000Z
+DTSTART:20270311T183000Z
+DTEND:20270311T200000Z
+SUMMARY:uks LA BASKET Warszawa - KKS Polonia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232551/uks-la-bas
+ ket-warszawa-kks-polonia-ii-warszawa
+END:VEVENT
+END:VCALENDAR

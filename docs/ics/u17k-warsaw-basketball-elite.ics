@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Warsaw Basketball Elite U17K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233630@wozkosz
+DTSTAMP:20261009T143000Z
+DTSTART:20261009T143000Z
+DTEND:20261009T160000Z
+SUMMARY:SKS Basket Siedlce - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233630/sks-basket
+ -siedlce-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233628@wozkosz
+DTSTAMP:20261011T110000Z
+DTSTART:20261011T110000Z
+DTEND:20261011T123000Z
+SUMMARY:Warsaw Basketball Elite - Młodzieżowy Klub Sportowy \,\, Batory
+  18"
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233628/warsaw-bas
+ ketball-elite-mlodziezowy-klub-sportowy-batory-18
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233637@wozkosz
+DTSTAMP:20261025T160000Z
+DTSTART:20261025T160000Z
+DTEND:20261025T173000Z
+SUMMARY:KS Trójka Żyrardów - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233637/ks-trojka-
+ zyrardow-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233633@wozkosz
+DTSTAMP:20261114T130000Z
+DTSTART:20261114T130000Z
+DTEND:20261114T143000Z
+SUMMARY:Warsaw Basketball Elite - SKK Polonia Warszawa 2010
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233633/warsaw-bas
+ ketball-elite-skk-polonia-warszawa-2010
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233643@wozkosz
+DTSTAMP:20261115T100000Z
+DTSTART:20261115T100000Z
+DTEND:20261115T113000Z
+SUMMARY:Młodzieżowy Klub Sportowy \,\, Batory 18" - Warsaw Basketball E
+ lite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233643/mlodziezow
+ y-klub-sportowy-batory-18-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233645@wozkosz
+DTSTAMP:20261121T130000Z
+DTSTART:20261121T130000Z
+DTEND:20261121T143000Z
+SUMMARY:Warsaw Basketball Elite - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233645/warsaw-bas
+ ketball-elite-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233648@wozkosz
+DTSTAMP:20261128T090000Z
+DTSTART:20261128T090000Z
+DTEND:20261128T103000Z
+SUMMARY:SKK Polonia Warszawa 2010 - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233648/skk-poloni
+ a-warszawa-2010-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233652@wozkosz
+DTSTAMP:20261205T094500Z
+DTSTART:20261205T094500Z
+DTEND:20261205T111500Z
+SUMMARY:Warsaw Basketball Elite - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233652/warsaw-bas
+ ketball-elite-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240549@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240549/uczniowski
+ -klub-sportowy-4-lomza-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240553@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - UKS PWiK Huragan 
+ Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240553/warsaw-bas
+ ketball-elite-uks-pwik-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240557@wozkosz
+DTSTAMP:20270124T090000Z
+DTSTART:20270124T090000Z
+DTEND:20270124T103000Z
+SUMMARY:MKS Pruszków - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240557/mks-pruszk
+ ow-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240558@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Uczniowski Klub S
+ portowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240558/warsaw-bas
+ ketball-elite-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240562@wozkosz
+DTSTAMP:20270228T140000Z
+DTSTART:20270228T140000Z
+DTEND:20270228T153000Z
+SUMMARY:UKS PWiK Huragan Wołomin - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240562/uks-pwik-h
+ uragan-wolomin-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240566@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240566/warsaw-bas
+ ketball-elite-mks-pruszkow
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Klub Sportowy Raszyn U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233262@wozkosz
+DTSTAMP:20261025T150000Z
+DTSTART:20261025T150000Z
+DTEND:20261025T163000Z
+SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233262/uks-olimpi
+ jczyk-2008-mszczonow-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233258@wozkosz
+DTSTAMP:20261028T180000Z
+DTSTART:20261028T180000Z
+DTEND:20261028T193000Z
+SUMMARY:Klub Sportowy Raszyn - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233258/klub-sport
+ owy-raszyn-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233263@wozkosz
+DTSTAMP:20261108T080000Z
+DTSTART:20261108T080000Z
+DTEND:20261108T093000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233263/akademia-m
+ lodych-dzikow-warszawa-orange-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233268@wozkosz
+DTSTAMP:20261122T100000Z
+DTSTART:20261122T100000Z
+DTEND:20261122T113000Z
+SUMMARY:Klub Sportowy Raszyn - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233268/klub-sport
+ owy-raszyn-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233273@wozkosz
+DTSTAMP:20261210T173000Z
+DTSTART:20261210T173000Z
+DTEND:20261210T190000Z
+SUMMARY:MUKS Pivot Piastów - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233273/muks-pivot
+ -piastow-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233277@wozkosz
+DTSTAMP:20270109T100000Z
+DTSTART:20270109T100000Z
+DTEND:20270109T113000Z
+SUMMARY:Klub Sportowy Raszyn - UKS Olimpijczyk 2008 Mszczonów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233277/klub-sport
+ owy-raszyn-uks-olimpijczyk-2008-mszczonow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233278@wozkosz
+DTSTAMP:20270116T130000Z
+DTSTART:20270116T130000Z
+DTEND:20270116T143000Z
+SUMMARY:Klub Sportowy Raszyn - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233278/klub-sport
+ owy-raszyn-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233283@wozkosz
+DTSTAMP:20270124T093000Z
+DTSTART:20270124T093000Z
+DTEND:20270124T110000Z
+SUMMARY:KKS RedCity Żyrardów - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233283/kks-redcit
+ y-zyrardow-klub-sportowy-raszyn
+END:VEVENT
+END:VCALENDAR

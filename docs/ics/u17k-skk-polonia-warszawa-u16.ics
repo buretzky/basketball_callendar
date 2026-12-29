@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:SKK Polonia Warszawa U16 U17K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233597@wozkosz
+DTSTAMP:20261003T103000Z
+DTSTART:20261003T103000Z
+DTEND:20261003T120000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233597/uczniowski
+ -klub-sportowy-4-lomza-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233600@wozkosz
+DTSTAMP:20261015T163000Z
+DTSTART:20261015T163000Z
+DTEND:20261015T180000Z
+SUMMARY:SKK Polonia Warszawa U16 - UKS PWiK Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233600/skk-poloni
+ a-warszawa-u16-uks-pwik-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233604@wozkosz
+DTSTAMP:20261018T080000Z
+DTSTART:20261018T080000Z
+DTEND:20261018T093000Z
+SUMMARY:MKS Pruszków - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233604/mks-pruszk
+ ow-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233605@wozkosz
+DTSTAMP:20261028T183000Z
+DTSTART:20261028T183000Z
+DTEND:20261028T200000Z
+SUMMARY:uks LA BASKET Warszawa - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233605/uks-la-bas
+ ket-warszawa-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233610@wozkosz
+DTSTAMP:20261107T111500Z
+DTSTART:20261107T111500Z
+DTEND:20261107T124500Z
+SUMMARY:SKK Polonia Warszawa U16 - UKS Olimpijczyk 2008 Mszczonów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233610/skk-poloni
+ a-warszawa-u16-uks-olimpijczyk-2008-mszczonow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233615@wozkosz
+DTSTAMP:20261122T140000Z
+DTSTART:20261122T140000Z
+DTEND:20261122T153000Z
+SUMMARY:UKS PWiK Huragan Wołomin - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233615/uks-pwik-h
+ uragan-wolomin-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233619@wozkosz
+DTSTAMP:20261128T111500Z
+DTSTART:20261128T111500Z
+DTEND:20261128T124500Z
+SUMMARY:SKK Polonia Warszawa U16 - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233619/skk-poloni
+ a-warszawa-u16-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233612@wozkosz
+DTSTAMP:20261203T183000Z
+DTSTART:20261203T183000Z
+DTEND:20261203T200000Z
+SUMMARY:SKK Polonia Warszawa U16 - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233612/skk-poloni
+ a-warszawa-u16-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233620@wozkosz
+DTSTAMP:20261212T191500Z
+DTSTART:20261212T191500Z
+DTEND:20261212T204500Z
+SUMMARY:SKK Polonia Warszawa U16 - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233620/skk-poloni
+ a-warszawa-u16-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233625@wozkosz
+DTSTAMP:20261219T120000Z
+DTSTART:20261219T120000Z
+DTEND:20261219T133000Z
+SUMMARY:UKS Olimpijczyk 2008 Mszczonów - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233625/uks-olimpi
+ jczyk-2008-mszczonow-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240569@wozkosz
+DTSTAMP:20270117T100000Z
+DTSTART:20270117T100000Z
+DTEND:20270117T113000Z
+SUMMARY:Młodzieżowy Klub Sportowy \,\, Batory 18" - SKK Polonia Warszaw
+ a U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240569/mlodziezow
+ y-klub-sportowy-batory-18-skk-polonia-warszawa-u16
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240571@wozkosz
+DTSTAMP:20270123T111500Z
+DTSTART:20270123T111500Z
+DTEND:20270123T124500Z
+SUMMARY:SKK Polonia Warszawa U16 - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240571/skk-poloni
+ a-warszawa-u16-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240575@wozkosz
+DTSTAMP:20270227T111500Z
+DTSTART:20270227T111500Z
+DTEND:20270227T124500Z
+SUMMARY:SKK Polonia Warszawa U16 - Młodzieżowy Klub Sportowy \,\, Bator
+ y 18"
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240575/skk-poloni
+ a-warszawa-u16-mlodziezowy-klub-sportowy-batory-18
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240577@wozkosz
+DTSTAMP:20270305T163000Z
+DTSTART:20270305T163000Z
+DTEND:20270305T180000Z
+SUMMARY:SKS Basket Siedlce - SKK Polonia Warszawa U16
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240577/sks-basket
+ -siedlce-skk-polonia-warszawa-u16
+END:VEVENT
+END:VCALENDAR

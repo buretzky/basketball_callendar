@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KS Legion Legionowo U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-232955@wozkosz
+DTSTAMP:20260928T170000Z
+DTSTART:20260928T170000Z
+DTEND:20260928T183000Z
+SUMMARY:KS Legion Legionowo - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232955/ks-legion-
+ legionowo-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232964@wozkosz
+DTSTAMP:20261021T170000Z
+DTSTART:20261021T170000Z
+DTEND:20261021T183000Z
+SUMMARY:KS Legion Legionowo - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232964/ks-legion-
+ legionowo-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232963@wozkosz
+DTSTAMP:20261102T183000Z
+DTSTART:20261102T183000Z
+DTEND:20261102T200000Z
+SUMMARY:KS Legion Legionowo - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232963/ks-legion-
+ legionowo-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232973@wozkosz
+DTSTAMP:20261104T181500Z
+DTSTART:20261104T181500Z
+DTEND:20261104T194500Z
+SUMMARY:KS Legion Legionowo - Akademia Koszykówki Komorów - Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232973/ks-legion-
+ legionowo-akademia-koszykowki-komorow-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232975@wozkosz
+DTSTAMP:20261106T180000Z
+DTSTART:20261106T180000Z
+DTEND:20261106T193000Z
+SUMMARY:Polonia Warszawa - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232975/polonia-wa
+ rszawa-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232986@wozkosz
+DTSTAMP:20261115T090000Z
+DTSTART:20261115T090000Z
+DTEND:20261115T103000Z
+SUMMARY:GIM92 - AZS UW MBA Warszawa - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232986/gim92-azs-
+ uw-mba-warszawa-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232982@wozkosz
+DTSTAMP:20261118T181500Z
+DTSTART:20261118T181500Z
+DTEND:20261118T194500Z
+SUMMARY:KS Legion Legionowo - CarGlass Akademia Koszykówki HydroTruck Ra
+ dom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232982/ks-legion-
+ legionowo-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232991@wozkosz
+DTSTAMP:20261121T180000Z
+DTSTART:20261121T180000Z
+DTEND:20261121T193000Z
+SUMMARY:Profbud Legia Warszawa - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232991/profbud-le
+ gia-warszawa-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233009@wozkosz
+DTSTAMP:20261218T173000Z
+DTSTART:20261218T173000Z
+DTEND:20261218T190000Z
+SUMMARY:RKS Skra Warszawa - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233009/rks-skra-w
+ arszawa-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233018@wozkosz
+DTSTAMP:20270102T090000Z
+DTSTART:20270102T090000Z
+DTEND:20270102T103000Z
+SUMMARY:Akademia Koszykówki Komorów - Ożarów - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233018/akademia-k
+ oszykowki-komorow-ozarow-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232997@wozkosz
+DTSTAMP:20270105T150000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T163000Z
+SUMMARY:KS Legion Legionowo - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232997/ks-legion-
+ legionowo-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233000@wozkosz
+DTSTAMP:20270107T173000Z
+DTSTART:20270107T173000Z
+DTEND:20270107T190000Z
+SUMMARY:KKS Polonia I Warszawa - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233000/kks-poloni
+ a-i-warszawa-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233020@wozkosz
+DTSTAMP:20270111T180000Z
+DTSTART:20270111T180000Z
+DTEND:20270111T193000Z
+SUMMARY:KS Legion Legionowo - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233020/ks-legion-
+ legionowo-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233008@wozkosz
+DTSTAMP:20270114T184500Z
+DTSTART:20270114T184500Z
+DTEND:20270114T201500Z
+SUMMARY:Akademia Młodych Dzików Warszawa - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233008/akademia-m
+ lodych-dzikow-warszawa-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233027@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - KS Legion Legion
+ owo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233027/carglass-a
+ kademia-koszykowki-hydrotruck-radom-ks-legion-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233031@wozkosz
+DTSTAMP:20270125T180000Z
+DTSTART:20270125T180000Z
+DTEND:20270125T193000Z
+SUMMARY:KS Legion Legionowo - GIM92 - AZS UW MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233031/ks-legion-
+ legionowo-gim92-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233036@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) KS Legion Legionowo - Profbud Legia Warszaw
+ a
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233036/ks-legion-
+ legionowo-profbud-legia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233042@wozkosz
+DTSTAMP:20270301T180000Z
+DTSTART:20270301T180000Z
+DTEND:20270301T193000Z
+SUMMARY:PGE Znicz Basket Pruszków - KS Legion Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233042/pge-znicz-
+ basket-pruszkow-ks-legion-legionowo
+END:VEVENT
+END:VCALENDAR

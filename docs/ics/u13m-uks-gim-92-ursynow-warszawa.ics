@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS GIM 92 Ursynów Warszawa U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225509@wozkosz
+DTSTAMP:20260911T154000Z
+DTSTART:20260911T154000Z
+DTEND:20260911T171000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225509/uks-gim-92
+ -ursynow-warszawa-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225512@wozkosz
+DTSTAMP:20260912T073000Z
+DTSTART:20260912T073000Z
+DTEND:20260912T090000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225512/uks-gim-92
+ -ursynow-warszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225513@wozkosz
+DTSTAMP:20260913T143000Z
+DTSTART:20260913T143000Z
+DTEND:20260913T160000Z
+SUMMARY:Lajkers - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225513/lajkers-uk
+ s-gim-92-ursynow-warszawa
+END:VEVENT
+END:VCALENDAR

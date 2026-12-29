@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:GLKS Orzeł Nadarzyn U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236556@wozkosz
+DTSTAMP:20261025T113000Z
+DTSTART:20261025T113000Z
+DTEND:20261025T130000Z
+SUMMARY:GLKS Orzeł Nadarzyn - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236556/glks-orzel
+ -nadarzyn-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236558@wozkosz
+DTSTAMP:20261108T111500Z
+DTSTART:20261108T111500Z
+DTEND:20261108T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - GLKS Orzeł Nadarzyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236558/uks-gim-92
+ -ursynow-warszawa-glks-orzel-nadarzyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236565@wozkosz
+DTSTAMP:20261129T121500Z
+DTSTART:20261129T121500Z
+DTEND:20261129T134500Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - GLKS Orzeł Nadarzyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236565/uks-kaback
+ a-akademia-koszykowki-glks-orzel-nadarzyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236561@wozkosz
+DTSTAMP:20261213T113000Z
+DTSTART:20261213T113000Z
+DTEND:20261213T130000Z
+SUMMARY:GLKS Orzeł Nadarzyn - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236561/glks-orzel
+ -nadarzyn-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236571@wozkosz
+DTSTAMP:20261220T100000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T113000Z
+SUMMARY:MKS Grójec - GLKS Orzeł Nadarzyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236571/mks-grojec
+ -glks-orzel-nadarzyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236573@wozkosz
+DTSTAMP:20270110T113000Z
+DTSTART:20270110T113000Z
+DTEND:20270110T130000Z
+SUMMARY:GLKS Orzeł Nadarzyn - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236573/glks-orzel
+ -nadarzyn-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236576@wozkosz
+DTSTAMP:20270118T161500Z
+DTSTART:20270118T161500Z
+DTEND:20270118T174500Z
+SUMMARY:MKS Ochota Warszawa - GLKS Orzeł Nadarzyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236576/mks-ochota
+ -warszawa-glks-orzel-nadarzyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236580@wozkosz
+DTSTAMP:20270124T113000Z
+DTSTART:20270124T113000Z
+DTEND:20270124T130000Z
+SUMMARY:GLKS Orzeł Nadarzyn - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236580/glks-orzel
+ -nadarzyn-uks-kabacka-akademia-koszykowki
+END:VEVENT
+END:VCALENDAR

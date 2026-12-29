@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Młodych Dzików Warszawa Orange U17M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233045@wozkosz
+DTSTAMP:20260927T130000Z
+DTSTART:20260927T130000Z
+DTEND:20260927T143000Z
+SUMMARY:Wawerriors Warszawa - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233045/wawerriors
+ -warszawa-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233048@wozkosz
+DTSTAMP:20261004T100000Z
+DTSTART:20261004T100000Z
+DTEND:20261004T113000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233048/akademia-m
+ lodych-dzikow-warszawa-orange-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233052@wozkosz
+DTSTAMP:20261017T120000Z
+DTSTART:20261017T120000Z
+DTEND:20261017T133000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Akademia Młodych Dzików Warsz
+ awa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233052/mks-swit-n
+ owy-dwor-mazowiecki-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233060@wozkosz
+DTSTAMP:20261115T130000Z
+DTSTART:20261115T130000Z
+DTEND:20261115T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233060/akademia-m
+ lodych-dzikow-warszawa-orange-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233063@wozkosz
+DTSTAMP:20261121T140000Z
+DTSTART:20261121T140000Z
+DTEND:20261121T153000Z
+SUMMARY:MUKS Piaseczno - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233063/muks-piase
+ czno-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233058@wozkosz
+DTSTAMP:20261201T173000Z
+DTSTART:20261201T173000Z
+DTEND:20261201T190000Z
+SUMMARY:SKS Basket Siedlce - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233058/sks-basket
+ -siedlce-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233067@wozkosz
+DTSTAMP:20261206T130000Z
+DTSTART:20261206T130000Z
+DTEND:20261206T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - MKS Świt Nowy Dwór 
+ Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233067/akademia-m
+ lodych-dzikow-warszawa-orange-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233073@wozkosz
+DTSTAMP:20261220T133000Z
+DTSTART:20261220T133000Z
+DTEND:20261220T150000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233073/akademia-m
+ lodych-dzikow-warszawa-orange-sks-basket-siedlce
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234053@wozkosz
+DTSTAMP:20260927T110000Z
+DTSTART:20260927T110000Z
+DTEND:20260927T123000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234053/uks-la-bas
+ ket-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234055@wozkosz
+DTSTAMP:20261004T170000Z
+DTSTART:20261004T170000Z
+DTEND:20261004T183000Z
+SUMMARY:Akademia Koszykówki Komorów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234055/akademia-k
+ oszykowki-komorow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234062@wozkosz
+DTSTAMP:20261011T093000Z
+DTSTART:20261011T093000Z
+DTEND:20261011T110000Z
+SUMMARY:uks LA BASKET Warszawa - CarGlass Akademia Koszykówki HydroTruck
+  Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234062/uks-la-bas
+ ket-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234066@wozkosz
+DTSTAMP:20261017T080000Z
+DTSTART:20261017T080000Z
+DTEND:20261017T093000Z
+SUMMARY:MUKS Basket Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234066/muks-baske
+ t-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234071@wozkosz
+DTSTAMP:20261025T090000Z
+DTSTART:20261025T090000Z
+DTEND:20261025T103000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234071/uks-la-bas
+ ket-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234077@wozkosz
+DTSTAMP:20261108T151500Z
+DTSTART:20261108T151500Z
+DTEND:20261108T164500Z
+SUMMARY:Warsaw Basketball Elite - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234077/warsaw-bas
+ ketball-elite-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234080@wozkosz
+DTSTAMP:20261115T101500Z
+DTSTART:20261115T101500Z
+DTEND:20261115T114500Z
+SUMMARY:uks LA BASKET Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234080/uks-la-bas
+ ket-warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234088@wozkosz
+DTSTAMP:20261121T123000Z
+DTSTART:20261121T123000Z
+DTEND:20261121T140000Z
+SUMMARY:Wawerriors Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234088/wawerriors
+ -warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234089@wozkosz
+DTSTAMP:20261206T083000Z
+DTSTART:20261206T083000Z
+DTEND:20261206T100000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234089/uks-la-bas
+ ket-warszawa-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234100@wozkosz
+DTSTAMP:20261220T120000Z
+DTSTART:20261220T120000Z
+DTEND:20261220T133000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234100/uks-la-bas
+ ket-warszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234098@wozkosz
+DTSTAMP:20261221T183000Z
+DTSTART:20261221T183000Z
+DTEND:20261221T200000Z
+SUMMARY:MKS Pruszków - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234098/mks-pruszk
+ ow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234107@wozkosz
+DTSTAMP:20270102T140000Z
+DTSTART:20270102T140000Z
+DTEND:20270102T153000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - uks LA BASKET Wa
+ rszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234107/carglass-a
+ kademia-koszykowki-hydrotruck-radom-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234116@wozkosz
+DTSTAMP:20270116T093000Z
+DTSTART:20270116T093000Z
+DTEND:20270116T110000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234116/akademia-m
+ lodych-dzikow-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234111@wozkosz
+DTSTAMP:20270118T183000Z
+DTSTART:20270118T183000Z
+DTEND:20270118T200000Z
+SUMMARY:uks LA BASKET Warszawa - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234111/uks-la-bas
+ ket-warszawa-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234122@wozkosz
+DTSTAMP:20270124T120000Z
+DTSTART:20270124T120000Z
+DTEND:20270124T133000Z
+SUMMARY:uks LA BASKET Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234122/uks-la-bas
+ ket-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234125@wozkosz
+DTSTAMP:20270221T153000Z
+DTSTART:20270221T153000Z
+DTEND:20270221T170000Z
+SUMMARY:AK Legii Warszawa SJ - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234125/ak-legii-w
+ arszawa-sj-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234133@wozkosz
+DTSTAMP:20270228T120000Z
+DTSTART:20270228T120000Z
+DTEND:20270228T133000Z
+SUMMARY:uks LA BASKET Warszawa - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234133/uks-la-bas
+ ket-warszawa-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234134@wozkosz
+DTSTAMP:20270307T090000Z
+DTSTART:20270307T090000Z
+DTEND:20270307T103000Z
+SUMMARY:MKS Ochota Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234134/mks-ochota
+ -warszawa-uks-la-basket-warszawa
+END:VEVENT
+END:VCALENDAR

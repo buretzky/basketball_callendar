@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KKS Polonia III Warszawa U19M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-232523@wozkosz
+DTSTAMP:20261004T080000Z
+DTSTART:20261004T080000Z
+DTEND:20261004T093000Z
+SUMMARY:KKS Polonia III Warszawa - KKS Polonia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232523/kks-poloni
+ a-iii-warszawa-kks-polonia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232527@wozkosz
+DTSTAMP:20261105T183000Z
+DTSTART:20261105T183000Z
+DTEND:20261105T200000Z
+SUMMARY:uks LA BASKET Warszawa - KKS Polonia III Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232527/uks-la-bas
+ ket-warszawa-kks-polonia-iii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232528@wozkosz
+DTSTAMP:20261112T193000Z
+DTSTART:20261112T193000Z
+DTEND:20261112T210000Z
+SUMMARY:KKS Polonia III Warszawa - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232528/kks-poloni
+ a-iii-warszawa-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232535@wozkosz
+DTSTAMP:20261207T160000Z
+DTSTART:20261207T160000Z
+DTEND:20261207T173000Z
+SUMMARY:Profbud Legia II Warszawa - KKS Polonia III Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232535/profbud-le
+ gia-ii-warszawa-kks-polonia-iii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232533@wozkosz
+DTSTAMP:20261210T193000Z
+DTSTART:20261210T193000Z
+DTEND:20261210T210000Z
+SUMMARY:KKS Polonia III Warszawa - UKS GIM 92 Ursynów Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232533/kks-poloni
+ a-iii-warszawa-uks-gim-92-ursynow-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232542@wozkosz
+DTSTAMP:20270114T193000Z
+DTSTART:20270114T193000Z
+DTEND:20270114T210000Z
+SUMMARY:KKS Polonia III Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232542/kks-poloni
+ a-iii-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232538@wozkosz
+DTSTAMP:20270121T193000Z
+DTSTART:20270121T193000Z
+DTEND:20270121T210000Z
+SUMMARY:KKS Polonia II Warszawa - KKS Polonia III Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232538/kks-poloni
+ a-ii-warszawa-kks-polonia-iii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232543@wozkosz
+DTSTAMP:20270124T090000Z
+DTSTART:20270124T090000Z
+DTEND:20270124T103000Z
+SUMMARY:Polonia Warszawa - KKS Polonia III Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232543/polonia-wa
+ rszawa-kks-polonia-iii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232548@wozkosz
+DTSTAMP:20270301T180000Z
+DTSTART:20270301T180000Z
+DTEND:20270301T193000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa II - KKS Polonia III Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232548/uks-gim-92
+ -ursynow-warszawa-ii-kks-polonia-iii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232550@wozkosz
+DTSTAMP:20270314T230000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:(godzina nieustalona) KKS Polonia III Warszawa - Profbud Legia II
+  Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232550/kks-poloni
+ a-iii-warszawa-profbud-legia-ii-warszawa
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Klub Sportowy Greens Słupno U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236112@wozkosz
+DTSTAMP:20261021T143000Z
+DTSTART:20261021T143000Z
+DTEND:20261021T160000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236112/gkk-grodzi
+ sk-mazowiecki-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236113@wozkosz
+DTSTAMP:20261107T113000Z
+DTSTART:20261107T113000Z
+DTEND:20261107T130000Z
+SUMMARY:Akademia Koszykówki Ożarów - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236113/akademia-k
+ oszykowki-ozarow-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236122@wozkosz
+DTSTAMP:20261119T163000Z
+DTSTART:20261119T163000Z
+DTEND:20261119T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236122/klub-sport
+ owy-greens-slupno-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236124@wozkosz
+DTSTAMP:20261129T110000Z
+DTSTART:20261129T110000Z
+DTEND:20261129T123000Z
+SUMMARY:UKS MKK Siedlce - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236124/uks-mkk-si
+ edlce-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236131@wozkosz
+DTSTAMP:20261210T163000Z
+DTSTART:20261210T163000Z
+DTEND:20261210T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236131/klub-sport
+ owy-greens-slupno-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236135@wozkosz
+DTSTAMP:20261220T150000Z
+DTSTART:20261220T150000Z
+DTEND:20261220T163000Z
+SUMMARY:AK KUSY Łomianki - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236135/ak-kusy-lo
+ mianki-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236140@wozkosz
+DTSTAMP:20270107T163000Z
+DTSTART:20270107T163000Z
+DTEND:20270107T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - Akademia Koszykówki Warriors Wars
+ zawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236140/klub-sport
+ owy-greens-slupno-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236149@wozkosz
+DTSTAMP:20270121T163000Z
+DTSTART:20270121T163000Z
+DTEND:20270121T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - Akademia Sportu Trójka Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236149/klub-sport
+ owy-greens-slupno-akademia-sportu-trojka-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236157@wozkosz
+DTSTAMP:20270218T163000Z
+DTSTART:20270218T163000Z
+DTEND:20270218T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236157/klub-sport
+ owy-greens-slupno-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236158@wozkosz
+DTSTAMP:20270225T163000Z
+DTSTART:20270225T163000Z
+DTEND:20270225T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236158/klub-sport
+ owy-greens-slupno-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236146@wozkosz
+DTSTAMP:20270228T130000Z
+DTSTART:20270228T130000Z
+DTEND:20270228T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236146/akademia-m
+ lodych-dzikow-warszawa-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236167@wozkosz
+DTSTAMP:20270311T230000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Klub Sportowy Gr
+ eens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236167/sp-65-wars
+ zawa-zoliborz-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236169@wozkosz
+DTSTAMP:20270318T163000Z
+DTSTART:20270318T163000Z
+DTEND:20270318T180000Z
+SUMMARY:Klub Sportowy Greens Słupno - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236169/klub-sport
+ owy-greens-slupno-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236176@wozkosz
+DTSTAMP:20270410T080000Z
+DTSTART:20270410T080000Z
+DTEND:20270410T093000Z
+SUMMARY:uks LA BASKET Warszawa - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236176/uks-la-bas
+ ket-warszawa-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236180@wozkosz
+DTSTAMP:20270422T153000Z
+DTSTART:20270422T153000Z
+DTEND:20270422T170000Z
+SUMMARY:Klub Sportowy Greens Słupno - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236180/klub-sport
+ owy-greens-slupno-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236185@wozkosz
+DTSTAMP:20270508T143000Z
+DTSTART:20270508T143000Z
+DTEND:20270508T160000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - Klub Sportowy Greens Sł
+ upno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236185/akademia-k
+ oszykowki-warriors-warszawa-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236191@wozkosz
+DTSTAMP:20270513T153000Z
+DTSTART:20270513T153000Z
+DTEND:20270513T170000Z
+SUMMARY:Klub Sportowy Greens Słupno - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236191/klub-sport
+ owy-greens-slupno-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236194@wozkosz
+DTSTAMP:20270520T220000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - Klub Sp
+ ortowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236194/akademia-s
+ portu-trojka-legionowo-klub-sportowy-greens-slupno
+END:VEVENT
+END:VCALENDAR

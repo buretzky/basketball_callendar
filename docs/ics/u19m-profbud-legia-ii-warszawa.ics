@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Profbud Legia II Warszawa U19M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-232524@wozkosz
+DTSTAMP:20261005T170000Z
+DTSTART:20261005T170000Z
+DTEND:20261005T183000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa II - Profbud Legia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232524/uks-gim-92
+ -ursynow-warszawa-ii-profbud-legia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232525@wozkosz
+DTSTAMP:20261021T160000Z
+DTSTART:20261021T160000Z
+DTEND:20261021T173000Z
+SUMMARY:Polonia Warszawa - Profbud Legia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232525/polonia-wa
+ rszawa-profbud-legia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232530@wozkosz
+DTSTAMP:20261109T150000Z
+DTSTART:20261109T150000Z
+DTEND:20261109T163000Z
+SUMMARY:Profbud Legia II Warszawa - KKS Polonia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232530/profbud-le
+ gia-ii-warszawa-kks-polonia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232532@wozkosz
+DTSTAMP:20261119T183000Z
+DTSTART:20261119T183000Z
+DTEND:20261119T200000Z
+SUMMARY:uks LA BASKET Warszawa - Profbud Legia II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232532/uks-la-bas
+ ket-warszawa-profbud-legia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232535@wozkosz
+DTSTAMP:20261207T160000Z
+DTSTART:20261207T160000Z
+DTEND:20261207T173000Z
+SUMMARY:Profbud Legia II Warszawa - KKS Polonia III Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232535/profbud-le
+ gia-ii-warszawa-kks-polonia-iii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232539@wozkosz
+DTSTAMP:20261221T173000Z
+DTSTART:20261221T173000Z
+DTEND:20261221T190000Z
+SUMMARY:Profbud Legia II Warszawa - UKS GIM 92 Ursynów Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232539/profbud-le
+ gia-ii-warszawa-uks-gim-92-ursynow-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232540@wozkosz
+DTSTAMP:20270111T150000Z
+DTSTART:20270111T150000Z
+DTEND:20270111T163000Z
+SUMMARY:Profbud Legia II Warszawa - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232540/profbud-le
+ gia-ii-warszawa-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232545@wozkosz
+DTSTAMP:20270117T230000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:(godzina nieustalona) KKS Polonia II Warszawa - Profbud Legia II 
+ Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232545/kks-poloni
+ a-ii-warszawa-profbud-legia-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232547@wozkosz
+DTSTAMP:20270228T230000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:(godzina nieustalona) Profbud Legia II Warszawa - uks LA BASKET W
+ arszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232547/profbud-le
+ gia-ii-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232550@wozkosz
+DTSTAMP:20270314T230000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:(godzina nieustalona) KKS Polonia III Warszawa - Profbud Legia II
+  Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232550/kks-poloni
+ a-iii-warszawa-profbud-legia-ii-warszawa
+END:VEVENT
+END:VCALENDAR

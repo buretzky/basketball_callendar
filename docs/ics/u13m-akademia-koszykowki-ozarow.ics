@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Koszykówki Ożarów U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233225@wozkosz
+DTSTAMP:20261003T080000Z
+DTSTART:20261003T080000Z
+DTEND:20261003T093000Z
+SUMMARY:Akademia Koszykówki Ożarów - Uczniowski Klub Sportowy New Bask
+ et Gostynin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233225/akademia-k
+ oszykowki-ozarow-uczniowski-klub-sportowy-new-basket-gostynin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233229@wozkosz
+DTSTAMP:20261010T100000Z
+DTSTART:20261010T100000Z
+DTEND:20261010T113000Z
+SUMMARY:Polonia Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233229/polonia-wa
+ rszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233235@wozkosz
+DTSTAMP:20261107T133000Z
+DTSTART:20261107T133000Z
+DTEND:20261107T150000Z
+SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233235/akademia-k
+ oszykowki-ozarow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233230@wozkosz
+DTSTAMP:20261114T094500Z
+DTSTART:20261114T094500Z
+DTEND:20261114T111500Z
+SUMMARY:Akademia Koszykówki Ożarów - Miejski Klub Koszykówki w Górze
+  Kalwarii
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233230/akademia-k
+ oszykowki-ozarow-miejski-klub-koszykowki-w-gorze-kalwarii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233237@wozkosz
+DTSTAMP:20261121T120000Z
+DTSTART:20261121T120000Z
+DTEND:20261121T133000Z
+SUMMARY:SKS Basket Siedlce - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233237/sks-basket
+ -siedlce-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233240@wozkosz
+DTSTAMP:20261129T100000Z
+DTSTART:20261129T100000Z
+DTEND:20261129T113000Z
+SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - Akademia Koszyków
+ ki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233240/uczniowski
+ -klub-sportowy-new-basket-gostynin-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233244@wozkosz
+DTSTAMP:20261220T090000Z
+DTSTART:20261220T090000Z
+DTEND:20261220T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233244/akademia-k
+ oszykowki-ozarow-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233245@wozkosz
+DTSTAMP:20270108T170000Z
+DTSTART:20270108T170000Z
+DTEND:20270108T183000Z
+SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - Akademia Koszykówki
+  Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233245/miejski-kl
+ ub-koszykowki-w-gorze-kalwarii-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233250@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233250/uks-la-bas
+ ket-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233252@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:Akademia Koszykówki Ożarów - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233252/akademia-k
+ oszykowki-ozarow-sks-basket-siedlce
+END:VEVENT
+END:VCALENDAR

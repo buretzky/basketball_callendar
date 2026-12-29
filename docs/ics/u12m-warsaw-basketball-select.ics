@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Warsaw Basketball Select U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236467@wozkosz
+DTSTAMP:20261022T153000Z
+DTSTART:20261022T153000Z
+DTEND:20261022T170000Z
+SUMMARY:Lajkers - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236467/lajkers-wa
+ rsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236465@wozkosz
+DTSTAMP:20261024T120000Z
+DTSTART:20261024T120000Z
+DTEND:20261024T133000Z
+SUMMARY:Warsaw Basketball Select - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236465/warsaw-bas
+ ketball-select-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236474@wozkosz
+DTSTAMP:20261114T170000Z
+DTSTART:20261114T170000Z
+DTEND:20261114T183000Z
+SUMMARY:Warsaw Basketball Select - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236474/warsaw-bas
+ ketball-select-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236478@wozkosz
+DTSTAMP:20261118T173000Z
+DTSTART:20261118T173000Z
+DTEND:20261118T190000Z
+SUMMARY:MKS Pruszków - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236478/mks-pruszk
+ ow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236489@wozkosz
+DTSTAMP:20261205T113000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T130000Z
+SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236489/ak-legii-w
+ arszawa-sj-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236483@wozkosz
+DTSTAMP:20261219T180000Z
+DTSTART:20261219T180000Z
+DTEND:20261219T193000Z
+SUMMARY:Warsaw Basketball Select - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236483/warsaw-bas
+ ketball-select-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236492@wozkosz
+DTSTAMP:20261220T140000Z
+DTSTART:20261220T140000Z
+DTEND:20261220T153000Z
+SUMMARY:Warsaw Basketball Select - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236492/warsaw-bas
+ ketball-select-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236500@wozkosz
+DTSTAMP:20270107T160000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T173000Z
+SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236500/kks-redcit
+ y-zyrardow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236501@wozkosz
+DTSTAMP:20270116T130000Z
+DTSTART:20270116T130000Z
+DTEND:20270116T143000Z
+SUMMARY:Warsaw Basketball Select - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236501/warsaw-bas
+ ketball-select-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236512@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236512/warsaw-bas
+ ketball-select-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236519@wozkosz
+DTSTAMP:20270227T083000Z
+DTSTART:20270227T083000Z
+DTEND:20270227T100000Z
+SUMMARY:Akademia Koszykówki Komorów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236519/akademia-k
+ oszykowki-komorow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236510@wozkosz
+DTSTAMP:20270307T090000Z
+DTSTART:20270307T090000Z
+DTEND:20270307T103000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236510/akademia-m
+ lodych-dzikow-warszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236523@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236523/warsaw-bas
+ ketball-select-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236528@wozkosz
+DTSTAMP:20270320T110000Z
+DTSTART:20270320T110000Z
+DTEND:20270320T123000Z
+SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236528/muks-baske
+ t-warszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236534@wozkosz
+DTSTAMP:20270402T220000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - AK Legii Warszaw
+ a SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236534/warsaw-bas
+ ketball-select-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236537@wozkosz
+DTSTAMP:20270417T080000Z
+DTSTART:20270417T080000Z
+DTEND:20270417T093000Z
+SUMMARY:Polonia Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236537/polonia-wa
+ rszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236545@wozkosz
+DTSTAMP:20270507T220000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - KKS RedCity Żyr
+ ardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236545/warsaw-bas
+ ketball-select-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236546@wozkosz
+DTSTAMP:20270523T090000Z
+DTSTART:20270523T090000Z
+DTEND:20270523T103000Z
+SUMMARY:MKS Piotrówka Radom - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236546/mks-piotro
+ wka-radom-warsaw-basketball-select
+END:VEVENT
+END:VCALENDAR

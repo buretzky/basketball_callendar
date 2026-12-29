@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS MKK Siedlce U14K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-232411@wozkosz
+DTSTAMP:20261017T083000Z
+DTSTART:20261017T083000Z
+DTEND:20261017T100000Z
+SUMMARY:Akademia Koszykówki Ożarów - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232411/akademia-k
+ oszykowki-ozarow-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232416@wozkosz
+DTSTAMP:20261025T090000Z
+DTSTART:20261025T090000Z
+DTEND:20261025T103000Z
+SUMMARY:UKS MKK Siedlce - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232416/uks-mkk-si
+ edlce-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232420@wozkosz
+DTSTAMP:20261113T160000Z
+DTSTART:20261113T160000Z
+DTEND:20261113T173000Z
+SUMMARY:UKS 4 Łomża - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232420/uks-4-lomz
+ a-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232423@wozkosz
+DTSTAMP:20261129T090000Z
+DTSTART:20261129T090000Z
+DTEND:20261129T103000Z
+SUMMARY:UKS MKK Siedlce - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232423/uks-mkk-si
+ edlce-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232429@wozkosz
+DTSTAMP:20261213T083000Z
+DTSTART:20261213T083000Z
+DTEND:20261213T100000Z
+SUMMARY:UKS LA BASKET/4 Ursus Warszawa - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232429/uks-la-bas
+ ket-4-ursus-warszawa-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232430@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232430/mpkk-sokol
+ ow-s-a-sokolow-podlaski-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232437@wozkosz
+DTSTAMP:20270124T090000Z
+DTSTART:20270124T090000Z
+DTEND:20270124T103000Z
+SUMMARY:UKS MKK Siedlce - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232437/uks-mkk-si
+ edlce-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232439@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:UKS MKK Siedlce - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232439/uks-mkk-si
+ edlce-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232444@wozkosz
+DTSTAMP:20270227T173000Z
+DTSTART:20270227T173000Z
+DTEND:20270227T190000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232444/akademia-k
+ oszykowki-warriors-warszawa-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232448@wozkosz
+DTSTAMP:20270314T100000Z
+DTSTART:20270314T100000Z
+DTEND:20270314T113000Z
+SUMMARY:UKS MKK Siedlce - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232448/uks-mkk-si
+ edlce-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232451@wozkosz
+DTSTAMP:20270407T153000Z
+DTSTART:20270407T153000Z
+DTEND:20270407T170000Z
+SUMMARY:UKS Huragan Wołomin - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232451/uks-huraga
+ n-wolomin-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232457@wozkosz
+DTSTAMP:20270418T080000Z
+DTSTART:20270418T080000Z
+DTEND:20270418T093000Z
+SUMMARY:UKS MKK Siedlce - UKS LA BASKET/4 Ursus Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232457/uks-mkk-si
+ edlce-uks-la-basket-4-ursus-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232458@wozkosz
+DTSTAMP:20270509T080000Z
+DTSTART:20270509T080000Z
+DTEND:20270509T093000Z
+SUMMARY:UKS MKK Siedlce - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232458/uks-mkk-si
+ edlce-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232465@wozkosz
+DTSTAMP:20270516T143000Z
+DTSTART:20270516T143000Z
+DTEND:20270516T160000Z
+SUMMARY:AK Legii Warszawa SJ - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232465/ak-legii-w
+ arszawa-sj-uks-mkk-siedlce
+END:VEVENT
+END:VCALENDAR

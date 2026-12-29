@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Białołęka Warszawa U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225515@wozkosz
+DTSTAMP:20260911T150000Z
+DTSTART:20260911T150000Z
+DTEND:20260911T163000Z
+SUMMARY:UKS Białołęka Warszawa - Brwinowska Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225515/uks-bialol
+ eka-warszawa-brwinowska-akademia-koszykowki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225517@wozkosz
+DTSTAMP:20260913T123000Z
+DTSTART:20260913T123000Z
+DTEND:20260913T140000Z
+SUMMARY:MKS Piotrówka Radom - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225517/mks-piotro
+ wka-radom-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233136@wozkosz
+DTSTAMP:20261004T080000Z
+DTSTART:20261004T080000Z
+DTEND:20261004T093000Z
+SUMMARY:MUKS Basket Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233136/muks-baske
+ t-warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233141@wozkosz
+DTSTAMP:20261010T101500Z
+DTSTART:20261010T101500Z
+DTEND:20261010T114500Z
+SUMMARY:UKS Białołęka Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233141/uks-bialol
+ eka-warszawa-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233147@wozkosz
+DTSTAMP:20261017T120000Z
+DTSTART:20261017T120000Z
+DTEND:20261017T133000Z
+SUMMARY:Warsaw Basketball Select - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233147/warsaw-bas
+ ketball-select-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233150@wozkosz
+DTSTAMP:20261026T173000Z
+DTSTART:20261026T173000Z
+DTEND:20261026T190000Z
+SUMMARY:MKS Pruszków - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233150/mks-pruszk
+ ow-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233159@wozkosz
+DTSTAMP:20261114T111500Z
+DTSTART:20261114T111500Z
+DTEND:20261114T124500Z
+SUMMARY:MKS Piotrówka Radom - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233159/mks-piotro
+ wka-radom-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233168@wozkosz
+DTSTAMP:20261121T090000Z
+DTSTART:20261121T090000Z
+DTEND:20261121T103000Z
+SUMMARY:UKS Białołęka Warszawa - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233168/uks-bialol
+ eka-warszawa-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233158@wozkosz
+DTSTAMP:20261206T155000Z
+DTSTART:20261206T155000Z
+DTEND:20261206T172000Z
+SUMMARY:Akademia Koszykówki Komorów - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233158/akademia-k
+ oszykowki-komorow-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233170@wozkosz
+DTSTAMP:20261210T173000Z
+DTSTART:20261210T173000Z
+DTEND:20261210T190000Z
+SUMMARY:UKS Białołęka Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233170/uks-bialol
+ eka-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233181@wozkosz
+DTSTAMP:20261217T154500Z
+DTSTART:20261217T154500Z
+DTEND:20261217T171500Z
+SUMMARY:UKS Białołęka Warszawa - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233181/uks-bialol
+ eka-warszawa-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233192@wozkosz
+DTSTAMP:20270109T090000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T103000Z
+SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233192/uks-bialol
+ eka-warszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233177@wozkosz
+DTSTAMP:20270110T090000Z
+DTSTART:20270110T090000Z
+DTEND:20270110T103000Z
+SUMMARY:UKS Białołęka Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233177/uks-bialol
+ eka-warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233195@wozkosz
+DTSTAMP:20270116T112500Z
+DTSTART:20270116T112500Z
+DTEND:20270116T125500Z
+SUMMARY:UKS Białołęka Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233195/uks-bialol
+ eka-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233186@wozkosz
+DTSTAMP:20270123T110000Z
+DTSTART:20270123T110000Z
+DTEND:20270123T123000Z
+SUMMARY:AZS UW-MBA Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233186/azs-uw-mba
+ -warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233204@wozkosz
+DTSTAMP:20270221T132000Z
+DTSTART:20270221T132000Z
+DTEND:20270221T145000Z
+SUMMARY:UKS Białołęka Warszawa - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233204/uks-bialol
+ eka-warszawa-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233213@wozkosz
+DTSTAMP:20270227T093000Z
+DTSTART:20270227T093000Z
+DTEND:20270227T110000Z
+SUMMARY:UKS Jedynka Marki - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233213/uks-jedynk
+ a-marki-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233203@wozkosz
+DTSTAMP:20270304T154500Z
+DTSTART:20270304T154500Z
+DTEND:20270304T171500Z
+SUMMARY:UKS Białołęka Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233203/uks-bialol
+ eka-warszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233215@wozkosz
+DTSTAMP:20270306T090000Z
+DTSTART:20270306T090000Z
+DTEND:20270306T103000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233215/akademia-m
+ lodych-dzikow-warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233222@wozkosz
+DTSTAMP:20270321T153000Z
+DTSTART:20270321T153000Z
+DTEND:20270321T170000Z
+SUMMARY:AK Legii Warszawa SJ - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233222/ak-legii-w
+ arszawa-sj-uks-bialoleka-warszawa
+END:VEVENT
+END:VCALENDAR

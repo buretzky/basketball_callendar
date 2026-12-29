@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wawerriors Warszawa II U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234229@wozkosz
+DTSTAMP:20260926T083000Z
+DTSTART:20260926T083000Z
+DTEND:20260926T100000Z
+SUMMARY:KKS RedCity Żyrardów - Wawerriors Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234229/kks-redcit
+ y-zyrardow-wawerriors-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234232@wozkosz
+DTSTAMP:20261003T130000Z
+DTSTART:20261003T130000Z
+DTEND:20261003T143000Z
+SUMMARY:Wawerriors Warszawa II - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234232/wawerriors
+ -warszawa-ii-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234238@wozkosz
+DTSTAMP:20261024T140000Z
+DTSTART:20261024T140000Z
+DTEND:20261024T153000Z
+SUMMARY:Wawerriors Warszawa II - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234238/wawerriors
+ -warszawa-ii-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234241@wozkosz
+DTSTAMP:20261107T110000Z
+DTSTART:20261107T110000Z
+DTEND:20261107T123000Z
+SUMMARY:Wisła Płock Basketball - Wawerriors Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234241/wisla-ploc
+ k-basketball-wawerriors-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234244@wozkosz
+DTSTAMP:20261114T114500Z
+DTSTART:20261114T114500Z
+DTEND:20261114T131500Z
+SUMMARY:Wawerriors Warszawa II - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234244/wawerriors
+ -warszawa-ii-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234247@wozkosz
+DTSTAMP:20261121T111500Z
+DTSTART:20261121T111500Z
+DTEND:20261121T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - Wawerriors Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234247/uks-gim-92
+ -ursynow-warszawa-wawerriors-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234253@wozkosz
+DTSTAMP:20261213T120000Z
+DTSTART:20261213T120000Z
+DTEND:20261213T133000Z
+SUMMARY:Warsaw Basketball Select - Wawerriors Warszawa II
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234253/warsaw-bas
+ ketball-select-wawerriors-warszawa-ii
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234256@wozkosz
+DTSTAMP:20261219T120000Z
+DTSTART:20261219T120000Z
+DTEND:20261219T133000Z
+SUMMARY:Wawerriors Warszawa II - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234256/wawerriors
+ -warszawa-ii-wisla-plock-basketball
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Probasket MOSiR Mińsk Mazowiecki U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236613@wozkosz
+DTSTAMP:20261017T130000Z
+DTSTART:20261017T130000Z
+DTEND:20261017T143000Z
+SUMMARY:Uczniowski Klub Sportowy JEDYNKA Przasnysz - UKS Probasket MOSiR 
+ Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236613/uczniowski
+ -klub-sportowy-jedynka-przasnysz-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236619@wozkosz
+DTSTAMP:20261107T090000Z
+DTSTART:20261107T090000Z
+DTEND:20261107T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Team Tigers Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236619/uks-probas
+ ket-mosir-minsk-mazowiecki-team-tigers-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236621@wozkosz
+DTSTAMP:20261121T090000Z
+DTSTART:20261121T090000Z
+DTEND:20261121T103000Z
+SUMMARY:uks LA BASKET Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236621/uks-la-bas
+ ket-warszawa-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236624@wozkosz
+DTSTAMP:20261128T090000Z
+DTSTART:20261128T090000Z
+DTEND:20261128T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236624/uks-probas
+ ket-mosir-minsk-mazowiecki-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236634@wozkosz
+DTSTAMP:20270107T230000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:(godzina nieustalona) Team Tigers Radom - UKS Probasket MOSiR Mi
+ ńsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236634/team-tiger
+ s-radom-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236628@wozkosz
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T193000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Uczniowski Klub Sportowy 
+ JEDYNKA Przasnysz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236628/uks-probas
+ ket-mosir-minsk-mazowiecki-uczniowski-klub-sportowy-jedynka-przasnysz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236636@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236636/uks-probas
+ ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236639@wozkosz
+DTSTAMP:20270122T160000Z
+DTSTART:20270122T160000Z
+DTEND:20270122T173000Z
+SUMMARY:MUKS Piaseczno - UKS Probasket MOSiR Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236639/muks-piase
+ czno-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+END:VCALENDAR

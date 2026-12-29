@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Klub Sportowy Raszyn U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234988@wozkosz
+DTSTAMP:20261007T163000Z
+DTSTART:20261007T163000Z
+DTEND:20261007T180000Z
+SUMMARY:MKS Ochota Warszawa - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234988/mks-ochota
+ -warszawa-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234989@wozkosz
+DTSTAMP:20261025T090000Z
+DTSTART:20261025T090000Z
+DTEND:20261025T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234989/akademia-k
+ oszykowki-ozarow-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234994@wozkosz
+DTSTAMP:20261107T100000Z
+DTSTART:20261107T100000Z
+DTEND:20261107T113000Z
+SUMMARY:Klub Sportowy Raszyn - Sokół-Żubry Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234994/klub-sport
+ owy-raszyn-sokol-zubry-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234996@wozkosz
+DTSTAMP:20261115T111500Z
+DTSTART:20261115T111500Z
+DTEND:20261115T124500Z
+SUMMARY:AZS UW-MBA II Warszawa - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234996/azs-uw-mba
+ -ii-warszawa-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234999@wozkosz
+DTSTAMP:20261122T130000Z
+DTSTART:20261122T130000Z
+DTEND:20261122T143000Z
+SUMMARY:Klub Sportowy Raszyn - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234999/klub-sport
+ owy-raszyn-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235003@wozkosz
+DTSTAMP:20261203T180000Z
+DTSTART:20261203T180000Z
+DTEND:20261203T193000Z
+SUMMARY:Klub Sportowy Raszyn - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235003/klub-sport
+ owy-raszyn-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235004@wozkosz
+DTSTAMP:20261213T120000Z
+DTSTART:20261213T120000Z
+DTEND:20261213T133000Z
+SUMMARY:Klub Sportowy Raszyn - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235004/klub-sport
+ owy-raszyn-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235011@wozkosz
+DTSTAMP:20270116T100000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T113000Z
+SUMMARY:Klub Sportowy Raszyn - AZS UW-MBA II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235011/klub-sport
+ owy-raszyn-azs-uw-mba-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235009@wozkosz
+DTSTAMP:20270120T170000Z
+DTSTART:20270120T170000Z
+DTEND:20270120T183000Z
+SUMMARY:Sokół-Żubry Ostrów Mazowiecka - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235009/sokol-zubr
+ y-ostrow-mazowiecka-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235014@wozkosz
+DTSTAMP:20270121T173000Z
+DTSTART:20270121T173000Z
+DTEND:20270121T190000Z
+SUMMARY:SKS Basket Siedlce - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235014/sks-basket
+ -siedlce-klub-sportowy-raszyn
+END:VEVENT
+END:VCALENDAR

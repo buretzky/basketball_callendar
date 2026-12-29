@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Młodych Dzików Warszawa White U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233284@wozkosz
+DTSTAMP:20261017T120000Z
+DTSTART:20261017T120000Z
+DTEND:20261017T133000Z
+SUMMARY:Akademia Młodych Dzików Warszawa White - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233284/akademia-m
+ lodych-dzikow-warszawa-white-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233287@wozkosz
+DTSTAMP:20261025T130000Z
+DTSTART:20261025T130000Z
+DTEND:20261025T143000Z
+SUMMARY:Akademia Młodych Dzików Warszawa White - MKS Świt Nowy Dwór M
+ azowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233287/akademia-m
+ lodych-dzikow-warszawa-white-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233290@wozkosz
+DTSTAMP:20261107T093000Z
+DTSTART:20261107T093000Z
+DTEND:20261107T110000Z
+SUMMARY:Akademia Młodych Dzików Warszawa White - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233290/akademia-m
+ lodych-dzikow-warszawa-white-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233299@wozkosz
+DTSTAMP:20261114T090000Z
+DTSTART:20261114T090000Z
+DTEND:20261114T103000Z
+SUMMARY:Lajkers - Akademia Młodych Dzików Warszawa White
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233299/lajkers-ak
+ ademia-mlodych-dzikow-warszawa-white
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233296@wozkosz
+DTSTAMP:20261122T113000Z
+DTSTART:20261122T113000Z
+DTEND:20261122T130000Z
+SUMMARY:Wawerriors Warszawa - Akademia Młodych Dzików Warszawa White
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233296/wawerriors
+ -warszawa-akademia-mlodych-dzikow-warszawa-white
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233302@wozkosz
+DTSTAMP:20261212T140000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T153000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Akademia Młodych Dzików Warsz
+ awa White
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233302/mks-swit-n
+ owy-dwor-mazowiecki-akademia-mlodych-dzikow-warszawa-white
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233305@wozkosz
+DTSTAMP:20270108T230000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:(godzina nieustalona) MUKS Piaseczno - Akademia Młodych Dzików 
+ Warszawa White
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233305/muks-piase
+ czno-akademia-mlodych-dzikow-warszawa-white
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233311@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa White - 
+ Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233311/akademia-m
+ lodych-dzikow-warszawa-white-wawerriors-warszawa
+END:VEVENT
+END:VCALENDAR

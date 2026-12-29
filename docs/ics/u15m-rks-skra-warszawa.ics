@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:RKS Skra Warszawa U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234200@wozkosz
+DTSTAMP:20260926T170000Z
+DTSTART:20260926T170000Z
+DTEND:20260926T183000Z
+SUMMARY:Legia Basket Schools - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234200/legia-bask
+ et-schools-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234203@wozkosz
+DTSTAMP:20261003T113000Z
+DTSTART:20261003T113000Z
+DTEND:20261003T130000Z
+SUMMARY:RKS Skra Warszawa - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234203/rks-skra-w
+ arszawa-uks-kabacka-akademia-koszykowki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234207@wozkosz
+DTSTAMP:20261017T113000Z
+DTSTART:20261017T113000Z
+DTEND:20261017T130000Z
+SUMMARY:RKS Skra Warszawa - MKS Ochota II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234207/rks-skra-w
+ arszawa-mks-ochota-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234208@wozkosz
+DTSTAMP:20261024T103000Z
+DTSTART:20261024T103000Z
+DTEND:20261024T120000Z
+SUMMARY:Akademia Młodych Dzików Warszawa Orange - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234208/akademia-m
+ lodych-dzikow-warszawa-orange-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234213@wozkosz
+DTSTAMP:20261107T123000Z
+DTSTART:20261107T123000Z
+DTEND:20261107T140000Z
+SUMMARY:RKS Skra Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234213/rks-skra-w
+ arszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234215@wozkosz
+DTSTAMP:20261114T123000Z
+DTSTART:20261114T123000Z
+DTEND:20261114T140000Z
+SUMMARY:RKS Skra Warszawa - Legia Basket Schools
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234215/rks-skra-w
+ arszawa-legia-basket-schools
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234218@wozkosz
+DTSTAMP:20261121T113000Z
+DTSTART:20261121T113000Z
+DTEND:20261121T130000Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234218/uks-kaback
+ a-akademia-koszykowki-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234223@wozkosz
+DTSTAMP:20261212T123000Z
+DTSTART:20261212T123000Z
+DTEND:20261212T140000Z
+SUMMARY:RKS Skra Warszawa - Akademia Młodych Dzików Warszawa Orange
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234223/rks-skra-w
+ arszawa-akademia-mlodych-dzikow-warszawa-orange
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234222@wozkosz
+DTSTAMP:20261215T190000Z
+DTSTART:20261215T190000Z
+DTEND:20261215T203000Z
+SUMMARY:MKS Ochota II Warszawa - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234222/mks-ochota
+ -ii-warszawa-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234228@wozkosz
+DTSTAMP:20261220T120000Z
+DTSTART:20261220T120000Z
+DTEND:20261220T133000Z
+SUMMARY:SKS Basket Siedlce - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234228/sks-basket
+ -siedlce-rks-skra-warszawa
+END:VEVENT
+END:VCALENDAR

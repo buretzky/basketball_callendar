@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MKS Grójec U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235877@wozkosz
+DTSTAMP:20261022T170000Z
+DTSTART:20261022T170000Z
+DTEND:20261022T183000Z
+SUMMARY:KKS RedCity Żyrardów - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235877/kks-redcit
+ y-zyrardow-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235876@wozkosz
+DTSTAMP:20261030T183000Z
+DTSTART:20261030T183000Z
+DTEND:20261030T200000Z
+SUMMARY:AK Legii Warszawa SJ - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235876/ak-legii-w
+ arszawa-sj-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235888@wozkosz
+DTSTAMP:20261104T180000Z
+DTSTART:20261104T180000Z
+DTEND:20261104T193000Z
+SUMMARY:Trybański Basketball Academy - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235888/trybanski-
+ basketball-academy-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235886@wozkosz
+DTSTAMP:20261107T150000Z
+DTSTART:20261107T150000Z
+DTEND:20261107T163000Z
+SUMMARY:MKS Grójec - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235886/mks-grojec
+ -azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235895@wozkosz
+DTSTAMP:20261114T150000Z
+DTSTART:20261114T150000Z
+DTEND:20261114T163000Z
+SUMMARY:MKS Grójec - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235895/mks-grojec
+ -akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235899@wozkosz
+DTSTAMP:20261125T170000Z
+DTSTART:20261125T170000Z
+DTEND:20261125T183000Z
+SUMMARY:MUKS Basket Warszawa - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235899/muks-baske
+ t-warszawa-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235913@wozkosz
+DTSTAMP:20261222T173000Z
+DTSTART:20261222T173000Z
+DTEND:20261222T190000Z
+SUMMARY:MKS Grójec - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235913/mks-grojec
+ -uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235910@wozkosz
+DTSTAMP:20270109T093000Z
+DTSTART:20270109T093000Z
+DTEND:20270109T110000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235910/akademia-m
+ lodych-dzikow-warszawa-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235904@wozkosz
+DTSTAMP:20270112T171500Z
+DTSTART:20270112T171500Z
+DTEND:20270112T184500Z
+SUMMARY:MKS Grójec - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235904/mks-grojec
+ -warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235922@wozkosz
+DTSTAMP:20270116T150000Z
+DTSTART:20270116T150000Z
+DTEND:20270116T163000Z
+SUMMARY:MKS Grójec - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235922/mks-grojec
+ -kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235921@wozkosz
+DTSTAMP:20270119T170000Z
+DTSTART:20270119T170000Z
+DTEND:20270119T183000Z
+SUMMARY:MKS Grójec - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235921/mks-grojec
+ -ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235931@wozkosz
+DTSTAMP:20270124T143000Z
+DTSTART:20270124T143000Z
+DTEND:20270124T160000Z
+SUMMARY:AZS UW-MBA Warszawa - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235931/azs-uw-mba
+ -warszawa-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235933@wozkosz
+DTSTAMP:20270220T150000Z
+DTSTART:20270220T150000Z
+DTEND:20270220T163000Z
+SUMMARY:MKS Grójec - Trybański Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235933/mks-grojec
+ -trybanski-basketball-academy
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235940@wozkosz
+DTSTAMP:20270228T180000Z
+DTSTART:20270228T180000Z
+DTEND:20270228T193000Z
+SUMMARY:Akademia Koszykówki Komorów - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235940/akademia-k
+ oszykowki-komorow-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235944@wozkosz
+DTSTAMP:20270306T150000Z
+DTSTART:20270306T150000Z
+DTEND:20270306T163000Z
+SUMMARY:MKS Grójec - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235944/mks-grojec
+ -muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235949@wozkosz
+DTSTAMP:20270410T220000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235949/warsaw-bas
+ ketball-elite-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235955@wozkosz
+DTSTAMP:20270417T140000Z
+DTSTART:20270417T140000Z
+DTEND:20270417T153000Z
+SUMMARY:MKS Grójec - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235955/mks-grojec
+ -akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235958@wozkosz
+DTSTAMP:20270425T102000Z
+DTSTART:20270425T102000Z
+DTEND:20270425T115000Z
+SUMMARY:UKS Białołęka Warszawa - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235958/uks-bialol
+ eka-warszawa-mks-grojec
+END:VEVENT
+END:VCALENDAR

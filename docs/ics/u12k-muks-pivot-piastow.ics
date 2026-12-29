@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MUKS Pivot Piastów U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236053@wozkosz
+DTSTAMP:20261015T163000Z
+DTSTART:20261015T163000Z
+DTEND:20261015T180000Z
+SUMMARY:KS Trójka Żyrardów - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236053/ks-trojka-
+ zyrardow-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236058@wozkosz
+DTSTAMP:20261105T153000Z
+DTSTART:20261105T153000Z
+DTEND:20261105T170000Z
+SUMMARY:MUKS Pivot Piastów - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236058/muks-pivot
+ -piastow-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236062@wozkosz
+DTSTAMP:20261121T110000Z
+DTSTART:20261121T110000Z
+DTEND:20261121T123000Z
+SUMMARY:Warsaw Basketball Select - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236062/warsaw-bas
+ ketball-select-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236065@wozkosz
+DTSTAMP:20261218T163000Z
+DTSTART:20261218T163000Z
+DTEND:20261218T180000Z
+SUMMARY:MUKS Pivot Piastów - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236065/muks-pivot
+ -piastow-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236071@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:UKS Huragan Wołomin - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236071/uks-huraga
+ n-wolomin-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236079@wozkosz
+DTSTAMP:20270121T153000Z
+DTSTART:20270121T153000Z
+DTEND:20270121T170000Z
+SUMMARY:MUKS Pivot Piastów - Uczniowski Klub Sportowy 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236079/muks-pivot
+ -piastow-uczniowski-klub-sportowy-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236081@wozkosz
+DTSTAMP:20270218T153000Z
+DTSTART:20270218T153000Z
+DTEND:20270218T170000Z
+SUMMARY:MUKS Pivot Piastów - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236081/muks-pivot
+ -piastow-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236086@wozkosz
+DTSTAMP:20270307T150000Z
+DTSTART:20270307T150000Z
+DTEND:20270307T163000Z
+SUMMARY:MUKS Piaseczno - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236086/muks-piase
+ czno-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236090@wozkosz
+DTSTAMP:20270311T153000Z
+DTSTART:20270311T153000Z
+DTEND:20270311T170000Z
+SUMMARY:MUKS Pivot Piastów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236090/muks-pivot
+ -piastow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236093@wozkosz
+DTSTAMP:20270410T220000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - MU
+ KS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236093/mpkk-sokol
+ ow-s-a-sokolow-podlaski-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236099@wozkosz
+DTSTAMP:20270422T143000Z
+DTSTART:20270422T143000Z
+DTEND:20270422T160000Z
+SUMMARY:MUKS Pivot Piastów - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236099/muks-pivot
+ -piastow-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236107@wozkosz
+DTSTAMP:20270521T080000Z
+DTSTART:20270521T080000Z
+DTEND:20270521T093000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236107/uczniowski
+ -klub-sportowy-4-lomza-muks-pivot-piastow
+END:VEVENT
+END:VCALENDAR

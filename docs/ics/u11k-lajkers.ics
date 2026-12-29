@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Lajkers U11K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239077@wozkosz
+DTSTAMP:20261122T113000Z
+DTSTART:20261122T113000Z
+DTEND:20261122T130000Z
+SUMMARY:Lajkers - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239077/lajkers-uk
+ s-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239079@wozkosz
+DTSTAMP:20261212T103000Z
+DTSTART:20261212T103000Z
+DTEND:20261212T120000Z
+SUMMARY:Wawerians Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239079/wawerians-
+ warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239090@wozkosz
+DTSTAMP:20270109T090000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T103000Z
+SUMMARY:uks LA BASKET Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239090/uks-la-bas
+ ket-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239086@wozkosz
+DTSTAMP:20270117T093000Z
+DTSTART:20270117T093000Z
+DTEND:20270117T110000Z
+SUMMARY:Lajkers - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239086/lajkers-or
+ ly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239095@wozkosz
+DTSTAMP:20270124T123000Z
+DTSTART:20270124T123000Z
+DTEND:20270124T140000Z
+SUMMARY:Lajkers - AK Kusy Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239095/lajkers-ak
+ -kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239101@wozkosz
+DTSTAMP:20270218T173000Z
+DTSTART:20270218T173000Z
+DTEND:20270218T190000Z
+SUMMARY:Ks Trójka Żyrardów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239101/ks-trojka-
+ zyrardow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239104@wozkosz
+DTSTAMP:20270227T230000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:(godzina nieustalona) Lajkers - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239104/lajkers-uk
+ s-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239112@wozkosz
+DTSTAMP:20270307T120000Z
+DTSTART:20270307T120000Z
+DTEND:20270307T133000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239112/mpkk-sokol
+ ow-s-a-sokolow-podlaski-lajkers
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Koszykówki Ożarów U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236583@wozkosz
+DTSTAMP:20261018T080000Z
+DTSTART:20261018T080000Z
+DTEND:20261018T093000Z
+SUMMARY:Akademia Koszykówki Ożarów - GDS Wilki Radzymin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236583/akademia-k
+ oszykowki-ozarow-gds-wilki-radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236585@wozkosz
+DTSTAMP:20261022T153000Z
+DTSTART:20261022T153000Z
+DTEND:20261022T170000Z
+SUMMARY:Klub Sportowy Greens Słupno - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236585/klub-sport
+ owy-greens-slupno-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236588@wozkosz
+DTSTAMP:20261115T090000Z
+DTSTART:20261115T090000Z
+DTEND:20261115T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236588/akademia-k
+ oszykowki-ozarow-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236592@wozkosz
+DTSTAMP:20261122T130000Z
+DTSTART:20261122T130000Z
+DTEND:20261122T143000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - Akademia Koszykówki Oż
+ arów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236592/akademia-k
+ oszykowki-warriors-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236598@wozkosz
+DTSTAMP:20261212T113000Z
+DTSTART:20261212T113000Z
+DTEND:20261212T130000Z
+SUMMARY:GDS Wilki Radzymin - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236598/gds-wilki-
+ radzymin-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236600@wozkosz
+DTSTAMP:20261213T090000Z
+DTSTART:20261213T090000Z
+DTEND:20261213T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236600/akademia-k
+ oszykowki-ozarow-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236603@wozkosz
+DTSTAMP:20270110T123000Z
+DTSTART:20270110T123000Z
+DTEND:20270110T140000Z
+SUMMARY:AZS UW-MBA Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236603/azs-uw-mba
+ -warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236607@wozkosz
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - Akademia Koszykówki Warriors War
+ szawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236607/akademia-k
+ oszykowki-ozarow-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+END:VCALENDAR

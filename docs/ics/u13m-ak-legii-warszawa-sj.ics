@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:AK Legii Warszawa SJ U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233135@wozkosz
+DTSTAMP:20261004T143000Z
+DTSTART:20261004T143000Z
+DTEND:20261004T160000Z
+SUMMARY:AK Legii Warszawa SJ - UKS Jedynka Marki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233135/ak-legii-w
+ arszawa-sj-uks-jedynka-marki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233143@wozkosz
+DTSTAMP:20261011T170000Z
+DTSTART:20261011T170000Z
+DTEND:20261011T183000Z
+SUMMARY:AK Legii Warszawa SJ - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233143/ak-legii-w
+ arszawa-sj-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233144@wozkosz
+DTSTAMP:20261018T143000Z
+DTSTART:20261018T143000Z
+DTEND:20261018T160000Z
+SUMMARY:AK Legii Warszawa SJ - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233144/ak-legii-w
+ arszawa-sj-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233153@wozkosz
+DTSTAMP:20261028T184500Z
+DTSTART:20261028T184500Z
+DTEND:20261028T201500Z
+SUMMARY:AK Legii Warszawa SJ - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233153/ak-legii-w
+ arszawa-sj-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233162@wozkosz
+DTSTAMP:20261115T153000Z
+DTSTART:20261115T153000Z
+DTEND:20261115T170000Z
+SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233162/ak-legii-w
+ arszawa-sj-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233166@wozkosz
+DTSTAMP:20261121T093000Z
+DTSTART:20261121T093000Z
+DTEND:20261121T110000Z
+SUMMARY:MKS Pruszków - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233166/mks-pruszk
+ ow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233155@wozkosz
+DTSTAMP:20261128T153000Z
+DTSTART:20261128T153000Z
+DTEND:20261128T170000Z
+SUMMARY:AK Legii Warszawa SJ - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233155/ak-legii-w
+ arszawa-sj-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233180@wozkosz
+DTSTAMP:20261212T093000Z
+DTSTART:20261212T093000Z
+DTEND:20261212T110000Z
+SUMMARY:UKS Jedynka Marki - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233180/uks-jedynk
+ a-marki-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233171@wozkosz
+DTSTAMP:20261213T180000Z
+DTSTART:20261213T180000Z
+DTEND:20261213T193000Z
+SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233171/ak-legii-w
+ arszawa-sj-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233188@wozkosz
+DTSTAMP:20261220T090000Z
+DTSTART:20261220T090000Z
+DTEND:20261220T103000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233188/akademia-m
+ lodych-dzikow-warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233189@wozkosz
+DTSTAMP:20270109T100000Z
+DTSTART:20270109T100000Z
+DTEND:20270109T113000Z
+SUMMARY:MKS Piotrówka Radom - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233189/mks-piotro
+ wka-radom-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233177@wozkosz
+DTSTAMP:20270110T090000Z
+DTSTART:20270110T090000Z
+DTEND:20270110T103000Z
+SUMMARY:UKS Białołęka Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233177/uks-bialol
+ eka-warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233198@wozkosz
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T103000Z
+SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233198/muks-baske
+ t-warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233200@wozkosz
+DTSTAMP:20270124T153000Z
+DTSTART:20270124T153000Z
+DTEND:20270124T170000Z
+SUMMARY:AZS UW-MBA Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233200/azs-uw-mba
+ -warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233207@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - AK Legii Warszaw
+ a SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233207/warsaw-bas
+ ketball-select-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233211@wozkosz
+DTSTAMP:20270228T153000Z
+DTSTART:20270228T153000Z
+DTEND:20270228T170000Z
+SUMMARY:AK Legii Warszawa SJ - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233211/ak-legii-w
+ arszawa-sj-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233216@wozkosz
+DTSTAMP:20270306T083000Z
+DTSTART:20270306T083000Z
+DTEND:20270306T100000Z
+SUMMARY:Akademia Koszykówki Komorów - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233216/akademia-k
+ oszykowki-komorow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233222@wozkosz
+DTSTAMP:20270321T153000Z
+DTSTART:20270321T153000Z
+DTEND:20270321T170000Z
+SUMMARY:AK Legii Warszawa SJ - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233222/ak-legii-w
+ arszawa-sj-uks-bialoleka-warszawa
+END:VEVENT
+END:VCALENDAR

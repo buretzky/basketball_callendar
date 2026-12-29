@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS MKK Siedlce U15K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233567@wozkosz
+DTSTAMP:20261004T150000Z
+DTSTART:20261004T150000Z
+DTEND:20261004T163000Z
+SUMMARY:UKS MKK Siedlce - UKS Huragan II Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233567/uks-mkk-si
+ edlce-uks-huragan-ii-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233571@wozkosz
+DTSTAMP:20261007T163000Z
+DTSTART:20261007T163000Z
+DTEND:20261007T180000Z
+SUMMARY:UKS MKK Siedlce - Uczniowski Klub Sportowy 4 Ursus
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233571/uks-mkk-si
+ edlce-uczniowski-klub-sportowy-4-ursus
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233582@wozkosz
+DTSTAMP:20261114T113000Z
+DTSTART:20261114T113000Z
+DTEND:20261114T130000Z
+SUMMARY:UKS Huragan II Wołomin - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233582/uks-huraga
+ n-ii-wolomin-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233586@wozkosz
+DTSTAMP:20261128T143000Z
+DTSTART:20261128T143000Z
+DTEND:20261128T160000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Ursus - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233586/uczniowski
+ -klub-sportowy-4-ursus-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233579@wozkosz
+DTSTAMP:20261205T173000Z
+DTSTART:20261205T173000Z
+DTEND:20261205T190000Z
+SUMMARY:Warsaw Basketball Elite - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233579/warsaw-bas
+ ketball-elite-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233594@wozkosz
+DTSTAMP:20261219T143000Z
+DTSTART:20261219T143000Z
+DTEND:20261219T160000Z
+SUMMARY:UKS MKK Siedlce - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233594/uks-mkk-si
+ edlce-warsaw-basketball-elite
+END:VEVENT
+END:VCALENDAR

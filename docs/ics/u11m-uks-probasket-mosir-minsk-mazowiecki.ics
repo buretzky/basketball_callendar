@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS Probasket MOSiR Mińsk Mazowiecki U11M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239045@wozkosz
+DTSTAMP:20261212T090000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T103000Z
+SUMMARY:A2R Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239045/a2r-warsza
+ wa-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239053@wozkosz
+DTSTAMP:20270109T100000Z
+DTSTART:20270109T100000Z
+DTEND:20270109T113000Z
+SUMMARY:GOSiR Dębe Wielkie - UKS Probasket MOSiR Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239053/gosir-debe
+ -wielkie-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239049@wozkosz
+DTSTAMP:20270110T131500Z
+DTSTART:20270110T131500Z
+DTEND:20270110T144500Z
+SUMMARY:GDS Wilki Radzymin - UKS Probasket MOSiR Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239049/gds-wilki-
+ radzymin-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239057@wozkosz
+DTSTAMP:20270124T090000Z
+DTSTART:20270124T090000Z
+DTEND:20270124T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239057/uks-probas
+ ket-mosir-minsk-mazowiecki-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239061@wozkosz
+DTSTAMP:20270220T100000Z
+DTSTART:20270220T100000Z
+DTEND:20270220T113000Z
+SUMMARY:Sokół Ostrów Mazowiecka - UKS Probasket MOSiR Mińsk Mazowieck
+ i
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239061/sokol-ostr
+ ow-mazowiecka-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239065@wozkosz
+DTSTAMP:20270307T090000Z
+DTSTART:20270307T090000Z
+DTEND:20270307T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239065/uks-probas
+ ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239069@wozkosz
+DTSTAMP:20270313T110000Z
+DTSTART:20270313T110000Z
+DTEND:20270313T123000Z
+SUMMARY:AZS UW-MBA Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239069/azs-uw-mba
+ -warszawa-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+END:VCALENDAR

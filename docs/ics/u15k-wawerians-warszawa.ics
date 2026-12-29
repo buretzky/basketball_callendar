@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wawerians Warszawa U15K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233537@wozkosz
+DTSTAMP:20261003T160000Z
+DTSTART:20261003T160000Z
+DTEND:20261003T173000Z
+SUMMARY:Warsaw Basketball Select - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233537/warsaw-bas
+ ketball-select-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233541@wozkosz
+DTSTAMP:20261010T160000Z
+DTSTART:20261010T160000Z
+DTEND:20261010T173000Z
+SUMMARY:UKS Huragan Wołomin - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233541/uks-huraga
+ n-wolomin-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233547@wozkosz
+DTSTAMP:20261024T080000Z
+DTSTART:20261024T080000Z
+DTEND:20261024T093000Z
+SUMMARY:Wawerians Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233547/wawerians-
+ warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233556@wozkosz
+DTSTAMP:20261128T120000Z
+DTSTART:20261128T120000Z
+DTEND:20261128T133000Z
+SUMMARY:Wawerians Warszawa - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233556/wawerians-
+ warszawa-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233549@wozkosz
+DTSTAMP:20261129T130000Z
+DTSTART:20261129T130000Z
+DTEND:20261129T143000Z
+SUMMARY:KS Trójka Żyrardów - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233549/ks-trojka-
+ zyrardow-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233552@wozkosz
+DTSTAMP:20261208T183000Z
+DTSTART:20261208T183000Z
+DTEND:20261208T200000Z
+SUMMARY:Wawerians Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233552/wawerians-
+ warszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233564@wozkosz
+DTSTAMP:20261219T094500Z
+DTSTART:20261219T094500Z
+DTEND:20261219T111500Z
+SUMMARY:Wawerians Warszawa - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233564/wawerians-
+ warszawa-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233562@wozkosz
+DTSTAMP:20261220T124500Z
+DTSTART:20261220T124500Z
+DTEND:20261220T141500Z
+SUMMARY:AK Legii Warszawa SJ - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233562/ak-legii-w
+ arszawa-sj-wawerians-warszawa
+END:VEVENT
+END:VCALENDAR

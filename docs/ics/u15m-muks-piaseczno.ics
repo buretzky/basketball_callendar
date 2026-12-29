@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MUKS Piaseczno U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225945@wozkosz
+DTSTAMP:20260909T153000Z
+DTSTART:20260909T153000Z
+DTEND:20260909T170000Z
+SUMMARY:MUKS Piaseczno - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225945/muks-piase
+ czno-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225948@wozkosz
+DTSTAMP:20260910T170000Z
+DTSTART:20260910T170000Z
+DTEND:20260910T183000Z
+SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225948/muks-piase
+ czno-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225952@wozkosz
+DTSTAMP:20260912T103000Z
+DTSTART:20260912T103000Z
+DTEND:20260912T120000Z
+SUMMARY:MUKS Piaseczno - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225952/muks-piase
+ czno-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225953@wozkosz
+DTSTAMP:20260913T123000Z
+DTSTART:20260913T123000Z
+DTEND:20260913T140000Z
+SUMMARY:MUKS Piaseczno - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225953/muks-piase
+ czno-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234174@wozkosz
+DTSTAMP:20261003T103000Z
+DTSTART:20261003T103000Z
+DTEND:20261003T120000Z
+SUMMARY:MUKS Piaseczno - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234174/muks-piase
+ czno-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234169@wozkosz
+DTSTAMP:20261005T160000Z
+DTSTART:20261005T160000Z
+DTEND:20261005T173000Z
+SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234169/muks-piase
+ czno-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234176@wozkosz
+DTSTAMP:20261017T133000Z
+DTSTART:20261017T133000Z
+DTEND:20261017T150000Z
+SUMMARY:GDS Wilki Radzymin - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234176/gds-wilki-
+ radzymin-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234179@wozkosz
+DTSTAMP:20261024T103000Z
+DTSTART:20261024T103000Z
+DTEND:20261024T120000Z
+SUMMARY:MUKS Piaseczno - Sport Grupa KS Probasket Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234179/muks-piase
+ czno-sport-grupa-ks-probasket-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234183@wozkosz
+DTSTAMP:20261106T180000Z
+DTSTART:20261106T180000Z
+DTEND:20261106T193000Z
+SUMMARY:Klub Sportowy SOKUDO - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234183/klub-sport
+ owy-sokudo-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234184@wozkosz
+DTSTAMP:20261115T163000Z
+DTSTART:20261115T163000Z
+DTEND:20261115T180000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234184/carglass-a
+ kademia-koszykowki-hydrotruck-radom-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234189@wozkosz
+DTSTAMP:20261129T140000Z
+DTSTART:20261129T140000Z
+DTEND:20261129T153000Z
+SUMMARY:AZS UW-MBA Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234189/azs-uw-mba
+ -warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234191@wozkosz
+DTSTAMP:20261205T113000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T130000Z
+SUMMARY:MUKS Piaseczno - GDS Wilki Radzymin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234191/muks-piase
+ czno-gds-wilki-radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234194@wozkosz
+DTSTAMP:20261213T160000Z
+DTSTART:20261213T160000Z
+DTEND:20261213T173000Z
+SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234194/sport-grup
+ a-ks-probasket-minsk-mazowiecki-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234198@wozkosz
+DTSTAMP:20261219T113000Z
+DTSTART:20261219T113000Z
+DTEND:20261219T130000Z
+SUMMARY:MUKS Piaseczno - Klub Sportowy SOKUDO
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234198/muks-piase
+ czno-klub-sportowy-sokudo
+END:VEVENT
+END:VCALENDAR

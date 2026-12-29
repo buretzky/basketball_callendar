@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wawerriors Warszawa U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233286@wozkosz
+DTSTAMP:20261018T103000Z
+DTSTART:20261018T103000Z
+DTEND:20261018T120000Z
+SUMMARY:Wawerriors Warszawa - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233286/wawerriors
+ -warszawa-mks-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233291@wozkosz
+DTSTAMP:20261025T093000Z
+DTSTART:20261025T093000Z
+DTEND:20261025T110000Z
+SUMMARY:Wawerriors Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233291/wawerriors
+ -warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233295@wozkosz
+DTSTAMP:20261106T173000Z
+DTSTART:20261106T173000Z
+DTEND:20261106T190000Z
+SUMMARY:MUKS Piaseczno - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233295/muks-piase
+ czno-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233296@wozkosz
+DTSTAMP:20261122T113000Z
+DTSTART:20261122T113000Z
+DTEND:20261122T130000Z
+SUMMARY:Wawerriors Warszawa - Akademia Młodych Dzików Warszawa White
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233296/wawerriors
+ -warszawa-akademia-mlodych-dzikow-warszawa-white
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233301@wozkosz
+DTSTAMP:20261128T113000Z
+DTSTART:20261128T113000Z
+DTEND:20261128T130000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233301/mks-swit-n
+ owy-dwor-mazowiecki-wawerriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233306@wozkosz
+DTSTAMP:20270109T143000Z
+DTSTART:20270109T143000Z
+DTEND:20270109T160000Z
+SUMMARY:Lajkers - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233306/lajkers-wa
+ werriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233310@wozkosz
+DTSTAMP:20270117T123000Z
+DTSTART:20270117T123000Z
+DTEND:20270117T140000Z
+SUMMARY:Wawerriors Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233310/wawerriors
+ -warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233311@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa White - 
+ Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233311/akademia-m
+ lodych-dzikow-warszawa-white-wawerriors-warszawa
+END:VEVENT
+END:VCALENDAR

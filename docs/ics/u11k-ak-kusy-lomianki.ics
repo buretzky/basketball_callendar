@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:AK Kusy Łomianki U11K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239082@wozkosz
+DTSTAMP:20261206T150000Z
+DTSTART:20261206T150000Z
+DTEND:20261206T163000Z
+SUMMARY:AK Kusy Łomianki - Ks Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239082/ak-kusy-lo
+ mianki-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239091@wozkosz
+DTSTAMP:20270110T150000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T163000Z
+SUMMARY:AK Kusy Łomianki - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239091/ak-kusy-lo
+ mianki-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239084@wozkosz
+DTSTAMP:20270111T153000Z
+DTSTART:20270111T153000Z
+DTEND:20270111T170000Z
+SUMMARY:UKS 4 Łomża - AK Kusy Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239084/uks-4-lomz
+ a-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239095@wozkosz
+DTSTAMP:20270124T123000Z
+DTSTART:20270124T123000Z
+DTEND:20270124T140000Z
+SUMMARY:Lajkers - AK Kusy Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239095/lajkers-ak
+ -kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239100@wozkosz
+DTSTAMP:20270221T150000Z
+DTSTART:20270221T150000Z
+DTEND:20270221T163000Z
+SUMMARY:AK Kusy Łomianki - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239100/ak-kusy-lo
+ mianki-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239106@wozkosz
+DTSTAMP:20270228T170000Z
+DTSTART:20270228T170000Z
+DTEND:20270228T183000Z
+SUMMARY:Wawerians Warszawa - AK Kusy Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239106/wawerians-
+ warszawa-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239109@wozkosz
+DTSTAMP:20270307T150000Z
+DTSTART:20270307T150000Z
+DTEND:20270307T163000Z
+SUMMARY:AK Kusy Łomianki - Orły Basketu
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239109/ak-kusy-lo
+ mianki-orly-basketu
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239117@wozkosz
+DTSTAMP:20270320T090000Z
+DTSTART:20270320T090000Z
+DTEND:20270320T103000Z
+SUMMARY:uks LA BASKET Warszawa - AK Kusy Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239117/uks-la-bas
+ ket-warszawa-ak-kusy-lomianki
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236616@wozkosz
+DTSTAMP:20261024T080000Z
+DTSTART:20261024T080000Z
+DTEND:20261024T093000Z
+SUMMARY:uks LA BASKET Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236616/uks-la-bas
+ ket-warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236618@wozkosz
+DTSTAMP:20261115T140000Z
+DTSTART:20261115T140000Z
+DTEND:20261115T153000Z
+SUMMARY:Uczniowski Klub Sportowy JEDYNKA Przasnysz - uks LA BASKET Warsza
+ wa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236618/uczniowski
+ -klub-sportowy-jedynka-przasnysz-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236625@wozkosz
+DTSTAMP:20261120T173000Z
+DTSTART:20261120T173000Z
+DTEND:20261120T190000Z
+SUMMARY:uks LA BASKET Warszawa - Team Tigers Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236625/uks-la-bas
+ ket-warszawa-team-tigers-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236621@wozkosz
+DTSTAMP:20261121T090000Z
+DTSTART:20261121T090000Z
+DTEND:20261121T103000Z
+SUMMARY:uks LA BASKET Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236621/uks-la-bas
+ ket-warszawa-uks-probasket-mosir-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236631@wozkosz
+DTSTAMP:20261218T160000Z
+DTSTART:20261218T160000Z
+DTEND:20261218T173000Z
+SUMMARY:MUKS Piaseczno - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236631/muks-piase
+ czno-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236633@wozkosz
+DTSTAMP:20270109T090000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T103000Z
+SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy JEDYNKA Przasny
+ sz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236633/uks-la-bas
+ ket-warszawa-uczniowski-klub-sportowy-jedynka-przasnysz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236636@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236636/uks-probas
+ ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236640@wozkosz
+DTSTAMP:20270123T090000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:Team Tigers Radom - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236640/team-tiger
+ s-radom-uks-la-basket-warszawa
+END:VEVENT
+END:VCALENDAR

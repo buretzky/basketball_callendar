@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Warsaw Basketball Select U13K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233477@wozkosz
+DTSTAMP:20261011T130000Z
+DTSTART:20261011T130000Z
+DTEND:20261011T143000Z
+SUMMARY:Warsaw Basketball Select - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233477/warsaw-bas
+ ketball-select-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233482@wozkosz
+DTSTAMP:20261017T100000Z
+DTSTART:20261017T100000Z
+DTEND:20261017T113000Z
+SUMMARY:Warsaw Basketball Select - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233482/warsaw-bas
+ ketball-select-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233481@wozkosz
+DTSTAMP:20261018T083000Z
+DTSTART:20261018T083000Z
+DTEND:20261018T100000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233481/mpkk-sokol
+ ow-s-a-sokolow-podlaski-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233487@wozkosz
+DTSTAMP:20261024T080000Z
+DTSTART:20261024T080000Z
+DTEND:20261024T093000Z
+SUMMARY:Warsaw Basketball Select - MUKS Pivot Piastów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233487/warsaw-bas
+ ketball-select-muks-pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233489@wozkosz
+DTSTAMP:20261025T090000Z
+DTSTART:20261025T090000Z
+DTEND:20261025T103000Z
+SUMMARY:UKS Huragan Wołomin - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233489/uks-huraga
+ n-wolomin-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233492@wozkosz
+DTSTAMP:20261114T100000Z
+DTSTART:20261114T100000Z
+DTEND:20261114T113000Z
+SUMMARY:SKS Basket Siedlce - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233492/sks-basket
+ -siedlce-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233496@wozkosz
+DTSTAMP:20261128T110000Z
+DTSTART:20261128T110000Z
+DTEND:20261128T123000Z
+SUMMARY:Warsaw Basketball Select - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233496/warsaw-bas
+ ketball-select-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233502@wozkosz
+DTSTAMP:20261203T170000Z
+DTSTART:20261203T170000Z
+DTEND:20261203T183000Z
+SUMMARY:MUKS Pivot Piastów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233502/muks-pivot
+ -piastow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233497@wozkosz
+DTSTAMP:20261206T153000Z
+DTSTART:20261206T153000Z
+DTEND:20261206T170000Z
+SUMMARY:MKS Pruszków - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233497/mks-pruszk
+ ow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233504@wozkosz
+DTSTAMP:20261219T100000Z
+DTSTART:20261219T100000Z
+DTEND:20261219T113000Z
+SUMMARY:Warsaw Basketball Select - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233504/warsaw-bas
+ ketball-select-uks-huragan-wolomin
+END:VEVENT
+END:VCALENDAR

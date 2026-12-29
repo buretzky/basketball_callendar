@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Lajkers U13M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225510@wozkosz
+DTSTAMP:20260911T133000Z
+DTSTART:20260911T133000Z
+DTEND:20260911T150000Z
+SUMMARY:Akademia Koszykówki Komorów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225510/akademia-k
+ oszykowki-komorow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225511@wozkosz
+DTSTAMP:20260912T094000Z
+DTSTART:20260912T094000Z
+DTEND:20260912T111000Z
+SUMMARY:UKS Jedynka Marki - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225511/uks-jedynk
+ a-marki-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225513@wozkosz
+DTSTAMP:20260913T143000Z
+DTSTART:20260913T143000Z
+DTEND:20260913T160000Z
+SUMMARY:Lajkers - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225513/lajkers-uk
+ s-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233289@wozkosz
+DTSTAMP:20261011T073000Z
+DTSTART:20261011T073000Z
+DTEND:20261011T090000Z
+SUMMARY:Lajkers - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233289/lajkers-mu
+ ks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233284@wozkosz
+DTSTAMP:20261017T120000Z
+DTSTART:20261017T120000Z
+DTEND:20261017T133000Z
+SUMMARY:Akademia Młodych Dzików Warszawa White - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233284/akademia-m
+ lodych-dzikow-warszawa-white-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233291@wozkosz
+DTSTAMP:20261025T093000Z
+DTSTART:20261025T093000Z
+DTEND:20261025T110000Z
+SUMMARY:Wawerriors Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233291/wawerriors
+ -warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233294@wozkosz
+DTSTAMP:20261108T090000Z
+DTSTART:20261108T090000Z
+DTEND:20261108T103000Z
+SUMMARY:Lajkers - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233294/lajkers-mk
+ s-swit-nowy-dwor-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233299@wozkosz
+DTSTAMP:20261114T090000Z
+DTSTART:20261114T090000Z
+DTEND:20261114T103000Z
+SUMMARY:Lajkers - Akademia Młodych Dzików Warszawa White
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233299/lajkers-ak
+ ademia-mlodych-dzikow-warszawa-white
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233304@wozkosz
+DTSTAMP:20261204T173000Z
+DTSTART:20261204T173000Z
+DTEND:20261204T190000Z
+SUMMARY:MUKS Piaseczno - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233304/muks-piase
+ czno-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233306@wozkosz
+DTSTAMP:20270109T143000Z
+DTSTART:20270109T143000Z
+DTEND:20270109T160000Z
+SUMMARY:Lajkers - Wawerriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233306/lajkers-wa
+ werriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233309@wozkosz
+DTSTAMP:20270117T170000Z
+DTSTART:20270117T170000Z
+DTEND:20270117T183000Z
+SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233309/mks-swit-n
+ owy-dwor-mazowiecki-lajkers
+END:VEVENT
+END:VCALENDAR

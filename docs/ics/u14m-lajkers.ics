@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Lajkers U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235993@wozkosz
+DTSTAMP:20261011T150000Z
+DTSTART:20261011T150000Z
+DTEND:20261011T163000Z
+SUMMARY:Lajkers - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235993/lajkers-wa
+ rsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235997@wozkosz
+DTSTAMP:20261018T080000Z
+DTSTART:20261018T080000Z
+DTEND:20261018T093000Z
+SUMMARY:uks LA BASKET Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235997/uks-la-bas
+ ket-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236003@wozkosz
+DTSTAMP:20261108T133000Z
+DTSTART:20261108T133000Z
+DTEND:20261108T150000Z
+SUMMARY:Lajkers - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236003/lajkers-ak
+ ademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236005@wozkosz
+DTSTAMP:20261115T133000Z
+DTSTART:20261115T133000Z
+DTEND:20261115T150000Z
+SUMMARY:KKS Polonia Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236005/kks-poloni
+ a-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236008@wozkosz
+DTSTAMP:20261122T131500Z
+DTSTART:20261122T131500Z
+DTEND:20261122T144500Z
+SUMMARY:Warsaw Basketball Select - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236008/warsaw-bas
+ ketball-select-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236012@wozkosz
+DTSTAMP:20261129T110000Z
+DTSTART:20261129T110000Z
+DTEND:20261129T123000Z
+SUMMARY:Lajkers - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236012/lajkers-uk
+ s-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236018@wozkosz
+DTSTAMP:20261212T141500Z
+DTSTART:20261212T141500Z
+DTEND:20261212T154500Z
+SUMMARY:Akademia Koszykówki Ożarów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236018/akademia-k
+ oszykowki-ozarow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236020@wozkosz
+DTSTAMP:20261220T100000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T113000Z
+SUMMARY:Lajkers - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236020/lajkers-kk
+ s-polonia-warszawa
+END:VEVENT
+END:VCALENDAR

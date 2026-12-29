@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:uks LA BASKET Warszawa U11K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-239074@wozkosz
+DTSTAMP:20261119T153000Z
+DTSTART:20261119T153000Z
+DTEND:20261119T170000Z
+SUMMARY:Ks Trójka Żyrardów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239074/ks-trojka-
+ zyrardow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239085@wozkosz
+DTSTAMP:20261220T093000Z
+DTSTART:20261220T093000Z
+DTEND:20261220T110000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239085/mpkk-sokol
+ ow-s-a-sokolow-podlaski-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239090@wozkosz
+DTSTAMP:20270109T090000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T103000Z
+SUMMARY:uks LA BASKET Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239090/uks-la-bas
+ ket-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239081@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:uks LA BASKET Warszawa - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239081/uks-la-bas
+ ket-warszawa-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239096@wozkosz
+DTSTAMP:20270124T090000Z
+DTSTART:20270124T090000Z
+DTEND:20270124T103000Z
+SUMMARY:UKS Huragan Wołomin - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239096/uks-huraga
+ n-wolomin-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239099@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:uks LA BASKET Warszawa - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239099/uks-la-bas
+ ket-warszawa-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239107@wozkosz
+DTSTAMP:20270226T133000Z
+DTSTART:20270226T133000Z
+DTEND:20270226T150000Z
+SUMMARY:Orły Basketu - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239107/orly-baske
+ tu-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239117@wozkosz
+DTSTAMP:20270320T090000Z
+DTSTART:20270320T090000Z
+DTEND:20270320T103000Z
+SUMMARY:uks LA BASKET Warszawa - AK Kusy Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239117/uks-la-bas
+ ket-warszawa-ak-kusy-lomianki
+END:VEVENT
+END:VCALENDAR

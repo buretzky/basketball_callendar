@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KKS Polonia Warszawa U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225930@wozkosz
+DTSTAMP:20260918T140000Z
+DTSTART:20260918T140000Z
+DTEND:20260918T153000Z
+SUMMARY:Akademia Koszykówki Komorów - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225930/akademia-k
+ oszykowki-komorow-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225931@wozkosz
+DTSTAMP:20260919T093000Z
+DTSTART:20260919T093000Z
+DTEND:20260919T110000Z
+SUMMARY:AZS UW-MBA Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225931/azs-uw-mba
+ -warszawa-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225933@wozkosz
+DTSTAMP:20260920T083000Z
+DTSTART:20260920T083000Z
+DTEND:20260920T100000Z
+SUMMARY:uks LA BASKET Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225933/uks-la-bas
+ ket-warszawa-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235994@wozkosz
+DTSTAMP:20261010T123000Z
+DTSTART:20261010T123000Z
+DTEND:20261010T140000Z
+SUMMARY:Akademia Koszykówki Ożarów - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235994/akademia-k
+ oszykowki-ozarow-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236000@wozkosz
+DTSTAMP:20261107T153000Z
+DTSTART:20261107T153000Z
+DTEND:20261107T170000Z
+SUMMARY:KKS Polonia Warszawa - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236000/kks-poloni
+ a-warszawa-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236002@wozkosz
+DTSTAMP:20261108T093000Z
+DTSTART:20261108T093000Z
+DTEND:20261108T110000Z
+SUMMARY:uks LA BASKET Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236002/uks-la-bas
+ ket-warszawa-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236005@wozkosz
+DTSTAMP:20261115T133000Z
+DTSTART:20261115T133000Z
+DTEND:20261115T150000Z
+SUMMARY:KKS Polonia Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236005/kks-poloni
+ a-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236009@wozkosz
+DTSTAMP:20261119T153000Z
+DTSTART:20261119T153000Z
+DTEND:20261119T170000Z
+SUMMARY:KKS Polonia Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236009/kks-poloni
+ a-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236015@wozkosz
+DTSTAMP:20261206T140000Z
+DTSTART:20261206T140000Z
+DTEND:20261206T153000Z
+SUMMARY:Warsaw Basketball Select - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236015/warsaw-bas
+ ketball-select-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236017@wozkosz
+DTSTAMP:20261215T193000Z
+DTSTART:20261215T193000Z
+DTEND:20261215T210000Z
+SUMMARY:KKS Polonia Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236017/kks-poloni
+ a-warszawa-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236020@wozkosz
+DTSTAMP:20261220T100000Z
+DTSTART:20261220T100000Z
+DTEND:20261220T113000Z
+SUMMARY:Lajkers - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236020/lajkers-kk
+ s-polonia-warszawa
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Młodych Dzików Warszawa U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234899@wozkosz
+DTSTAMP:20261017T103000Z
+DTSTART:20261017T103000Z
+DTEND:20261017T120000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234899/akademia-m
+ lodych-dzikow-warszawa-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234903@wozkosz
+DTSTAMP:20261019T150000Z
+DTSTART:20261019T150000Z
+DTEND:20261019T163000Z
+SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234903/mks-pruszk
+ ow-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234914@wozkosz
+DTSTAMP:20261024T080000Z
+DTSTART:20261024T080000Z
+DTEND:20261024T093000Z
+SUMMARY:GIM92 - AZS UW MBA Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234914/gim92-azs-
+ uw-mba-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234908@wozkosz
+DTSTAMP:20261025T083000Z
+DTSTART:20261025T083000Z
+DTEND:20261025T100000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234908/akademia-m
+ lodych-dzikow-warszawa-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234925@wozkosz
+DTSTAMP:20261129T120000Z
+DTSTART:20261129T120000Z
+DTEND:20261129T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Akademia Młodyc
+ h Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234925/carglass-a
+ kademia-koszykowki-hydrotruck-radom-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234926@wozkosz
+DTSTAMP:20261205T113000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T130000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234926/akademia-m
+ lodych-dzikow-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234935@wozkosz
+DTSTAMP:20261212T080000Z
+DTSTART:20261212T080000Z
+DTEND:20261212T093000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234935/akademia-m
+ lodych-dzikow-warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234917@wozkosz
+DTSTAMP:20261219T090000Z
+DTSTART:20261219T090000Z
+DTEND:20261219T103000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234917/akademia-m
+ lodych-dzikow-warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234937@wozkosz
+DTSTAMP:20261220T090000Z
+DTSTART:20261220T090000Z
+DTEND:20261220T103000Z
+SUMMARY:MUKS Piaseczno - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234937/muks-piase
+ czno-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234944@wozkosz
+DTSTAMP:20270110T093000Z
+DTSTART:20270110T093000Z
+DTEND:20270110T110000Z
+SUMMARY:KKS Polonia Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234944/kks-poloni
+ a-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234948@wozkosz
+DTSTAMP:20270116T113000Z
+DTSTART:20270116T113000Z
+DTEND:20270116T130000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234948/akademia-m
+ lodych-dzikow-warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234953@wozkosz
+DTSTAMP:20270122T173000Z
+DTSTART:20270122T173000Z
+DTEND:20270122T190000Z
+SUMMARY:RKS Skra Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234953/rks-skra-w
+ arszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234962@wozkosz
+DTSTAMP:20270227T113000Z
+DTSTART:20270227T113000Z
+DTEND:20270227T130000Z
+SUMMARY:UKS Białołęka Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234962/uks-bialol
+ eka-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234959@wozkosz
+DTSTAMP:20270306T113000Z
+DTSTART:20270306T113000Z
+DTEND:20270306T130000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - GIM92 - AZS UW MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234959/akademia-m
+ lodych-dzikow-warszawa-gim92-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234970@wozkosz
+DTSTAMP:20270313T113000Z
+DTSTART:20270313T113000Z
+DTEND:20270313T130000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - CarGlass Akademia Koszykówk
+ i HydroTruck Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234970/akademia-m
+ lodych-dzikow-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234971@wozkosz
+DTSTAMP:20270403T220000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Akademia Młodych
+  Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234971/warsaw-bas
+ ketball-elite-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234980@wozkosz
+DTSTAMP:20270417T153000Z
+DTSTART:20270417T153000Z
+DTEND:20270417T170000Z
+SUMMARY:AK Legii Warszawa SJ - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234980/ak-legii-w
+ arszawa-sj-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234982@wozkosz
+DTSTAMP:20270424T103000Z
+DTSTART:20270424T103000Z
+DTEND:20270424T120000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234982/akademia-m
+ lodych-dzikow-warszawa-muks-piaseczno
+END:VEVENT
+END:VCALENDAR

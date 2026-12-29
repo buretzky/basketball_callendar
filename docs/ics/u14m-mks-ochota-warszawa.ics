@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MKS Ochota Warszawa U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235963@wozkosz
+DTSTAMP:20261009T164500Z
+DTSTART:20261009T164500Z
+DTEND:20261009T181500Z
+SUMMARY:MKS Ochota Warszawa - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235963/mks-ochota
+ -warszawa-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235967@wozkosz
+DTSTAMP:20261015T150000Z
+DTSTART:20261015T150000Z
+DTEND:20261015T163000Z
+SUMMARY:MKS Pruszków - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235967/mks-pruszk
+ ow-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235973@wozkosz
+DTSTAMP:20261106T174500Z
+DTSTART:20261106T174500Z
+DTEND:20261106T191500Z
+SUMMARY:MKS Ochota Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235973/mks-ochota
+ -warszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235975@wozkosz
+DTSTAMP:20261114T123000Z
+DTSTART:20261114T123000Z
+DTEND:20261114T140000Z
+SUMMARY:Rysie Sochaczew - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235975/rysie-soch
+ aczew-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235978@wozkosz
+DTSTAMP:20261126T173000Z
+DTSTART:20261126T173000Z
+DTEND:20261126T190000Z
+SUMMARY:Wisła Płock Basketball - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235978/wisla-ploc
+ k-basketball-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235982@wozkosz
+DTSTAMP:20261127T174500Z
+DTSTART:20261127T174500Z
+DTEND:20261127T191500Z
+SUMMARY:MKS Ochota Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235982/mks-ochota
+ -warszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235988@wozkosz
+DTSTAMP:20261209T180000Z
+DTSTART:20261209T180000Z
+DTEND:20261209T193000Z
+SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235988/muks-piase
+ czno-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235990@wozkosz
+DTSTAMP:20261218T174500Z
+DTSTART:20261218T174500Z
+DTEND:20261218T191500Z
+SUMMARY:MKS Ochota Warszawa - Rysie Sochaczew
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235990/mks-ochota
+ -warszawa-rysie-sochaczew
+END:VEVENT
+END:VCALENDAR

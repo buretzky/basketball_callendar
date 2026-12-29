@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:AZS UW-MBA II Warszawa U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234986@wozkosz
+DTSTAMP:20261011T080000Z
+DTSTART:20261011T080000Z
+DTEND:20261011T093000Z
+SUMMARY:AZS UW-MBA II Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234986/azs-uw-mba
+ -ii-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234991@wozkosz
+DTSTAMP:20261018T080000Z
+DTSTART:20261018T080000Z
+DTEND:20261018T093000Z
+SUMMARY:AZS UW-MBA II Warszawa - SKS Basket Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234991/azs-uw-mba
+ -ii-warszawa-sks-basket-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234993@wozkosz
+DTSTAMP:20261104T173000Z
+DTSTART:20261104T173000Z
+DTEND:20261104T190000Z
+SUMMARY:MKS Ochota Warszawa - AZS UW-MBA II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234993/mks-ochota
+ -warszawa-azs-uw-mba-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234996@wozkosz
+DTSTAMP:20261115T111500Z
+DTSTART:20261115T111500Z
+DTEND:20261115T124500Z
+SUMMARY:AZS UW-MBA II Warszawa - Klub Sportowy Raszyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234996/azs-uw-mba
+ -ii-warszawa-klub-sportowy-raszyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235000@wozkosz
+DTSTAMP:20261122T090000Z
+DTSTART:20261122T090000Z
+DTEND:20261122T103000Z
+SUMMARY:AZS UW-MBA II Warszawa - Sokół-Żubry Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235000/azs-uw-mba
+ -ii-warszawa-sokol-zubry-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235001@wozkosz
+DTSTAMP:20261205T113000Z
+DTSTART:20261205T113000Z
+DTEND:20261205T130000Z
+SUMMARY:Akademia Koszykówki Ożarów - AZS UW-MBA II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235001/akademia-k
+ oszykowki-ozarow-azs-uw-mba-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235006@wozkosz
+DTSTAMP:20261210T173000Z
+DTSTART:20261210T173000Z
+DTEND:20261210T190000Z
+SUMMARY:SKS Basket Siedlce - AZS UW-MBA II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235006/sks-basket
+ -siedlce-azs-uw-mba-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235008@wozkosz
+DTSTAMP:20270110T090000Z
+DTSTART:20270110T090000Z
+DTEND:20270110T103000Z
+SUMMARY:AZS UW-MBA II Warszawa - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235008/azs-uw-mba
+ -ii-warszawa-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235011@wozkosz
+DTSTAMP:20270116T100000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T113000Z
+SUMMARY:Klub Sportowy Raszyn - AZS UW-MBA II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235011/klub-sport
+ owy-raszyn-azs-uw-mba-ii-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235015@wozkosz
+DTSTAMP:20270122T180000Z
+DTSTART:20270122T180000Z
+DTEND:20270122T193000Z
+SUMMARY:Sokół-Żubry Ostrów Mazowiecka - AZS UW-MBA II Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235015/sokol-zubr
+ y-ostrow-mazowiecka-azs-uw-mba-ii-warszawa
+END:VEVENT
+END:VCALENDAR

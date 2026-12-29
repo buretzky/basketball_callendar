@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:MUKS Basket Warszawa U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235872@wozkosz
+DTSTAMP:20261011T100000Z
+DTSTART:20261011T100000Z
+DTEND:20261011T113000Z
+SUMMARY:MUKS Basket Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235872/muks-baske
+ t-warszawa-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235881@wozkosz
+DTSTAMP:20261018T100000Z
+DTSTART:20261018T100000Z
+DTEND:20261018T113000Z
+SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235881/muks-baske
+ t-warszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235890@wozkosz
+DTSTAMP:20261108T110000Z
+DTSTART:20261108T110000Z
+DTEND:20261108T123000Z
+SUMMARY:MUKS Basket Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235890/muks-baske
+ t-warszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235883@wozkosz
+DTSTAMP:20261111T151000Z
+DTSTART:20261111T151000Z
+DTEND:20261111T164000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235883/akademia-m
+ lodych-dzikow-warszawa-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235894@wozkosz
+DTSTAMP:20261114T123000Z
+DTSTART:20261114T123000Z
+DTEND:20261114T140000Z
+SUMMARY:AK Legii Warszawa SJ - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235894/ak-legii-w
+ arszawa-sj-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235899@wozkosz
+DTSTAMP:20261125T170000Z
+DTSTART:20261125T170000Z
+DTEND:20261125T183000Z
+SUMMARY:MUKS Basket Warszawa - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235899/muks-baske
+ t-warszawa-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235928@wozkosz
+DTSTAMP:20261209T163000Z
+DTSTART:20261209T163000Z
+DTEND:20261209T180000Z
+SUMMARY:MUKS Basket Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235928/muks-baske
+ t-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235908@wozkosz
+DTSTAMP:20261213T110000Z
+DTSTART:20261213T110000Z
+DTEND:20261213T123000Z
+SUMMARY:MUKS Basket Warszawa - Trybański Basketball Academy
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235908/muks-baske
+ t-warszawa-trybanski-basketball-academy
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235905@wozkosz
+DTSTAMP:20261215T170000Z
+DTSTART:20261215T170000Z
+DTEND:20261215T183000Z
+SUMMARY:MUKS Basket Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235905/muks-baske
+ t-warszawa-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235916@wozkosz
+DTSTAMP:20261222T151500Z
+DTSTART:20261222T151500Z
+DTEND:20261222T164500Z
+SUMMARY:Akademia Koszykówki Komorów - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235916/akademia-k
+ oszykowki-komorow-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235917@wozkosz
+DTSTAMP:20270108T160000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T173000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235917/kks-redcit
+ y-zyrardow-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235926@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:Warsaw Basketball Elite - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235926/warsaw-bas
+ ketball-elite-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235935@wozkosz
+DTSTAMP:20270221T112000Z
+DTSTART:20270221T112000Z
+DTEND:20270221T125000Z
+SUMMARY:UKS Białołęka Warszawa - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235935/uks-bialol
+ eka-warszawa-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235939@wozkosz
+DTSTAMP:20270228T110000Z
+DTSTART:20270228T110000Z
+DTEND:20270228T123000Z
+SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235939/muks-baske
+ t-warszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235944@wozkosz
+DTSTAMP:20270306T150000Z
+DTSTART:20270306T150000Z
+DTEND:20270306T163000Z
+SUMMARY:MKS Grójec - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235944/mks-grojec
+ -muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235950@wozkosz
+DTSTAMP:20270411T100000Z
+DTSTART:20270411T100000Z
+DTEND:20270411T113000Z
+SUMMARY:AZS UW-MBA Warszawa - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235950/azs-uw-mba
+ -warszawa-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235953@wozkosz
+DTSTAMP:20270414T170000Z
+DTSTART:20270414T170000Z
+DTEND:20270414T183000Z
+SUMMARY:Trybański Basketball Academy - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235953/trybanski-
+ basketball-academy-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235961@wozkosz
+DTSTAMP:20270425T100000Z
+DTSTART:20270425T100000Z
+DTEND:20270425T113000Z
+SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235961/muks-baske
+ t-warszawa-akademia-koszykowki-komorow
+END:VEVENT
+END:VCALENDAR

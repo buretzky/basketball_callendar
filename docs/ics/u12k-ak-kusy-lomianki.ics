@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:AK KUSY Łomianki U12K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236108@wozkosz
+DTSTAMP:20261018T140000Z
+DTSTART:20261018T140000Z
+DTEND:20261018T153000Z
+SUMMARY:AK KUSY Łomianki - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236108/ak-kusy-lo
+ mianki-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236117@wozkosz
+DTSTAMP:20261108T150000Z
+DTSTART:20261108T150000Z
+DTEND:20261108T163000Z
+SUMMARY:AK KUSY Łomianki - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236117/ak-kusy-lo
+ mianki-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236119@wozkosz
+DTSTAMP:20261122T100000Z
+DTSTART:20261122T100000Z
+DTEND:20261122T113000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236119/akademia-m
+ lodych-dzikow-warszawa-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236126@wozkosz
+DTSTAMP:20261129T150000Z
+DTSTART:20261129T150000Z
+DTEND:20261129T163000Z
+SUMMARY:AK KUSY Łomianki - Akademia Sportu Trójka Legionowo
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236126/ak-kusy-lo
+ mianki-akademia-sportu-trojka-legionowo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236130@wozkosz
+DTSTAMP:20261202T153000Z
+DTSTART:20261202T153000Z
+DTEND:20261202T170000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236130/gkk-grodzi
+ sk-mazowiecki-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236135@wozkosz
+DTSTAMP:20261220T150000Z
+DTSTART:20261220T150000Z
+DTEND:20261220T163000Z
+SUMMARY:AK KUSY Łomianki - Klub Sportowy Greens Słupno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236135/ak-kusy-lo
+ mianki-klub-sportowy-greens-slupno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236141@wozkosz
+DTSTAMP:20270107T230000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - AK KUSY Łomiank
+ i
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236141/sp-65-wars
+ zawa-zoliborz-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236144@wozkosz
+DTSTAMP:20270117T150000Z
+DTSTART:20270117T150000Z
+DTEND:20270117T163000Z
+SUMMARY:AK KUSY Łomianki - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236144/ak-kusy-lo
+ mianki-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236152@wozkosz
+DTSTAMP:20270123T090000Z
+DTSTART:20270123T090000Z
+DTEND:20270123T103000Z
+SUMMARY:uks LA BASKET Warszawa - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236152/uks-la-bas
+ ket-warszawa-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236153@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:Akademia Koszykówki Ożarów - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236153/akademia-k
+ oszykowki-ozarow-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236162@wozkosz
+DTSTAMP:20270227T153000Z
+DTSTART:20270227T153000Z
+DTEND:20270227T170000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236162/akademia-k
+ oszykowki-warriors-warszawa-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236164@wozkosz
+DTSTAMP:20270314T150000Z
+DTSTART:20270314T150000Z
+DTEND:20270314T163000Z
+SUMMARY:AK KUSY Łomianki - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236164/ak-kusy-lo
+ mianki-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236171@wozkosz
+DTSTAMP:20270318T230000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - AK KUSY
+  Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236171/akademia-s
+ portu-trojka-legionowo-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236175@wozkosz
+DTSTAMP:20270411T140000Z
+DTSTART:20270411T140000Z
+DTEND:20270411T153000Z
+SUMMARY:AK KUSY Łomianki - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236175/ak-kusy-lo
+ mianki-gkk-grodzisk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236180@wozkosz
+DTSTAMP:20270422T153000Z
+DTSTART:20270422T153000Z
+DTEND:20270422T170000Z
+SUMMARY:Klub Sportowy Greens Słupno - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236180/klub-sport
+ owy-greens-slupno-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236186@wozkosz
+DTSTAMP:20270509T140000Z
+DTSTART:20270509T140000Z
+DTEND:20270509T153000Z
+SUMMARY:AK KUSY Łomianki - SP 65 Warszawa Żoliborz
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236186/ak-kusy-lo
+ mianki-sp-65-warszawa-zoliborz
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236189@wozkosz
+DTSTAMP:20270516T141000Z
+DTSTART:20270516T141000Z
+DTEND:20270516T154000Z
+SUMMARY:UKS MKK Siedlce - AK KUSY Łomianki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236189/uks-mkk-si
+ edlce-ak-kusy-lomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236197@wozkosz
+DTSTAMP:20270523T140000Z
+DTSTART:20270523T140000Z
+DTEND:20270523T153000Z
+SUMMARY:AK KUSY Łomianki - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236197/ak-kusy-lo
+ mianki-uks-la-basket-warszawa
+END:VEVENT
+END:VCALENDAR

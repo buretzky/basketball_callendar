@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:RKS Skra Warszawa U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225917@wozkosz
+DTSTAMP:20260918T170000Z
+DTSTART:20260918T170000Z
+DTEND:20260918T183000Z
+SUMMARY:RKS Skra Warszawa - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225917/rks-skra-w
+ arszawa-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225920@wozkosz
+DTSTAMP:20260919T123000Z
+DTSTART:20260919T123000Z
+DTEND:20260919T140000Z
+SUMMARY:SKS Basket Siedlce - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225920/sks-basket
+ -siedlce-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225921@wozkosz
+DTSTAMP:20260920T103000Z
+DTSTART:20260920T103000Z
+DTEND:20260920T120000Z
+SUMMARY:MKS Pruszków - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225921/mks-pruszk
+ ow-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234897@wozkosz
+DTSTAMP:20261010T080000Z
+DTSTART:20261010T080000Z
+DTEND:20261010T093000Z
+SUMMARY:UKS Białołęka Warszawa - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234897/uks-bialol
+ eka-warszawa-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234904@wozkosz
+DTSTAMP:20261017T094500Z
+DTSTART:20261017T094500Z
+DTEND:20261017T111500Z
+SUMMARY:RKS Skra Warszawa - CarGlass Akademia Koszykówki HydroTruck Rado
+ m
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234904/rks-skra-w
+ arszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234908@wozkosz
+DTSTAMP:20261025T083000Z
+DTSTART:20261025T083000Z
+DTEND:20261025T100000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234908/akademia-m
+ lodych-dzikow-warszawa-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234913@wozkosz
+DTSTAMP:20261114T104500Z
+DTSTART:20261114T104500Z
+DTEND:20261114T121500Z
+SUMMARY:RKS Skra Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234913/rks-skra-w
+ arszawa-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234919@wozkosz
+DTSTAMP:20261122T090000Z
+DTSTART:20261122T090000Z
+DTEND:20261122T103000Z
+SUMMARY:MUKS Piaseczno - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234919/muks-piase
+ czno-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234922@wozkosz
+DTSTAMP:20261128T104500Z
+DTSTART:20261128T104500Z
+DTEND:20261128T121500Z
+SUMMARY:RKS Skra Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234922/rks-skra-w
+ arszawa-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234930@wozkosz
+DTSTAMP:20261204T174500Z
+DTSTART:20261204T174500Z
+DTEND:20261204T191500Z
+SUMMARY:RKS Skra Warszawa - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234930/rks-skra-w
+ arszawa-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234931@wozkosz
+DTSTAMP:20261212T090000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T103000Z
+SUMMARY:Warsaw Basketball Elite - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234931/warsaw-bas
+ ketball-elite-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234940@wozkosz
+DTSTAMP:20261219T104500Z
+DTSTART:20261219T104500Z
+DTEND:20261219T121500Z
+SUMMARY:RKS Skra Warszawa - GIM92 - AZS UW MBA Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234940/rks-skra-w
+ arszawa-gim92-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234942@wozkosz
+DTSTAMP:20270108T173000Z
+DTSTART:20270108T173000Z
+DTEND:20270108T190000Z
+SUMMARY:RKS Skra Warszawa - UKS Białołęka Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234942/rks-skra-w
+ arszawa-uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234949@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - RKS Skra Warszaw
+ a
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234949/carglass-a
+ kademia-koszykowki-hydrotruck-radom-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234953@wozkosz
+DTSTAMP:20270122T173000Z
+DTSTART:20270122T173000Z
+DTEND:20270122T190000Z
+SUMMARY:RKS Skra Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234953/rks-skra-w
+ arszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234958@wozkosz
+DTSTAMP:20270220T163000Z
+DTSTART:20270220T163000Z
+DTEND:20270220T180000Z
+SUMMARY:AK Legii Warszawa SJ - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234958/ak-legii-w
+ arszawa-sj-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234964@wozkosz
+DTSTAMP:20270226T173000Z
+DTSTART:20270226T173000Z
+DTEND:20270226T190000Z
+SUMMARY:RKS Skra Warszawa - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234964/rks-skra-w
+ arszawa-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234967@wozkosz
+DTSTAMP:20270311T230000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234967/kks-poloni
+ a-warszawa-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234975@wozkosz
+DTSTAMP:20270403T094500Z
+DTSTART:20270403T094500Z
+DTEND:20270403T111500Z
+SUMMARY:MKS Pruszków - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234975/mks-pruszk
+ ow-rks-skra-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234976@wozkosz
+DTSTAMP:20270417T094500Z
+DTSTART:20270417T094500Z
+DTEND:20270417T111500Z
+SUMMARY:RKS Skra Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234976/rks-skra-w
+ arszawa-warsaw-basketball-elite
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234985@wozkosz
+DTSTAMP:20270424T080000Z
+DTSTART:20270424T080000Z
+DTEND:20270424T093000Z
+SUMMARY:GIM92 - AZS UW MBA Warszawa - RKS Skra Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234985/gim92-azs-
+ uw-mba-warszawa-rks-skra-warszawa
+END:VEVENT
+END:VCALENDAR

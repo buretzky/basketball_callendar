@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Wisła Płock Basketball U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235963@wozkosz
+DTSTAMP:20261009T164500Z
+DTSTART:20261009T164500Z
+DTEND:20261009T181500Z
+SUMMARY:MKS Ochota Warszawa - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235963/mks-ochota
+ -warszawa-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235966@wozkosz
+DTSTAMP:20261023T163000Z
+DTSTART:20261023T163000Z
+DTEND:20261023T180000Z
+SUMMARY:MUKS Piaseczno - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235966/muks-piase
+ czno-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235970@wozkosz
+DTSTAMP:20261024T090000Z
+DTSTART:20261024T090000Z
+DTEND:20261024T103000Z
+SUMMARY:Rysie Sochaczew - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235970/rysie-soch
+ aczew-wisla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235976@wozkosz
+DTSTAMP:20261112T180000Z
+DTSTART:20261112T180000Z
+DTEND:20261112T193000Z
+SUMMARY:Wisła Płock Basketball - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235976/wisla-ploc
+ k-basketball-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235978@wozkosz
+DTSTAMP:20261126T173000Z
+DTSTART:20261126T173000Z
+DTEND:20261126T190000Z
+SUMMARY:Wisła Płock Basketball - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235978/wisla-ploc
+ k-basketball-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235985@wozkosz
+DTSTAMP:20261205T120000Z
+DTSTART:20261205T120000Z
+DTEND:20261205T133000Z
+SUMMARY:Wisła Płock Basketball - Rysie Sochaczew
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235985/wisla-ploc
+ k-basketball-rysie-sochaczew
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235981@wozkosz
+DTSTAMP:20261213T100000Z
+DTSTART:20261213T100000Z
+DTEND:20261213T113000Z
+SUMMARY:Wisła Płock Basketball - MUKS Piaseczno
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235981/wisla-ploc
+ k-basketball-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235991@wozkosz
+DTSTAMP:20261219T151500Z
+DTSTART:20261219T151500Z
+DTEND:20261219T164500Z
+SUMMARY:MKS Pruszków - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235991/mks-pruszk
+ ow-wisla-plock-basketball
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KKS RedCity Żyrardów U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-236464@wozkosz
+DTSTAMP:20261015T143000Z
+DTSTART:20261015T143000Z
+DTEND:20261015T160000Z
+SUMMARY:KKS RedCity Żyrardów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236464/kks-redcit
+ y-zyrardow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236468@wozkosz
+DTSTAMP:20261024T070000Z
+DTSTART:20261024T070000Z
+DTEND:20261024T083000Z
+SUMMARY:Akademia Koszykówki Komorów - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236468/akademia-k
+ oszykowki-komorow-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236473@wozkosz
+DTSTAMP:20261112T160000Z
+DTSTART:20261112T160000Z
+DTEND:20261112T173000Z
+SUMMARY:KKS RedCity Żyrardów - MKS Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236473/kks-redcit
+ y-zyrardow-mks-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236479@wozkosz
+DTSTAMP:20261121T110000Z
+DTSTART:20261121T110000Z
+DTEND:20261121T123000Z
+SUMMARY:MUKS Basket Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236479/muks-baske
+ t-warszawa-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236482@wozkosz
+DTSTAMP:20261128T110000Z
+DTSTART:20261128T110000Z
+DTEND:20261128T123000Z
+SUMMARY:KKS RedCity Żyrardów - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236482/kks-redcit
+ y-zyrardow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236490@wozkosz
+DTSTAMP:20261205T090000Z
+DTSTART:20261205T090000Z
+DTEND:20261205T103000Z
+SUMMARY:Polonia Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236490/polonia-wa
+ rszawa-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236491@wozkosz
+DTSTAMP:20261210T160000Z
+DTSTART:20261210T160000Z
+DTEND:20261210T173000Z
+SUMMARY:KKS RedCity Żyrardów - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236491/kks-redcit
+ y-zyrardow-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236500@wozkosz
+DTSTAMP:20270107T160000Z
+DTSTART:20270107T160000Z
+DTEND:20270107T173000Z
+SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236500/kks-redcit
+ y-zyrardow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236502@wozkosz
+DTSTAMP:20270117T110000Z
+DTSTART:20270117T110000Z
+DTEND:20270117T123000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236502/akademia-m
+ lodych-dzikow-warszawa-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236509@wozkosz
+DTSTAMP:20270124T093000Z
+DTSTART:20270124T093000Z
+DTEND:20270124T110000Z
+SUMMARY:Lajkers - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236509/lajkers-kk
+ s-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236513@wozkosz
+DTSTAMP:20270218T160000Z
+DTSTART:20270218T160000Z
+DTEND:20270218T173000Z
+SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236513/kks-redcit
+ y-zyrardow-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236518@wozkosz
+DTSTAMP:20270224T173000Z
+DTSTART:20270224T173000Z
+DTEND:20270224T190000Z
+SUMMARY:MKS Pruszków - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236518/mks-pruszk
+ ow-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236524@wozkosz
+DTSTAMP:20270311T160000Z
+DTSTART:20270311T160000Z
+DTEND:20270311T173000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236524/kks-redcit
+ y-zyrardow-muks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236527@wozkosz
+DTSTAMP:20270320T113000Z
+DTSTART:20270320T113000Z
+DTEND:20270320T130000Z
+SUMMARY:AK Legii Warszawa SJ - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236527/ak-legii-w
+ arszawa-sj-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236535@wozkosz
+DTSTAMP:20270401T150000Z
+DTSTART:20270401T150000Z
+DTEND:20270401T163000Z
+SUMMARY:KKS RedCity Żyrardów - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236535/kks-redcit
+ y-zyrardow-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236536@wozkosz
+DTSTAMP:20270418T090000Z
+DTSTART:20270418T090000Z
+DTEND:20270418T103000Z
+SUMMARY:MKS Piotrówka Radom - KKS RedCity Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236536/mks-piotro
+ wka-radom-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236545@wozkosz
+DTSTAMP:20270507T220000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - KKS RedCity Żyr
+ ardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236545/warsaw-bas
+ ketball-select-kks-redcity-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236547@wozkosz
+DTSTAMP:20270520T150000Z
+DTSTART:20270520T150000Z
+DTEND:20270520T163000Z
+SUMMARY:KKS RedCity Żyrardów - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236547/kks-redcit
+ y-zyrardow-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+END:VCALENDAR

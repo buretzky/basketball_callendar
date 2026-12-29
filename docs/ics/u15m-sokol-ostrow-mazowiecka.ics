@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Sokół Ostrów Mazowiecka U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234149@wozkosz
+DTSTAMP:20261025T120000Z
+DTSTART:20261025T120000Z
+DTEND:20261025T133000Z
+SUMMARY:MKS Grójec - Sokół Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234149/mks-grojec
+ -sokol-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234141@wozkosz
+DTSTAMP:20261025T173000Z
+DTSTART:20261025T173000Z
+DTEND:20261025T190000Z
+SUMMARY:Lajkers - Sokół Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234141/lajkers-so
+ kol-ostrow-mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234152@wozkosz
+DTSTAMP:20261107T090000Z
+DTSTART:20261107T090000Z
+DTEND:20261107T103000Z
+SUMMARY:Sokół Ostrów Mazowiecka - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234152/sokol-ostr
+ ow-mazowiecka-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234156@wozkosz
+DTSTAMP:20261114T090000Z
+DTSTART:20261114T090000Z
+DTEND:20261114T103000Z
+SUMMARY:Sokół Ostrów Mazowiecka - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234156/sokol-ostr
+ ow-mazowiecka-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234164@wozkosz
+DTSTAMP:20261212T090000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T103000Z
+SUMMARY:Sokół Ostrów Mazowiecka - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234164/sokol-ostr
+ ow-mazowiecka-mks-grojec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234167@wozkosz
+DTSTAMP:20261222T193000Z
+DTSTART:20261222T193000Z
+DTEND:20261222T210000Z
+SUMMARY:KKS Polonia Warszawa - Sokół Ostrów Mazowiecka
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234167/kks-poloni
+ a-warszawa-sokol-ostrow-mazowiecka
+END:VEVENT
+END:VCALENDAR

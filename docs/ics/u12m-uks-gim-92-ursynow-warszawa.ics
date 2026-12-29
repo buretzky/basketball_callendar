@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS GIM 92 Ursynów Warszawa U12M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225912@wozkosz
+DTSTAMP:20260926T090000Z
+DTSTART:20260926T090000Z
+DTEND:20260926T103000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - MKS Piotrówka Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225912/uks-gim-92
+ -ursynow-warszawa-mks-piotrowka-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225913@wozkosz
+DTSTAMP:20260926T120000Z
+DTSTART:20260926T120000Z
+DTEND:20260926T133000Z
+SUMMARY:Lajkers - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225913/lajkers-uk
+ s-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225916@wozkosz
+DTSTAMP:20260927T100000Z
+DTSTART:20260927T100000Z
+DTEND:20260927T113000Z
+SUMMARY:MKS Grójec - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225916/mks-grojec
+ -uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236553@wozkosz
+DTSTAMP:20261017T100000Z
+DTSTART:20261017T100000Z
+DTEND:20261017T113000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - MKS Ochota Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236553/uks-gim-92
+ -ursynow-warszawa-mks-ochota-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236555@wozkosz
+DTSTAMP:20261025T121500Z
+DTSTART:20261025T121500Z
+DTEND:20261025T134500Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236555/uks-kaback
+ a-akademia-koszykowki-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236558@wozkosz
+DTSTAMP:20261108T111500Z
+DTSTART:20261108T111500Z
+DTEND:20261108T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - GLKS Orzeł Nadarzyn
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236558/uks-gim-92
+ -ursynow-warszawa-glks-orzel-nadarzyn
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236562@wozkosz
+DTSTAMP:20261121T150000Z
+DTSTART:20261121T150000Z
+DTEND:20261121T163000Z
+SUMMARY:MKS Grójec - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236562/mks-grojec
+ -uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236568@wozkosz
+DTSTAMP:20261207T161500Z
+DTSTART:20261207T161500Z
+DTEND:20261207T174500Z
+SUMMARY:MKS Ochota Warszawa - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236568/mks-ochota
+ -warszawa-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236570@wozkosz
+DTSTAMP:20261219T111500Z
+DTSTART:20261219T111500Z
+DTEND:20261219T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236570/uks-gim-92
+ -ursynow-warszawa-uks-kabacka-akademia-koszykowki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236573@wozkosz
+DTSTAMP:20270110T113000Z
+DTSTART:20270110T113000Z
+DTEND:20270110T130000Z
+SUMMARY:GLKS Orzeł Nadarzyn - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236573/glks-orzel
+ -nadarzyn-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236577@wozkosz
+DTSTAMP:20270116T111500Z
+DTSTART:20270116T111500Z
+DTEND:20270116T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - MKS Grójec
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236577/uks-gim-92
+ -ursynow-warszawa-mks-grojec
+END:VEVENT
+END:VCALENDAR

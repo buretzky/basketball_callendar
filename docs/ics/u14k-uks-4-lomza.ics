@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:UKS 4 Łomża U14K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-232413@wozkosz
+DTSTAMP:20261009T150000Z
+DTSTART:20261009T150000Z
+DTEND:20261009T163000Z
+SUMMARY:UKS 4 Łomża - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232413/uks-4-lomz
+ a-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232415@wozkosz
+DTSTAMP:20261029T173000Z
+DTSTART:20261029T173000Z
+DTEND:20261029T190000Z
+SUMMARY:UKS LA BASKET/4 Ursus Warszawa - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232415/uks-la-bas
+ ket-4-ursus-warszawa-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232420@wozkosz
+DTSTAMP:20261113T160000Z
+DTSTART:20261113T160000Z
+DTEND:20261113T173000Z
+SUMMARY:UKS 4 Łomża - UKS MKK Siedlce
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232420/uks-4-lomz
+ a-uks-mkk-siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232424@wozkosz
+DTSTAMP:20261129T153000Z
+DTSTART:20261129T153000Z
+DTEND:20261129T170000Z
+SUMMARY:AK Legii Warszawa SJ - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232424/ak-legii-w
+ arszawa-sj-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232427@wozkosz
+DTSTAMP:20261211T160000Z
+DTSTART:20261211T160000Z
+DTEND:20261211T173000Z
+SUMMARY:UKS 4 Łomża - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232427/uks-4-lomz
+ a-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232433@wozkosz
+DTSTAMP:20270109T103000Z
+DTSTART:20270109T103000Z
+DTEND:20270109T120000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232433/akademia-k
+ oszykowki-warriors-warszawa-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232434@wozkosz
+DTSTAMP:20270122T160000Z
+DTSTART:20270122T160000Z
+DTEND:20270122T173000Z
+SUMMARY:UKS 4 Łomża - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232434/uks-4-lomz
+ a-mpkk-sokolow-s-a-sokolow-podlaski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232443@wozkosz
+DTSTAMP:20270226T160000Z
+DTSTART:20270226T160000Z
+DTEND:20270226T173000Z
+SUMMARY:UKS 4 Łomża - UKS LA BASKET/4 Ursus Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232443/uks-4-lomz
+ a-uks-la-basket-4-ursus-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232441@wozkosz
+DTSTAMP:20270303T163000Z
+DTSTART:20270303T163000Z
+DTEND:20270303T180000Z
+SUMMARY:UKS Huragan Wołomin - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232441/uks-huraga
+ n-wolomin-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232448@wozkosz
+DTSTAMP:20270314T100000Z
+DTSTART:20270314T100000Z
+DTEND:20270314T113000Z
+SUMMARY:UKS MKK Siedlce - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232448/uks-mkk-si
+ edlce-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232452@wozkosz
+DTSTAMP:20270402T150000Z
+DTSTART:20270402T150000Z
+DTEND:20270402T163000Z
+SUMMARY:UKS 4 Łomża - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232452/uks-4-lomz
+ a-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232455@wozkosz
+DTSTAMP:20270417T083000Z
+DTSTART:20270417T083000Z
+DTEND:20270417T100000Z
+SUMMARY:Akademia Koszykówki Ożarów - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232455/akademia-k
+ oszykowki-ozarow-uks-4-lomza
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232461@wozkosz
+DTSTAMP:20270507T150000Z
+DTSTART:20270507T150000Z
+DTEND:20270507T163000Z
+SUMMARY:UKS 4 Łomża - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232461/uks-4-lomz
+ a-akademia-koszykowki-warriors-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232462@wozkosz
+DTSTAMP:20270515T103000Z
+DTSTART:20270515T103000Z
+DTEND:20270515T120000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS 4 Łomża
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232462/mpkk-sokol
+ ow-s-a-sokolow-podlaski-uks-4-lomza
+END:VEVENT
+END:VCALENDAR

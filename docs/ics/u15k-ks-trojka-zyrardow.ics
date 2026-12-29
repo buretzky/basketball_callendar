@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KS Trójka Żyrardów U15K
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-233538@wozkosz
+DTSTAMP:20261003T130000Z
+DTSTART:20261003T130000Z
+DTEND:20261003T143000Z
+SUMMARY:AK Legii Warszawa SJ - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233538/ak-legii-w
+ arszawa-sj-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233544@wozkosz
+DTSTAMP:20261020T151500Z
+DTSTART:20261020T151500Z
+DTEND:20261020T164500Z
+SUMMARY:KS Trójka Żyrardów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233544/ks-trojka-
+ zyrardow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233546@wozkosz
+DTSTAMP:20261024T130000Z
+DTSTART:20261024T130000Z
+DTEND:20261024T143000Z
+SUMMARY:UKS Huragan Wołomin - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233546/uks-huraga
+ n-wolomin-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233553@wozkosz
+DTSTAMP:20261114T093000Z
+DTSTART:20261114T093000Z
+DTEND:20261114T110000Z
+SUMMARY:KS Trójka Żyrardów - AK Legii Warszawa SJ
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233553/ks-trojka-
+ zyrardow-ak-legii-warszawa-sj
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233549@wozkosz
+DTSTAMP:20261129T130000Z
+DTSTART:20261129T130000Z
+DTEND:20261129T143000Z
+SUMMARY:KS Trójka Żyrardów - Wawerians Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233549/ks-trojka-
+ zyrardow-wawerians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233559@wozkosz
+DTSTAMP:20261205T080000Z
+DTSTART:20261205T080000Z
+DTEND:20261205T093000Z
+SUMMARY:Warsaw Basketball Select - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233559/warsaw-bas
+ ketball-select-ks-trojka-zyrardow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233561@wozkosz
+DTSTAMP:20261212T090000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T103000Z
+SUMMARY:KS Trójka Żyrardów - UKS Huragan Wołomin
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233561/ks-trojka-
+ zyrardow-uks-huragan-wolomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233564@wozkosz
+DTSTAMP:20261219T094500Z
+DTSTART:20261219T094500Z
+DTEND:20261219T111500Z
+SUMMARY:Wawerians Warszawa - KS Trójka Żyrardów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233564/wawerians-
+ warszawa-ks-trojka-zyrardow
+END:VEVENT
+END:VCALENDAR

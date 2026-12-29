@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Akademia Koszykówki Ożarów U14M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235994@wozkosz
+DTSTAMP:20261010T123000Z
+DTSTART:20261010T123000Z
+DTEND:20261010T140000Z
+SUMMARY:Akademia Koszykówki Ożarów - KKS Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235994/akademia-k
+ oszykowki-ozarow-kks-polonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235999@wozkosz
+DTSTAMP:20261024T080000Z
+DTSTART:20261024T080000Z
+DTEND:20261024T093000Z
+SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235999/akademia-k
+ oszykowki-ozarow-uks-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236003@wozkosz
+DTSTAMP:20261108T133000Z
+DTSTART:20261108T133000Z
+DTEND:20261108T150000Z
+SUMMARY:Lajkers - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236003/lajkers-ak
+ ademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235996@wozkosz
+DTSTAMP:20261114T150000Z
+DTSTART:20261114T150000Z
+DTEND:20261114T163000Z
+SUMMARY:Warsaw Basketball Select - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235996/warsaw-bas
+ ketball-select-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236009@wozkosz
+DTSTAMP:20261119T153000Z
+DTSTART:20261119T153000Z
+DTEND:20261119T170000Z
+SUMMARY:KKS Polonia Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236009/kks-poloni
+ a-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236018@wozkosz
+DTSTAMP:20261212T141500Z
+DTSTART:20261212T141500Z
+DTEND:20261212T154500Z
+SUMMARY:Akademia Koszykówki Ożarów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236018/akademia-k
+ oszykowki-ozarow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236011@wozkosz
+DTSTAMP:20261213T113000Z
+DTSTART:20261213T113000Z
+DTEND:20261213T130000Z
+SUMMARY:Akademia Koszykówki Ożarów - Warsaw Basketball Select
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236011/akademia-k
+ oszykowki-ozarow-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236014@wozkosz
+DTSTAMP:20261214T183000Z
+DTSTART:20261214T183000Z
+DTEND:20261214T200000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236014/uks-la-bas
+ ket-warszawa-akademia-koszykowki-ozarow
+END:VEVENT
+END:VCALENDAR

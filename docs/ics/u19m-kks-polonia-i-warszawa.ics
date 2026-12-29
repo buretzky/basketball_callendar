@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:KKS Polonia I Warszawa U19M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-225924@wozkosz
+DTSTAMP:20260912T073000Z
+DTSTART:20260912T073000Z
+DTEND:20260912T090000Z
+SUMMARY:uks LA BASKET Warszawa - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225924/uks-la-bas
+ ket-warszawa-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-225925@wozkosz
+DTSTAMP:20260913T090000Z
+DTSTART:20260913T090000Z
+DTEND:20260913T103000Z
+SUMMARY:KKS Polonia I Warszawa - CarGlass Akademia Koszykówki HydroTruck
+  Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225925/kks-poloni
+ a-i-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232469@wozkosz
+DTSTAMP:20260928T170000Z
+DTSTART:20260928T170000Z
+DTEND:20260928T183000Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232469/uks-gim-92
+ -ursynow-warszawa-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232470@wozkosz
+DTSTAMP:20261004T120000Z
+DTSTART:20261004T120000Z
+DTEND:20261004T133000Z
+SUMMARY:KKS Polonia I Warszawa - ANiMALES
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232470/kks-poloni
+ a-i-warszawa-animales
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232477@wozkosz
+DTSTAMP:20261015T183000Z
+DTSTART:20261015T183000Z
+DTEND:20261015T200000Z
+SUMMARY:KKS Polonia I Warszawa - PGE Znicz Basket Pruszków
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232477/kks-poloni
+ a-i-warszawa-pge-znicz-basket-pruszkow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232479@wozkosz
+DTSTAMP:20261019T150000Z
+DTSTART:20261019T150000Z
+DTEND:20261019T163000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - KKS Polonia I Wa
+ rszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232479/carglass-a
+ kademia-koszykowki-hydrotruck-radom-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232484@wozkosz
+DTSTAMP:20261105T194000Z
+DTSTART:20261105T194000Z
+DTEND:20261105T211000Z
+SUMMARY:KKS Polonia I Warszawa - Akademia Młodych Dzików Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232484/kks-poloni
+ a-i-warszawa-akademia-mlodych-dzikow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232488@wozkosz
+DTSTAMP:20261109T180000Z
+DTSTART:20261109T180000Z
+DTEND:20261109T193000Z
+SUMMARY:Profbud Legia I Warszawa - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232488/profbud-le
+ gia-i-warszawa-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232491@wozkosz
+DTSTAMP:20261117T193000Z
+DTSTART:20261117T193000Z
+DTEND:20261117T210000Z
+SUMMARY:KKS Polonia I Warszawa - Akademia Koszykówki Komorów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232491/kks-poloni
+ a-i-warszawa-akademia-koszykowki-komorow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232512@wozkosz
+DTSTAMP:20261125T193000Z
+DTSTART:20261125T193000Z
+DTEND:20261125T210000Z
+SUMMARY:Akademia Młodych Dzików Warszawa - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232512/akademia-m
+ lodych-dzikow-warszawa-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232498@wozkosz
+DTSTAMP:20261129T160000Z
+DTSTART:20261129T160000Z
+DTEND:20261129T173000Z
+SUMMARY:ANiMALES - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232498/animales-k
+ ks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232505@wozkosz
+DTSTAMP:20261207T160000Z
+DTSTART:20261207T160000Z
+DTEND:20261207T173000Z
+SUMMARY:PGE Znicz Basket Pruszków - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232505/pge-znicz-
+ basket-pruszkow-kks-polonia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232497@wozkosz
+DTSTAMP:20261217T193000Z
+DTSTART:20261217T193000Z
+DTEND:20261217T210000Z
+SUMMARY:KKS Polonia I Warszawa - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232497/kks-poloni
+ a-i-warszawa-uks-gim-92-ursynow-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232507@wozkosz
+DTSTAMP:20270103T113000Z
+DTSTART:20270103T113000Z
+DTEND:20270103T130000Z
+SUMMARY:KKS Polonia I Warszawa - CarGlass Akademia Koszykówki HydroTruck
+  Radom
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232507/kks-poloni
+ a-i-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232516@wozkosz
+DTSTAMP:20270105T173000Z
+DTSTART:20270105T173000Z
+DTEND:20270105T190000Z
+SUMMARY:KKS Polonia I Warszawa - Profbud Legia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232516/kks-poloni
+ a-i-warszawa-profbud-legia-i-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-232519@wozkosz
+DTSTAMP:20270110T191500Z
+DTSTART:20270110T191500Z
+DTEND:20270110T204500Z
+SUMMARY:Akademia Koszykówki Komorów - KKS Polonia I Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232519/akademia-k
+ oszykowki-komorow-kks-polonia-i-warszawa
+END:VEVENT
+END:VCALENDAR

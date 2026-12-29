@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:Lajkers U16M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-235018@wozkosz
+DTSTAMP:20261011T093000Z
+DTSTART:20261011T093000Z
+DTEND:20261011T110000Z
+SUMMARY:Lajkers - Wisła Płock Basketball
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235018/lajkers-wi
+ sla-plock-basketball
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235021@wozkosz
+DTSTAMP:20261011T113000Z
+DTSTART:20261011T113000Z
+DTEND:20261011T130000Z
+SUMMARY:Lajkers - Legia Basket Schools
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235021/lajkers-le
+ gia-basket-schools
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235027@wozkosz
+DTSTAMP:20261017T120000Z
+DTSTART:20261017T120000Z
+DTEND:20261017T133000Z
+SUMMARY:UKS La Basket Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235027/uks-la-bas
+ ket-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235035@wozkosz
+DTSTAMP:20261108T110000Z
+DTSTART:20261108T110000Z
+DTEND:20261108T123000Z
+SUMMARY:Lajkers - UKS Olimpijczyk 2008 Mszczonów
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235035/lajkers-uk
+ s-olimpijczyk-2008-mszczonow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235037@wozkosz
+DTSTAMP:20261121T163000Z
+DTSTART:20261121T163000Z
+DTEND:20261121T180000Z
+SUMMARY:Lajkers - MUKS Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235037/lajkers-mu
+ ks-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235042@wozkosz
+DTSTAMP:20261122T163000Z
+DTSTART:20261122T163000Z
+DTEND:20261122T180000Z
+SUMMARY:Lajkers - Polonia Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235042/lajkers-po
+ lonia-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235046@wozkosz
+DTSTAMP:20261128T110000Z
+DTSTART:20261128T110000Z
+DTEND:20261128T123000Z
+SUMMARY:Wisła Płock Basketball - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235046/wisla-ploc
+ k-basketball-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235049@wozkosz
+DTSTAMP:20261205T140000Z
+DTSTART:20261205T140000Z
+DTEND:20261205T153000Z
+SUMMARY:Legia Basket Schools - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235049/legia-bask
+ et-schools-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235055@wozkosz
+DTSTAMP:20261213T110000Z
+DTSTART:20261213T110000Z
+DTEND:20261213T123000Z
+SUMMARY:Lajkers - UKS La Basket Warszawa
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235055/lajkers-uk
+ s-la-basket-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235063@wozkosz
+DTSTAMP:20270111T170000Z
+DTSTART:20270111T170000Z
+DTEND:20270111T183000Z
+SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235063/uks-olimpi
+ jczyk-2008-mszczonow-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235065@wozkosz
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T103000Z
+SUMMARY:MUKS Basket Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235065/muks-baske
+ t-warszawa-lajkers
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-235070@wozkosz
+DTSTAMP:20270123T110000Z
+DTSTART:20270123T110000Z
+DTEND:20270123T123000Z
+SUMMARY:Polonia Warszawa - Lajkers
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235070/polonia-wa
+ rszawa-lajkers
+END:VEVENT
+END:VCALENDAR
