@@ -44,7 +44,9 @@ function show(t){
  const today=new Date().toLocaleDateString('sv-SE'), next=t.matches.filter(m=>m.date>=today);
  $('m').replaceChildren(...next.map(m=>{const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('a');
   b.textContent=m.date.split('-').reverse().join('.')+', '+(m.time==='00:00'?'godzina nieustalona':m.time);
-  a.href=m.url;a.textContent=m.home+' – '+m.away;li.append(b,a);return li}));
+  a.href=m.url;a.textContent=m.home+' – '+m.away;li.append(b,a);
+  if(m.hall){const d=document.createElement('div'),h=document.createElement('a');h.href=m.maps;h.target='_blank';h.rel='noopener';h.textContent='📍 '+m.hall+' (mapa)';d.append(h);li.append(d)}
+  return li}));
  if(!next.length)$('m').textContent='Brak zaplanowanych meczów.';
  $('out').hidden=false}
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{T=d.teams;$('msg').hidden=true;
