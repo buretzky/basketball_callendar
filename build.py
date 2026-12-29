@@ -34,6 +34,34 @@ def parse(html):
             "url":BASE + a["href"].replace(BASE,"")}
     return sorted(out.values(), key=lambda m:(m["date"],m["time"]))
 
+def parse_venue(html):
+    a = BeautifulSoup(html,"html.parser").select_one('a[href*="google.com/maps"]')
+    return {"hall":a.get_text(" ",strip=True), "maps":a["href"]} if a else {}
+
+def add_venues(teams):
+    """Hale ze stron meczów. Cache w docs/venues.json; na przebieg max 500 stron."""
+    f = DOCS/"venues.json"
+    cache = json.loads(f.read_text("utf-8")) if f.exists() else {}
+    now = time.time(); today = datetime.now(ZoneInfo("Europe/Warsaw")).date()
+    upcoming = {m["id"]:m for t in teams for m in t["matches"] if m["date"] >= str(today)}
+    soon = str(today+timedelta(14))
+    todo = [m for i,m in upcoming.items() if i not in cache
+            or (m["date"] <= soon and now-cache[i]["checked"] > 86400)]
+    for m in sorted(todo, key=lambda m:m["date"])[:500]:
+        try:
+            r = requests.get(m["url"], timeout=30, headers={"User-Agent":"kalendarz-rodzicow/1.0"})
+            r.raise_for_status()
+            cache[m["id"]] = {**cache.get(m["id"],{}), **parse_venue(r.text), "checked":int(now)}
+        except requests.RequestException as e:
+            print("Pominięto halę:", m["url"], e)
+        time.sleep(0.5)
+    for t in teams:
+        for m in t["matches"]:
+            v = cache.get(m["id"],{})
+            if "hall" in v: m.update(hall=v["hall"], maps=v["maps"])
+    print("Mecze z halą:", sum("hall" in v for v in cache.values()), "| sprawdzone teraz:", min(len(todo),500))
+    f.write_text(json.dumps(cache,ensure_ascii=False),"utf-8")
+
 def esc(s): return s.replace("\\","\\\\").replace(";","\\;").replace(",","\\,")
 
 def fold(line):
@@ -57,7 +85,9 @@ def ics(name, matches):
             L += ["DTSTART:"+utc(start), "DTEND:"+utc(start+timedelta(minutes=90))]
             title = ""
         L += ["SUMMARY:"+esc(f"{title}{m['home']} - {m['away']}"),
-              "DESCRIPTION:"+esc("Szczegóły i hala: "+m["url"]), "END:VEVENT"]
+              "DESCRIPTION:"+esc((f"Mapa: {m['maps']}\n" if "maps" in m else "")+"Szczegóły: "+m["url"])]
+        if "hall" in m: L.append("LOCATION:"+esc(m["hall"]))
+        L.append("END:VEVENT")
     return "\r\n".join(map(fold, L+["END:VCALENDAR"]))+"\r\n"
 
 def main():
@@ -65,7 +95,7 @@ def main():
     old = json.loads(old_file.read_text("utf-8")) if old_file.exists() else {"teams":[]}
     had = {t["league"] for t in old["teams"]}
     aliases = json.loads((Path(__file__).parent/"aliases.json").read_text("utf-8"))
-    teams, files = [], {}
+    teams = []
     for league, lid, section in LEAGUES:
         r = requests.get(f"{BASE}/centrum-meczow/liga?leagueId={lid}&tab=schedule&section={section}",
                          timeout=60, headers={"User-Agent":"kalendarz-rodzicow/1.0"})
@@ -81,11 +111,12 @@ def main():
             mine = [m for m in matches if name in (m["home"],m["away"])]
             tid = f"{slug(league)}-{slug(name)}"
             teams.append({"id":tid,"league":league,"name":name,"club":info["klub"],"team":info["druzyna"],"matches":mine})
-            files[tid] = ics(f"{name} {league}", mine)
         time.sleep(1)
     if not teams: sys.exit("BŁĄD: nie odczytano żadnego meczu.")
+    add_venues(teams)
     (DOCS/"ics").mkdir(parents=True, exist_ok=True)
-    for tid, body in files.items(): (DOCS/"ics"/f"{tid}.ics").write_text(body,"utf-8",newline="")
+    for t in teams:
+        (DOCS/"ics"/f"{t['id']}.ics").write_text(ics(f"{t['name']} {t['league']}", t["matches"]),"utf-8",newline="")
     old_file.write_text(json.dumps({"teams":teams},ensure_ascii=False),"utf-8")
 
 if __name__ == "__main__": main()
