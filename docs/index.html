@@ -11,19 +11,28 @@ h1{font:700 2.4rem/1.05 'Barlow Condensed',sans-serif;border-bottom:4px solid va
 label{display:block;margin-top:1rem;font-weight:600}
 select,.btn{box-sizing:border-box;width:100%;font:inherit;padding:.7rem;margin-top:.3rem;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .btn{display:block;text-align:center;text-decoration:none;cursor:pointer;font-weight:600;border:2px solid var(--ball)}
-li{list-style:none;padding:.7rem 0;border-bottom:1px solid var(--line)}ul{padding:0}
-li b{display:block;color:var(--ball);font:700 1.25rem 'Barlow Condensed',sans-serif}a{color:inherit}
+.next{background:var(--card);border-radius:12px;border-left:6px solid var(--ball);padding:1rem;margin:1rem 0}
+.when{font:700 1.9rem/1.15 'Barlow Condensed',sans-serif;color:var(--ball)}.vs{font-weight:600;font-size:1.15rem;margin:.4rem 0}
+.tag{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:.05rem .55rem;margin-right:.4rem}
+.addr{margin:.3rem 0}.links a{margin-right:1.2rem;font-weight:600;color:var(--ball);text-decoration:none}
+svg{width:1.05em;height:1.05em;vertical-align:-.15em;fill:currentColor;margin-right:.3rem}
+.main{background:var(--ball);color:var(--bg)}.small{font:inherit;background:none;border:0;color:var(--ball);font-weight:600;padding:0;cursor:pointer}
+li{list-style:none;padding:.8rem 0;border-bottom:1px solid var(--line)}ul{padding:0}a{color:inherit}summary{cursor:pointer;margin-top:.8rem}
 [hidden]{display:none}
 </style></head><body><main>
 <h1>Mecze w Twoim kalendarzu</h1>
-<label>Klub<select id="c"></select></label>
+<div id="pick"><label>Klub<select id="c"></select></label>
 <label id="lw" hidden>Rocznik<select id="l"></select></label>
-<label id="tw" hidden>Drużyna<select id="t"></select></label>
+<label id="tw" hidden>Drużyna<select id="t"></select></label></div>
 <section id="out" hidden>
-<a class="btn" id="apple">Dodaj do kalendarza (iPhone)</a>
-<a class="btn" id="google" target="_blank" rel="noopener">Dodaj do Kalendarza Google</a>
-<button class="btn" id="copy">Kopiuj link do kalendarza</button>
-<h2>Najbliższe mecze</h2><ul id="m"></ul></section>
+<p><strong id="who"></strong> <button class="small" id="change">Zmień</button></p>
+<div id="next"></div>
+<a class="btn main" id="add">Dodaj do kalendarza</a>
+<details><summary>Jak to działa? Inny kalendarz?</summary>
+<p><b>iPhone:</b> naciśnij przycisk i potwierdź subskrypcję.</p>
+<p><b>Android:</b> jeśli kalendarz się nie doda, skopiuj link, otwórz calendar.google.com na komputerze i wybierz „Inne kalendarze → + → Z adresu URL”.</p>
+<button class="btn" id="copy">Kopiuj link do kalendarza</button></details>
+<h2 id="more">Kolejne mecze</h2><ul id="m"></ul></section>
 <p id="msg">Wczytuję drużyny…</p>
 <p>Narzędzie nieoficjalne. Wiążący jest terminarz na <a href="https://wozkosz.pl">wozkosz.pl</a>. Subskrybowany kalendarz może odświeżać się z opóźnieniem.</p>
 </main><script>
@@ -35,23 +44,33 @@ const inLeague=()=>inClub().filter(t=>t.league===$('l').value);
 $('c').onchange=()=>{fill($('l'),uniq(inClub().map(t=>t.league)).map(x=>[x,x]));$('lw').hidden=!$('c').value;$('tw').hidden=$('out').hidden=true};
 $('l').onchange=()=>{const a=inLeague();fill($('t'),a.map(t=>[t.id,t.team+' ('+t.name+')']));$('tw').hidden=a.length<2;a.length===1?show(a[0]):$('out').hidden=true};
 $('t').onchange=()=>{const t=T.find(t=>t.id===$('t').value);t?show(t):$('out').hidden=true};
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
+const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5v1l6.800 2.700L12.500 21h1z"/></svg>';
+function link(href,text,icon){const a=el('a');a.href=href;a.target='_blank';a.rel='noopener';if(icon)a.innerHTML=ICON;a.append(text);return a}
+function when(m){const d=new Date(m.date+'T12:00');return d.toLocaleDateString('pl-PL',{weekday:'short',day:'numeric',month:'long'})+', '+(m.time==='00:00'?'godzina nieustalona':m.time)}
+function ago(date){const n=Math.round((new Date(date)-new Date(new Date().toLocaleDateString('sv-SE')))/864e5);return n===0?'Dzisiaj':n===1?'Jutro':'Za '+n+' dni'}
+function card(t,m,box){const home=m.home===t.name, v=el('div','vs');
+ v.append(el('span','tag',home?'U siebie':'Wyjazd'),home?m.away:m.home);
+ box.append(el('div','when',when(m)),v,el('div','addr',m.hall||'Hala jeszcze nieznana'));
+ const l=el('div','links');if(m.maps)l.append(link(m.maps,'Nawiguj',true));l.append(link(m.url,'Szczegóły'));box.append(l)}
 function show(t){
- history.replaceState(null,'','#'+t.id);
+ history.replaceState(null,'','#'+t.id);try{localStorage.setItem('team',t.id)}catch{}
  const url=new URL('ics/'+t.id+'.ics',location.href.split('#')[0]).href, web=url.replace(/^https?:/,'webcal:');
- $('apple').href=web;$('google').href='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(web);
- $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('copy').textContent='Skopiowano link'}catch{prompt('Skopiuj link',url)}};
+ const apple=/iPhone|iPad|Macintosh/.test(navigator.userAgent);
+ $('add').href=apple?web:'https://calendar.google.com/calendar/render?cid='+encodeURIComponent(web);$('add').target=apple?'':'_blank';
  $('copy').textContent='Kopiuj link do kalendarza';
- const today=new Date().toLocaleDateString('sv-SE'), next=t.matches.filter(m=>m.date>=today);
- $('m').replaceChildren(...next.map(m=>{const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('a');
-  b.textContent=m.date.split('-').reverse().join('.')+', '+(m.time==='00:00'?'godzina nieustalona':m.time);
-  a.href=m.url;a.textContent=m.home+' – '+m.away;li.append(b,a);
-  if(m.hall){const d=document.createElement('div'),h=document.createElement('a');h.href=m.maps;h.target='_blank';h.rel='noopener';h.textContent='📍 '+m.hall+' (mapa)';d.append(h);li.append(d)}
-  return li}));
- if(!next.length)$('m').textContent='Brak zaplanowanych meczów.';
- $('out').hidden=false}
+ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('copy').textContent='Skopiowano link'}catch{prompt('Skopiuj link',url)}};
+ $('who').textContent=t.name+' · '+t.league;
+ const today=new Date().toLocaleDateString('sv-SE'), [first,...rest]=t.matches.filter(m=>m.date>=today);
+ $('next').replaceChildren();
+ if(first){const b=el('div','next');b.append(el('div','',ago(first.date)+' · najbliższy mecz'));card(t,first,b);$('next').append(b)}
+ else $('next').append(el('p','','Brak zaplanowanych meczów.'));
+ $('m').replaceChildren(...rest.map(m=>{const li=el('li');card(t,m,li);return li}));$('more').hidden=!rest.length;
+ $('pick').hidden=true;$('out').hidden=false}
+$('change').onclick=()=>{$('pick').hidden=false;$('out').hidden=true;$('c').value='';$('c').onchange();history.replaceState(null,'',location.pathname);try{localStorage.removeItem('team')}catch{}};
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{T=d.teams;$('msg').hidden=true;
  fill($('c'),uniq(T.map(t=>t.club)).map(x=>[x,x]));
- const t=T.find(t=>t.id===location.hash.slice(1));
- if(t){$('c').value=t.club;$('c').onchange();$('l').value=t.league;$('l').onchange();if(!$('tw').hidden){$('t').value=t.id;show(t)}}
+ let id=location.hash.slice(1);if(!id)try{id=localStorage.getItem('team')}catch{}
+ const t=T.find(t=>t.id===id);if(t)show(t);
 }).catch(()=>$('msg').textContent='Nie udało się wczytać terminarzy. Odśwież stronę za chwilę.');
 </script></body></html>
