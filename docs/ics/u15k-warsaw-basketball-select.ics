@@ -76,16 +76,6 @@ DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233565/warsaw-bas
  ketball-select-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-240408@wozkosz
-DTSTAMP:20270101T230000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Warsaw Basketbal
- l Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240408/warsaw-bas
- ketball-select-warsaw-basketball-elite
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-240412@wozkosz
 DTSTAMP:20270108T230000Z
 DTSTART;VALUE=DATE:20270109
@@ -94,6 +84,15 @@ SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Ursus - Warsaw B
  asketball Select
 DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240412/uczniowski
  -klub-sportowy-4-ursus-warsaw-basketball-select
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240408@wozkosz
+DTSTAMP:20270110T150000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T163000Z
+SUMMARY:Warsaw Basketball Select - Warsaw Basketball Elite
+DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240408/warsaw-bas
+ ketball-select-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240413@wozkosz
