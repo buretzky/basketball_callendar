@@ -9,8 +9,8 @@ DTSTAMP:20261004T113000Z
 DTSTART:20261004T113000Z
 DTEND:20261004T130000Z
 SUMMARY:AZS UW-MBA Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233137/azs-uw-mba
- -warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233137/azs-uw-mba-warsza
+ wa-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233141@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261010T101500Z
 DTSTART:20261010T101500Z
 DTEND:20261010T114500Z
 SUMMARY:UKS Białołęka Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233141/uks-bialol
- eka-warszawa-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233141/uks-bialoleka-war
+ szawa-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233146@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261018T133000Z
 DTSTART:20261018T133000Z
 DTEND:20261018T150000Z
 SUMMARY:AZS UW-MBA Warszawa - UKS Jedynka Marki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233146/azs-uw-mba
- -warszawa-uks-jedynka-marki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233146/azs-uw-mba-warsza
+ wa-uks-jedynka-marki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233152@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261108T143000Z
 DTSTART:20261108T143000Z
 DTEND:20261108T160000Z
 SUMMARY:AZS UW-MBA Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233152/azs-uw-mba
- -warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233152/azs-uw-mba-warsza
+ wa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233163@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:MUKS Basket Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233163/muks-baske
- t-warszawa-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233163/muks-basket-warsz
+ awa-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233164@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261122T143000Z
 DTSTART:20261122T143000Z
 DTEND:20261122T160000Z
 SUMMARY:AZS UW-MBA Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233164/azs-uw-mba
- -warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233164/azs-uw-mba-warsza
+ wa-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233155@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261128T153000Z
 DTSTART:20261128T153000Z
 DTEND:20261128T170000Z
 SUMMARY:AK Legii Warszawa SJ - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233155/ak-legii-w
- arszawa-sj-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233155/ak-legii-warszawa
+ -sj-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233173@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T100000Z
 DTSTART:20261129T100000Z
 DTEND:20261129T113000Z
 SUMMARY:AZS UW-MBA Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233173/azs-uw-mba
- -warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233173/azs-uw-mba-warsza
+ wa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233175@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261206T123000Z
 DTSTART:20261206T123000Z
 DTEND:20261206T140000Z
 SUMMARY:AZS UW-MBA Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233175/azs-uw-mba
- -warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233175/azs-uw-mba-warsza
+ wa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233182@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261212T081500Z
 DTSTART:20261212T081500Z
 DTEND:20261212T094500Z
 SUMMARY:Akademia Koszykówki Komorów - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233182/akademia-k
- oszykowki-komorow-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233182/akademia-koszykow
+ ki-komorow-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233191@wozkosz
@@ -99,8 +99,11 @@ DTSTAMP:20270109T093000Z
 DTSTART:20270109T093000Z
 DTEND:20270109T110000Z
 SUMMARY:UKS Jedynka Marki - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233191/uks-jedynk
- a-marki-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+gi
+ mnastyczna+SP+1+Marki%2C+ul.+Ok%C3%B3lna+14%2C+05-270+Marki
+Szczegóły: 
+ https://wozkosz.pl/mecz/233191/uks-jedynka-marki-azs-uw-mba-warszawa
+LOCATION:Sala gimnastyczna SP 1 Marki\, ul. Okólna 14\, 05-270 Marki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233197@wozkosz
@@ -108,8 +111,8 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233197/akademia-m
- lodych-dzikow-warszawa-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233197/akademia-mlodych-
+ dzikow-warszawa-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233186@wozkosz
@@ -117,8 +120,13 @@ DTSTAMP:20270123T110000Z
 DTSTART:20270123T110000Z
 DTEND:20270123T123000Z
 SUMMARY:AZS UW-MBA Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233186/azs-uw-mba
- -warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/233186/azs-uw-mba-warszawa-uks-bi
+ aloleka-warszawa
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233200@wozkosz
@@ -126,8 +134,13 @@ DTSTAMP:20270124T153000Z
 DTSTART:20270124T153000Z
 DTEND:20270124T170000Z
 SUMMARY:AZS UW-MBA Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233200/azs-uw-mba
- -warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/233200/azs-uw-mba-warszawa-ak-l
+ egii-warszawa-sj
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233208@wozkosz
@@ -135,8 +148,13 @@ DTSTAMP:20270221T123000Z
 DTSTART:20270221T123000Z
 DTEND:20270221T140000Z
 SUMMARY:AZS UW-MBA Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233208/azs-uw-mba
- -warszawa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/233208/azs-uw-mba-warszawa-muks-b
+ asket-warszawa
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233209@wozkosz
@@ -144,8 +162,11 @@ DTSTAMP:20270227T100000Z
 DTSTART:20270227T100000Z
 DTEND:20270227T113000Z
 SUMMARY:MKS Piotrówka Radom - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233209/mks-piotro
- wka-radom-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/233209/mks-piotrowka-radom-azs-uw-mba-warszawa
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233218@wozkosz
@@ -154,8 +175,13 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - AZS UW-MBA Warsz
  awa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233218/warsaw-bas
- ketball-select-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/233218/warsaw-basketball-select-azs-uw-m
+ ba-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233220@wozkosz
@@ -163,7 +189,7 @@ DTSTAMP:20270321T123000Z
 DTSTART:20270321T123000Z
 DTEND:20270321T140000Z
 SUMMARY:MKS Pruszków - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233220/mks-pruszk
- ow-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233220/mks-pruszkow-azs-
+ uw-mba-warszawa
 END:VEVENT
 END:VCALENDAR

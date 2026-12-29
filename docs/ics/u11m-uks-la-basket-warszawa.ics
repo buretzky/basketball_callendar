@@ -9,8 +9,8 @@ DTSTAMP:20261129T113000Z
 DTSTART:20261129T113000Z
 DTEND:20261129T130000Z
 SUMMARY:GOSiR Dębe Wielkie - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239046/gosir-debe
- -wielkie-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239046/gosir-debe-wielki
+ e-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239051@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261205T110000Z
 DTSTART:20261205T110000Z
 DTEND:20261205T123000Z
 SUMMARY:uks LA BASKET Warszawa - Sokół Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239051/uks-la-bas
- ket-warszawa-sokol-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239051/uks-la-basket-war
+ szawa-sokol-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239058@wozkosz
@@ -27,8 +27,11 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:uks LA BASKET Warszawa - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239058/uks-la-bas
- ket-warszawa-gds-wilki-radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239058/uks-la-basket-warszawa-gds-wilki-radzymin
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239055@wozkosz
@@ -36,8 +39,13 @@ DTSTAMP:20270124T120000Z
 DTSTART:20270124T120000Z
 DTEND:20270124T133000Z
 SUMMARY:AZS UW-MBA Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239055/azs-uw-mba
- -warszawa-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/239055/azs-uw-mba-warszawa-uks-la
+ -basket-warszawa
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239064@wozkosz
@@ -45,8 +53,12 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239064/polonia-wa
- rszawa-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/239064/polonia-warszawa-uks-la-basket-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239065@wozkosz
@@ -54,8 +66,13 @@ DTSTAMP:20270307T090000Z
 DTSTART:20270307T090000Z
 DTEND:20270307T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239065/uks-probas
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/239065/uks-probas
  ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239072@wozkosz
@@ -63,7 +80,10 @@ DTSTAMP:20270313T090000Z
 DTSTART:20270313T090000Z
 DTEND:20270313T103000Z
 SUMMARY:uks LA BASKET Warszawa - A2R Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239072/uks-la-bas
- ket-warszawa-a2r-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239072/uks-la-basket-warszawa-a2r-warszawa
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 END:VCALENDAR

@@ -10,8 +10,8 @@ DTSTART:20261017T130000Z
 DTEND:20261017T143000Z
 SUMMARY:Uczniowski Klub Sportowy JEDYNKA Przasnysz - UKS Probasket MOSiR 
  Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236613/uczniowski
- -klub-sportowy-jedynka-przasnysz-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236613/uczniowski-klub-s
+ portowy-jedynka-przasnysz-uks-probasket-mosir-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236619@wozkosz
@@ -19,8 +19,8 @@ DTSTAMP:20261107T090000Z
 DTSTART:20261107T090000Z
 DTEND:20261107T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Team Tigers Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236619/uks-probas
- ket-mosir-minsk-mazowiecki-team-tigers-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236619/uks-probasket-mos
+ ir-minsk-mazowiecki-team-tigers-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236621@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261121T090000Z
 DTSTART:20261121T090000Z
 DTEND:20261121T103000Z
 SUMMARY:uks LA BASKET Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236621/uks-la-bas
- ket-warszawa-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236621/uks-la-basket-war
+ szawa-uks-probasket-mosir-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236624@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261128T090000Z
 DTSTART:20261128T090000Z
 DTEND:20261128T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236624/uks-probas
- ket-mosir-minsk-mazowiecki-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236624/uks-probasket-mos
+ ir-minsk-mazowiecki-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236634@wozkosz
@@ -47,8 +47,13 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:(godzina nieustalona) Team Tigers Radom - UKS Probasket MOSiR Mi
  ńsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236634/team-tiger
- s-radom-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Publicz
+ na+Szko%C5%82a+Podstawowa+nr+17%2C+ul.+Czarnoleska+10%2C+26-600+Radom
+Szc
+ zegóły: https://wozkosz.pl/mecz/236634/team-tigers-radom-uks-probasket-
+ mosir-minsk-mazowiecki
+LOCATION:Publiczna Szkoła Podstawowa nr 17\, ul. Czarnoleska 10\, 26-600
+  Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236628@wozkosz
@@ -57,8 +62,13 @@ DTSTART:20270109T180000Z
 DTEND:20270109T193000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Uczniowski Klub Sportowy 
  JEDYNKA Przasnysz
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236628/uks-probas
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/236628/uks-probas
  ket-mosir-minsk-mazowiecki-uczniowski-klub-sportowy-jedynka-przasnysz
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236636@wozkosz
@@ -66,8 +76,13 @@ DTSTAMP:20270116T090000Z
 DTSTART:20270116T090000Z
 DTEND:20270116T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236636/uks-probas
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/236636/uks-probas
  ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236639@wozkosz
@@ -75,7 +90,10 @@ DTSTAMP:20270122T160000Z
 DTSTART:20270122T160000Z
 DTEND:20270122T173000Z
 SUMMARY:MUKS Piaseczno - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236639/muks-piase
- czno-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/236639/muks-piaseczno-uks-probasket-mosir-minsk-mazowiecki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 END:VCALENDAR

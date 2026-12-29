@@ -10,8 +10,8 @@ DTSTART:20261004T070000Z
 DTEND:20261004T083000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Młodych Dzików Warszawa Orang
  e
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233254/kks-redcit
- y-zyrardow-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233254/kks-redcity-zyrar
+ dow-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233261@wozkosz
@@ -19,8 +19,8 @@ DTSTAMP:20261029T171500Z
 DTSTART:20261029T171500Z
 DTEND:20261029T184500Z
 SUMMARY:MUKS Pivot Piastów - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233261/muks-pivot
- -piastow-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233261/muks-pivot-piasto
+ w-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233264@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261108T093000Z
 DTSTART:20261108T093000Z
 DTEND:20261108T110000Z
 SUMMARY:KKS RedCity Żyrardów - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233264/kks-redcit
- y-zyrardow-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233264/kks-redcity-zyrar
+ dow-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233268@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261122T100000Z
 DTSTART:20261122T100000Z
 DTEND:20261122T113000Z
 SUMMARY:Klub Sportowy Raszyn - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233268/klub-sport
- owy-raszyn-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233268/klub-sportowy-ras
+ zyn-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233269@wozkosz
@@ -47,8 +47,8 @@ DTSTART:20261129T110000Z
 DTEND:20261129T123000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - KKS RedCity Żyrardó
  w
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233269/akademia-m
- lodych-dzikow-warszawa-orange-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233269/akademia-mlodych-
+ dzikow-warszawa-orange-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233276@wozkosz
@@ -56,8 +56,11 @@ DTSTAMP:20270110T093000Z
 DTSTART:20270110T093000Z
 DTEND:20270110T110000Z
 SUMMARY:KKS RedCity Żyrardów - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233276/kks-redcit
- y-zyrardow-muks-pivot-piastow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/233276/kks-redcity-zyrardow-muks-pivot-piastow
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233279@wozkosz
@@ -65,8 +68,13 @@ DTSTAMP:20270117T150000Z
 DTSTART:20270117T150000Z
 DTEND:20270117T163000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233279/uks-olimpi
- jczyk-2008-mszczonow-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Urz%C4%85dze%C5%84+Sportowych+i+Rekreacyjnych%2C+ul.+Szkolna+1%
+ 2C+96-320+Mszczon%C3%B3w
+Szczegóły: https://wozkosz.pl/mecz/233279/uks-
+ olimpijczyk-2008-mszczonow-kks-redcity-zyrardow
+LOCATION:Zespół Urządzeń Sportowych i Rekreacyjnych\, ul. Szkolna 1\,
+  96-320 Mszczonów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233283@wozkosz
@@ -74,7 +82,10 @@ DTSTAMP:20270124T093000Z
 DTSTART:20270124T093000Z
 DTEND:20270124T110000Z
 SUMMARY:KKS RedCity Żyrardów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233283/kks-redcit
- y-zyrardow-klub-sportowy-raszyn
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/233283/kks-redcity-zyrardow-klub-sportowy-raszyn
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 END:VCALENDAR

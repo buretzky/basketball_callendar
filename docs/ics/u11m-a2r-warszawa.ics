@@ -9,8 +9,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:A2R Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239045/a2r-warsza
- wa-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239045/a2r-warszawa-uks-
+ probasket-mosir-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239052@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261219T140000Z
 DTSTART:20261219T140000Z
 DTEND:20261219T153000Z
 SUMMARY:A2R Warszawa - GOSiR Dębe Wielkie
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239052/a2r-warsza
- wa-gosir-debe-wielkie
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239052/a2r-warszawa-gosi
+ r-debe-wielkie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239054@wozkosz
@@ -27,8 +27,13 @@ DTSTAMP:20270109T130000Z
 DTSTART:20270109T130000Z
 DTEND:20270109T143000Z
 SUMMARY:Sokół Ostrów Mazowiecka - A2R Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239054/sokol-ostr
- ow-mazowiecka-a2r-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-Widowiskowa+im.+Jana+Paw%C5%82a+II%2C+ul.+Tr%C4%99bickiego+10%2C+0
+ 7-300+Ostr%C3%B3w+Mazowiecka
+Szczegóły: https://wozkosz.pl/mecz/239054/
+ sokol-ostrow-mazowiecka-a2r-warszawa
+LOCATION:Hala Sportowo-Widowiskowa im. Jana Pawła II\, ul. Trębickiego 
+ 10\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239059@wozkosz
@@ -36,8 +41,11 @@ DTSTAMP:20270123T103000Z
 DTSTART:20270123T103000Z
 DTEND:20270123T120000Z
 SUMMARY:A2R Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239059/a2r-warsza
- wa-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+396%2C+Ul.+Anny+German+5+A%2C+01-794+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/239059/a2r-warszawa-azs-uw-mba-warszawa
+LOCATION:Hala Sportowa SP 396\, Ul. Anny German 5 A\, 01-794 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239063@wozkosz
@@ -45,8 +53,13 @@ DTSTAMP:20270220T100000Z
 DTSTART:20270220T100000Z
 DTEND:20270220T113000Z
 SUMMARY:GDS Wilki Radzymin - A2R Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239063/gds-wilki-
- radzymin-a2r-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/239063/gds-w
+ ilki-radzymin-a2r-warszawa
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239066@wozkosz
@@ -54,8 +67,11 @@ DTSTAMP:20270306T103000Z
 DTSTART:20270306T103000Z
 DTEND:20270306T120000Z
 SUMMARY:A2R Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239066/a2r-warsza
- wa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+396%2C+Ul.+Anny+German+5+A%2C+01-794+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/239066/a2r-warszawa-polonia-warszawa
+LOCATION:Hala Sportowa SP 396\, Ul. Anny German 5 A\, 01-794 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239072@wozkosz
@@ -63,7 +79,10 @@ DTSTAMP:20270313T090000Z
 DTSTART:20270313T090000Z
 DTEND:20270313T103000Z
 SUMMARY:uks LA BASKET Warszawa - A2R Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239072/uks-la-bas
- ket-warszawa-a2r-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239072/uks-la-basket-warszawa-a2r-warszawa
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 END:VCALENDAR

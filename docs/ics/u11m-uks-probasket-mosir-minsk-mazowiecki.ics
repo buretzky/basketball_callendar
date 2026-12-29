@@ -9,8 +9,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:A2R Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239045/a2r-warsza
- wa-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239045/a2r-warszawa-uks-
+ probasket-mosir-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239053@wozkosz
@@ -18,8 +18,13 @@ DTSTAMP:20270109T100000Z
 DTSTART:20270109T100000Z
 DTEND:20270109T113000Z
 SUMMARY:GOSiR Dębe Wielkie - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239053/gosir-debe
- -wielkie-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+w+D%C4%99bem+Wielkim%2C+ul.+Warszawska+78B+05-311+D%C4%99be+Wielki
+ e%2C+05-311+D%C4%99be+Wielkie
+Szczegóły: https://wozkosz.pl/mecz/239053
+ /gosir-debe-wielkie-uks-probasket-mosir-minsk-mazowiecki
+LOCATION:Hala Sportowa w Dębem Wielkim\, ul. Warszawska 78B 05-311 Dębe
+  Wielkie\, 05-311 Dębe Wielkie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239049@wozkosz
@@ -27,8 +32,13 @@ DTSTAMP:20270110T131500Z
 DTSTART:20270110T131500Z
 DTEND:20270110T144500Z
 SUMMARY:GDS Wilki Radzymin - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239049/gds-wilki-
- radzymin-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+ROKiS%2C+al.+Jana+Paw%C5%82a+II+20%2C+05-250+Radzymin
+Szczeg
+ óły: https://wozkosz.pl/mecz/239049/gds-wilki-radzymin-uks-probasket-mo
+ sir-minsk-mazowiecki
+LOCATION:Hala Sportowa przy ROKiS\, al. Jana Pawła II 20\, 05-250 Radzym
+ in
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239057@wozkosz
@@ -36,8 +46,13 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239057/uks-probas
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/239057/uks-probas
  ket-mosir-minsk-mazowiecki-polonia-warszawa
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239061@wozkosz
@@ -46,8 +61,13 @@ DTSTART:20270220T100000Z
 DTEND:20270220T113000Z
 SUMMARY:Sokół Ostrów Mazowiecka - UKS Probasket MOSiR Mińsk Mazowieck
  i
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239061/sokol-ostr
- ow-mazowiecka-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-Widowiskowa+im.+Jana+Paw%C5%82a+II%2C+ul.+Tr%C4%99bickiego+10%2C+0
+ 7-300+Ostr%C3%B3w+Mazowiecka
+Szczegóły: https://wozkosz.pl/mecz/239061/
+ sokol-ostrow-mazowiecka-uks-probasket-mosir-minsk-mazowiecki
+LOCATION:Hala Sportowo-Widowiskowa im. Jana Pawła II\, ul. Trębickiego 
+ 10\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239065@wozkosz
@@ -55,8 +75,13 @@ DTSTAMP:20270307T090000Z
 DTSTART:20270307T090000Z
 DTEND:20270307T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239065/uks-probas
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/239065/uks-probas
  ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239069@wozkosz
@@ -64,7 +89,12 @@ DTSTAMP:20270313T110000Z
 DTSTART:20270313T110000Z
 DTEND:20270313T123000Z
 SUMMARY:AZS UW-MBA Warszawa - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239069/azs-uw-mba
- -warszawa-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/239069/azs-uw-mba-warszawa-uks-pr
+ obasket-mosir-minsk-mazowiecki
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261001T163000Z
 DTSTART:20261001T163000Z
 DTEND:20261001T180000Z
 SUMMARY:MUKS Pivot Piastów - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233256/muks-pivot
- -piastow-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233256/muks-pivot-piasto
+ w-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233257@wozkosz
@@ -19,8 +19,8 @@ DTSTART:20261011T100000Z
 DTEND:20261011T113000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Akademia Młodych Dzików Warsz
  awa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233257/uks-olimpi
- jczyk-2008-mszczonow-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233257/uks-olimpijczyk-2
+ 008-mszczonow-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233262@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261025T150000Z
 DTSTART:20261025T150000Z
 DTEND:20261025T163000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233262/uks-olimpi
- jczyk-2008-mszczonow-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233262/uks-olimpijczyk-2
+ 008-mszczonow-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233264@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261108T093000Z
 DTSTART:20261108T093000Z
 DTEND:20261108T110000Z
 SUMMARY:KKS RedCity Żyrardów - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233264/kks-redcit
- y-zyrardow-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233264/kks-redcity-zyrar
+ dow-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233271@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261129T150000Z
 DTSTART:20261129T150000Z
 DTEND:20261129T163000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233271/uks-olimpi
- jczyk-2008-mszczonow-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233271/uks-olimpijczyk-2
+ 008-mszczonow-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233272@wozkosz
@@ -56,8 +56,8 @@ DTSTART:20261213T110000Z
 DTEND:20261213T123000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - UKS Olimpijczyk 2008 
  Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233272/akademia-m
- lodych-dzikow-warszawa-orange-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233272/akademia-mlodych-
+ dzikow-warszawa-orange-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233277@wozkosz
@@ -65,8 +65,11 @@ DTSTAMP:20270109T100000Z
 DTSTART:20270109T100000Z
 DTEND:20270109T113000Z
 SUMMARY:Klub Sportowy Raszyn - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233277/klub-sport
- owy-raszyn-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Sportu+Raszyn%2C+ul.+Sportowa+30%2C+05-090+Raszyn
+Szczegóły: https://w
+ ozkosz.pl/mecz/233277/klub-sportowy-raszyn-uks-olimpijczyk-2008-mszczonow
+LOCATION:Centrum Sportu Raszyn\, ul. Sportowa 30\, 05-090 Raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233279@wozkosz
@@ -74,7 +77,12 @@ DTSTAMP:20270117T150000Z
 DTSTART:20270117T150000Z
 DTEND:20270117T163000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233279/uks-olimpi
- jczyk-2008-mszczonow-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Urz%C4%85dze%C5%84+Sportowych+i+Rekreacyjnych%2C+ul.+Szkolna+1%
+ 2C+96-320+Mszczon%C3%B3w
+Szczegóły: https://wozkosz.pl/mecz/233279/uks-
+ olimpijczyk-2008-mszczonow-kks-redcity-zyrardow
+LOCATION:Zespół Urządzeń Sportowych i Rekreacyjnych\, ul. Szkolna 1\,
+  96-320 Mszczonów
 END:VEVENT
 END:VCALENDAR

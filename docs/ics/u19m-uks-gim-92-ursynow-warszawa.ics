@@ -9,8 +9,8 @@ DTSTAMP:20260928T170000Z
 DTSTART:20260928T170000Z
 DTEND:20260928T183000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232469/uks-gim-92
- -ursynow-warszawa-kks-polonia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232469/uks-gim-92-ursyno
+ w-warszawa-kks-polonia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232471@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261005T153000Z
 DTSTART:20261005T153000Z
 DTEND:20261005T170000Z
 SUMMARY:PGE Znicz Basket Pruszków - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232471/pge-znicz-
- basket-pruszkow-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232471/pge-znicz-basket-
+ pruszkow-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232476@wozkosz
@@ -28,8 +28,8 @@ DTSTART:20261012T170000Z
 DTEND:20261012T183000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - CarGlass Akademia Koszykówki Hydr
  oTruck Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232476/uks-gim-92
- -ursynow-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232476/uks-gim-92-ursyno
+ w-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232480@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261018T120000Z
 DTSTART:20261018T120000Z
 DTEND:20261018T133000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232480/akademia-m
- lodych-dzikow-warszawa-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232480/akademia-mlodych-
+ dzikow-warszawa-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232483@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261026T180000Z
 DTSTART:20261026T180000Z
 DTEND:20261026T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - Profbud Legia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232483/uks-gim-92
- -ursynow-warszawa-profbud-legia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232483/uks-gim-92-ursyno
+ w-warszawa-profbud-legia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232489@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261107T140000Z
 DTSTART:20261107T140000Z
 DTEND:20261107T153000Z
 SUMMARY:Akademia Koszykówki Komorów - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232489/akademia-k
- oszykowki-komorow-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232489/akademia-koszykow
+ ki-komorow-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232490@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261116T180000Z
 DTSTART:20261116T180000Z
 DTEND:20261116T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - ANiMALES
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232490/uks-gim-92
- -ursynow-warszawa-animales
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232490/uks-gim-92-ursyno
+ w-warszawa-animales
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232499@wozkosz
@@ -73,8 +73,8 @@ DTSTAMP:20261130T180000Z
 DTSTART:20261130T180000Z
 DTEND:20261130T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - PGE Znicz Basket Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232499/uks-gim-92
- -ursynow-warszawa-pge-znicz-basket-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232499/uks-gim-92-ursyno
+ w-warszawa-pge-znicz-basket-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232504@wozkosz
@@ -83,8 +83,8 @@ DTSTART:20261207T160000Z
 DTEND:20261207T173000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - UKS GIM 92 Ursyn
  ów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232504/carglass-a
- kademia-koszykowki-hydrotruck-radom-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232504/carglass-akademia
+ -koszykowki-hydrotruck-radom-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232508@wozkosz
@@ -92,8 +92,8 @@ DTSTAMP:20261214T180000Z
 DTSTART:20261214T180000Z
 DTEND:20261214T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232508/uks-gim-92
- -ursynow-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232508/uks-gim-92-ursyno
+ w-warszawa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232497@wozkosz
@@ -101,8 +101,8 @@ DTSTAMP:20261217T193000Z
 DTSTART:20261217T193000Z
 DTEND:20261217T210000Z
 SUMMARY:KKS Polonia I Warszawa - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232497/kks-poloni
- a-i-warszawa-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232497/kks-polonia-i-war
+ szawa-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232511@wozkosz
@@ -110,8 +110,8 @@ DTSTAMP:20261221T150000Z
 DTSTART:20261221T150000Z
 DTEND:20261221T163000Z
 SUMMARY:Profbud Legia I Warszawa - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232511/profbud-le
- gia-i-warszawa-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232511/profbud-legia-i-w
+ arszawa-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232517@wozkosz
@@ -119,8 +119,12 @@ DTSTAMP:20270104T180000Z
 DTSTART:20270104T180000Z
 DTEND:20270104T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232517/uks-gim-92
- -ursynow-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/232517/uks-gim-92-ursynow-warszawa-akademia-koszykowk
+ i-komorow
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232518@wozkosz
@@ -128,7 +132,10 @@ DTSTAMP:20270109T160000Z
 DTSTART:20270109T160000Z
 DTEND:20270109T173000Z
 SUMMARY:ANiMALES - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232518/animales-u
- ks-gim-92-ursynow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ +127%2C+ul.+Kowie%C5%84ska+12%2F20%2C+03-438+Warszawa
+Szczegóły: https:
+ //wozkosz.pl/mecz/232518/animales-uks-gim-92-ursynow-warszawa
+LOCATION:Hala SP 127\, ul. Kowieńska 12/20\, 03-438 Warszawa
 END:VEVENT
 END:VCALENDAR

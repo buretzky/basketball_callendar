@@ -9,8 +9,8 @@ DTSTAMP:20260911T133000Z
 DTSTART:20260911T133000Z
 DTEND:20260911T150000Z
 SUMMARY:Akademia Koszykówki Komorów - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225510/akademia-k
- oszykowki-komorow-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225510/akademia-koszykow
+ ki-komorow-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225511@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T094000Z
 DTSTART:20260912T094000Z
 DTEND:20260912T111000Z
 SUMMARY:UKS Jedynka Marki - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225511/uks-jedynk
- a-marki-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225511/uks-jedynka-marki
+ -lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225513@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260913T143000Z
 DTSTART:20260913T143000Z
 DTEND:20260913T160000Z
 SUMMARY:Lajkers - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225513/lajkers-uk
- s-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225513/lajkers-uks-gim-9
+ 2-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233289@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261011T073000Z
 DTSTART:20261011T073000Z
 DTEND:20261011T090000Z
 SUMMARY:Lajkers - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233289/lajkers-mu
- ks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233289/lajkers-muks-pias
+ eczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233284@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261017T120000Z
 DTSTART:20261017T120000Z
 DTEND:20261017T133000Z
 SUMMARY:Akademia Młodych Dzików Warszawa White - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233284/akademia-m
- lodych-dzikow-warszawa-white-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233284/akademia-mlodych-
+ dzikow-warszawa-white-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233291@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261025T093000Z
 DTSTART:20261025T093000Z
 DTEND:20261025T110000Z
 SUMMARY:Wawerriors Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233291/wawerriors
- -warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233291/wawerriors-warsza
+ wa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233294@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261108T090000Z
 DTSTART:20261108T090000Z
 DTEND:20261108T103000Z
 SUMMARY:Lajkers - MKS Świt Nowy Dwór Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233294/lajkers-mk
- s-swit-nowy-dwor-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233294/lajkers-mks-swit-
+ nowy-dwor-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233299@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261114T090000Z
 DTSTART:20261114T090000Z
 DTEND:20261114T103000Z
 SUMMARY:Lajkers - Akademia Młodych Dzików Warszawa White
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233299/lajkers-ak
- ademia-mlodych-dzikow-warszawa-white
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233299/lajkers-akademia-
+ mlodych-dzikow-warszawa-white
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233304@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261204T173000Z
 DTSTART:20261204T173000Z
 DTEND:20261204T190000Z
 SUMMARY:MUKS Piaseczno - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233304/muks-piase
- czno-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233304/muks-piaseczno-la
+ jkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233306@wozkosz
@@ -90,8 +90,11 @@ DTSTAMP:20270109T143000Z
 DTSTART:20270109T143000Z
 DTEND:20270109T160000Z
 SUMMARY:Lajkers - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233306/lajkers-wa
- werriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/233306/lajkers-wawerriors-warszawa
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233309@wozkosz
@@ -99,7 +102,12 @@ DTSTAMP:20270117T170000Z
 DTSTART:20270117T170000Z
 DTEND:20270117T183000Z
 SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233309/mks-swit-n
- owy-dwor-mazowiecki-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ +nr+1%2C+ul.+M%C5%82odzie%C5%BCowa+1%2C+05-101+Nowy+Dw%C3%B3r+Mazowiecki
+
+ Szczegóły: https://wozkosz.pl/mecz/233309/mks-swit-nowy-dwor-mazowiecki
+ -lajkers
+LOCATION:Hala ZS nr 1\, ul. Młodzieżowa 1\, 05-101 Nowy Dwór Mazowieck
+ i
 END:VEVENT
 END:VCALENDAR

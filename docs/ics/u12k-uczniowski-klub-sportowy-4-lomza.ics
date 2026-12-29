@@ -9,8 +9,8 @@ DTSTAMP:20261121T090000Z
 DTSTART:20261121T090000Z
 DTEND:20261121T103000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236059/uczniowski
- -klub-sportowy-4-lomza-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236059/uczniowski-klub-s
+ portowy-4-lomza-ks-trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236061@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261130T160000Z
 DTSTART:20261130T160000Z
 DTEND:20261130T173000Z
 SUMMARY:MUKS Piaseczno - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236061/muks-piase
- czno-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236061/muks-piaseczno-uc
+ zniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236066@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236066/uczniowski
- -klub-sportowy-4-lomza-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236066/uczniowski-klub-s
+ portowy-4-lomza-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236070@wozkosz
@@ -37,17 +37,8 @@ DTSTART:20261220T120000Z
 DTEND:20261220T133000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Uczniowski Klub Sportowy
   4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236070/mpkk-sokol
- ow-s-a-sokolow-podlaski-uczniowski-klub-sportowy-4-lomza
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-236073@wozkosz
-DTSTAMP:20270108T090000Z
-DTSTART:20270108T090000Z
-DTEND:20270108T103000Z
-SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236073/uczniowski
- -klub-sportowy-4-lomza-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236070/mpkk-sokolow-s-a-
+ sokolow-podlaski-uczniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236079@wozkosz
@@ -55,8 +46,25 @@ DTSTAMP:20270121T153000Z
 DTSTART:20270121T153000Z
 DTEND:20270121T170000Z
 SUMMARY:MUKS Pivot Piastów - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236079/muks-pivot
- -piastow-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/236079/muks-pivot-piastow-uczniowski-klub-sportowy-4-lom
+ za
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236073@wozkosz
+DTSTAMP:20270227T113000Z
+DTSTART:20270227T113000Z
+DTEND:20270227T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS Huragan Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/236073/uczniowski-klub-sportowy-4
+ -lomza-uks-huragan-wolomin
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236087@wozkosz
@@ -64,8 +72,12 @@ DTSTAMP:20270304T160000Z
 DTSTART:20270304T160000Z
 DTEND:20270304T173000Z
 SUMMARY:KS Trójka Żyrardów - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236087/ks-trojka-
- zyrardow-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Aqua+%C
+ 5%BByrard%C3%B3w%2C+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szcze
+ góły: https://wozkosz.pl/mecz/236087/ks-trojka-zyrardow-uczniowski-klub
+ -sportowy-4-lomza
+LOCATION:Aqua Żyrardów\, Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236089@wozkosz
@@ -73,8 +85,12 @@ DTSTAMP:20270312T090000Z
 DTSTART:20270312T090000Z
 DTEND:20270312T103000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236089/uczniowski
- -klub-sportowy-4-lomza-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/236089/uczniowski-klub-sportowy-4
+ -lomza-muks-piaseczno
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236094@wozkosz
@@ -83,8 +99,8 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Uczniowski Klub 
  Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236094/warsaw-bas
- ketball-select-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236094/warsaw-basketball
+ -select-uczniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236098@wozkosz
@@ -93,8 +109,8 @@ DTSTART:20270423T080000Z
 DTEND:20270423T093000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MPKK Sokołów S.A. Sokołó
  w Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236098/uczniowski
- -klub-sportowy-4-lomza-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236098/uczniowski-klub-s
+ portowy-4-lomza-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236101@wozkosz
@@ -102,8 +118,8 @@ DTSTAMP:20270508T080000Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:UKS Huragan Wołomin - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236101/uks-huraga
- n-wolomin-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236101/uks-huragan-wolom
+ in-uczniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236107@wozkosz
@@ -111,7 +127,7 @@ DTSTAMP:20270521T080000Z
 DTSTART:20270521T080000Z
 DTEND:20270521T093000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236107/uczniowski
- -klub-sportowy-4-lomza-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236107/uczniowski-klub-s
+ portowy-4-lomza-muks-pivot-piastow
 END:VEVENT
 END:VCALENDAR

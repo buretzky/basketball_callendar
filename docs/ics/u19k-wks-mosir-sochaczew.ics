@@ -9,8 +9,8 @@ DTSTAMP:20261008T173000Z
 DTSTART:20261008T173000Z
 DTEND:20261008T190000Z
 SUMMARY:SKK Polonia Warszawa - WKS MOSiR Sochaczew
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232401/skk-poloni
- a-warszawa-wks-mosir-sochaczew
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232401/skk-polonia-warsz
+ awa-wks-mosir-sochaczew
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232399@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261014T153000Z
 DTSTART:20261014T153000Z
 DTEND:20261014T170000Z
 SUMMARY:WKS MOSiR Sochaczew - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232399/wks-mosir-
- sochaczew-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232399/wks-mosir-sochacz
+ ew-ks-trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232402@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261025T184500Z
 DTSTART:20261025T184500Z
 DTEND:20261025T201500Z
 SUMMARY:WKS MOSiR Sochaczew - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232402/wks-mosir-
- sochaczew-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232402/wks-mosir-sochacz
+ ew-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232405@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261123T170000Z
 DTSTART:20261123T170000Z
 DTEND:20261123T183000Z
 SUMMARY:KS Trójka Żyrardów - WKS MOSiR Sochaczew
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232405/ks-trojka-
- zyrardow-wks-mosir-sochaczew
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232405/ks-trojka-zyrardo
+ w-wks-mosir-sochaczew
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232407@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261130T170000Z
 DTSTART:20261130T170000Z
 DTEND:20261130T183000Z
 SUMMARY:WKS MOSiR Sochaczew - SKK Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232407/wks-mosir-
- sochaczew-skk-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232407/wks-mosir-sochacz
+ ew-skk-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232408@wozkosz
@@ -54,7 +54,7 @@ DTSTAMP:20261222T183000Z
 DTSTART:20261222T183000Z
 DTEND:20261222T200000Z
 SUMMARY:uks LA BASKET Warszawa - WKS MOSiR Sochaczew
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232408/uks-la-bas
- ket-warszawa-wks-mosir-sochaczew
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232408/uks-la-basket-war
+ szawa-wks-mosir-sochaczew
 END:VEVENT
 END:VCALENDAR

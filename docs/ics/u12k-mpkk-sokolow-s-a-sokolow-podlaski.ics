@@ -9,8 +9,8 @@ DTSTAMP:20261017T140000Z
 DTSTART:20261017T140000Z
 DTEND:20261017T153000Z
 SUMMARY:Warsaw Basketball Select - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236055/warsaw-bas
- ketball-select-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236055/warsaw-basketball
+ -select-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236063@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261122T093000Z
 DTSTART:20261122T093000Z
 DTEND:20261122T110000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236063/mpkk-sokol
- ow-s-a-sokolow-podlaski-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236063/mpkk-sokolow-s-a-
+ sokolow-podlaski-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236065@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261218T163000Z
 DTSTART:20261218T163000Z
 DTEND:20261218T180000Z
 SUMMARY:MUKS Pivot Piastów - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236065/muks-pivot
- -piastow-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236065/muks-pivot-piasto
+ w-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236070@wozkosz
@@ -37,8 +37,8 @@ DTSTART:20261220T120000Z
 DTEND:20261220T133000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Uczniowski Klub Sportowy
   4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236070/mpkk-sokol
- ow-s-a-sokolow-podlaski-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236070/mpkk-sokolow-s-a-
+ sokolow-podlaski-uczniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236074@wozkosz
@@ -46,8 +46,12 @@ DTSTAMP:20270107T160000Z
 DTSTART:20270107T160000Z
 DTEND:20270107T173000Z
 SUMMARY:KS Trójka Żyrardów - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236074/ks-trojka-
- zyrardow-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Aqua+%C
+ 5%BByrard%C3%B3w%2C+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szcze
+ góły: https://wozkosz.pl/mecz/236074/ks-trojka-zyrardow-mpkk-sokolow-s-
+ a-sokolow-podlaski
+LOCATION:Aqua Żyrardów\, Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236077@wozkosz
@@ -55,8 +59,13 @@ DTSTAMP:20270124T093000Z
 DTSTART:20270124T093000Z
 DTEND:20270124T110000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236077/mpkk-sokol
- ow-s-a-sokolow-podlaski-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/236077/mpkk-sokolow-s-a-sokolow-
+ podlaski-muks-piaseczno
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236083@wozkosz
@@ -64,8 +73,13 @@ DTSTAMP:20270221T100000Z
 DTSTART:20270221T100000Z
 DTEND:20270221T113000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236083/mpkk-sokol
- ow-s-a-sokolow-podlaski-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/236083/mpkk-sokolow-s-a-sokolow-
+ podlaski-warsaw-basketball-select
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236091@wozkosz
@@ -73,8 +87,11 @@ DTSTAMP:20270313T090000Z
 DTSTART:20270313T090000Z
 DTEND:20270313T103000Z
 SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236091/uks-huraga
- n-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236091/uks-huragan-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236093@wozkosz
@@ -83,8 +100,8 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - MU
  KS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236093/mpkk-sokol
- ow-s-a-sokolow-podlaski-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236093/mpkk-sokolow-s-a-
+ sokolow-podlaski-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236098@wozkosz
@@ -93,8 +110,8 @@ DTSTART:20270423T080000Z
 DTEND:20270423T093000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MPKK Sokołów S.A. Sokołó
  w Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236098/uczniowski
- -klub-sportowy-4-lomza-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236098/uczniowski-klub-s
+ portowy-4-lomza-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236102@wozkosz
@@ -102,8 +119,8 @@ DTSTAMP:20270509T083000Z
 DTSTART:20270509T083000Z
 DTEND:20270509T100000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236102/mpkk-sokol
- ow-s-a-sokolow-podlaski-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236102/mpkk-sokolow-s-a-
+ sokolow-podlaski-ks-trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236105@wozkosz
@@ -111,7 +128,7 @@ DTSTAMP:20270523T140000Z
 DTSTART:20270523T140000Z
 DTEND:20270523T153000Z
 SUMMARY:MUKS Piaseczno - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236105/muks-piase
- czno-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236105/muks-piaseczno-mp
+ kk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 END:VCALENDAR

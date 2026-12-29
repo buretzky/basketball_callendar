@@ -9,8 +9,8 @@ DTSTAMP:20261122T163000Z
 DTSTART:20261122T163000Z
 DTEND:20261122T180000Z
 SUMMARY:Wawerriors Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238931/wawerriors
- -warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238931/wawerriors-warsza
+ wa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238941@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261206T160000Z
 DTSTART:20261206T160000Z
 DTEND:20261206T173000Z
 SUMMARY:Wawerriors Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238941/wawerriors
- -warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238941/wawerriors-warsza
+ wa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238943@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261213T150000Z
 DTSTART:20261213T150000Z
 DTEND:20261213T163000Z
 SUMMARY:Wawerriors Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238943/wawerriors
- -warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238943/wawerriors-warsza
+ wa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238950@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261220T160000Z
 DTSTART:20261220T160000Z
 DTEND:20261220T173000Z
 SUMMARY:Wawerriors Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238950/wawerriors
- -warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238950/wawerriors-warsza
+ wa-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238954@wozkosz
@@ -45,8 +45,12 @@ DTSTAMP:20270109T113000Z
 DTSTART:20270109T113000Z
 DTEND:20270109T130000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238954/akademia-m
- lodych-dzikow-warszawa-wawerriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/238954/akademia-mlodych-dzikow-warszawa-wawerrio
+ rs-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238959@wozkosz
@@ -54,8 +58,11 @@ DTSTAMP:20270117T160000Z
 DTSTART:20270117T160000Z
 DTEND:20270117T173000Z
 SUMMARY:Wawerriors Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238959/wawerriors
- -warszawa-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/238959/wawerriors-warszawa-mks-pruszkow
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238965@wozkosz
@@ -63,8 +70,13 @@ DTSTAMP:20270123T230000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238965/muks-baske
- t-warszawa-wawerriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/238965/muks-basket-warszawa-
+ wawerriors-warszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238968@wozkosz
@@ -72,8 +84,11 @@ DTSTAMP:20270221T160000Z
 DTSTART:20270221T160000Z
 DTEND:20270221T173000Z
 SUMMARY:Wawerriors Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238968/wawerriors
- -warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/238968/wawerriors-warszawa-uks-bialoleka-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238976@wozkosz
@@ -81,8 +96,11 @@ DTSTAMP:20270228T160000Z
 DTSTART:20270228T160000Z
 DTEND:20270228T173000Z
 SUMMARY:Warsaw Basketball Select - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238976/warsaw-bas
- ketball-select-wawerriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/238976/warsaw-basketball-select-wawerriors-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238986@wozkosz
@@ -90,8 +108,8 @@ DTSTAMP:20270321T130000Z
 DTSTART:20270321T130000Z
 DTEND:20270321T143000Z
 SUMMARY:AK Legii Warszawa SJ - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238986/ak-legii-w
- arszawa-sj-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238986/ak-legii-warszawa
+ -sj-wawerriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238988@wozkosz
@@ -99,8 +117,8 @@ DTSTAMP:20270404T150000Z
 DTSTART:20270404T150000Z
 DTEND:20270404T163000Z
 SUMMARY:Lajkers - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238988/lajkers-wa
- werriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238988/lajkers-wawerrior
+ s-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238995@wozkosz
@@ -108,8 +126,8 @@ DTSTAMP:20270411T110000Z
 DTSTART:20270411T110000Z
 DTEND:20270411T123000Z
 SUMMARY:MKS Piotrówka Radom - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238995/mks-piotro
- wka-radom-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238995/mks-piotrowka-rad
+ om-wawerriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238999@wozkosz
@@ -117,8 +135,8 @@ DTSTAMP:20270418T150000Z
 DTSTART:20270418T150000Z
 DTEND:20270418T163000Z
 SUMMARY:Wawerriors Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238999/wawerriors
- -warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238999/wawerriors-warsza
+ wa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239004@wozkosz
@@ -126,8 +144,8 @@ DTSTAMP:20270427T160000Z
 DTSTART:20270427T160000Z
 DTEND:20270427T173000Z
 SUMMARY:MKS Pruszków - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239004/mks-pruszk
- ow-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239004/mks-pruszkow-wawe
+ rriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239010@wozkosz
@@ -135,8 +153,8 @@ DTSTAMP:20270509T150000Z
 DTSTART:20270509T150000Z
 DTEND:20270509T163000Z
 SUMMARY:Wawerriors Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239010/wawerriors
- -warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239010/wawerriors-warsza
+ wa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239013@wozkosz
@@ -145,7 +163,7 @@ DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - Wawerriors Wars
  zawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239013/uks-bialol
- eka-warszawa-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239013/uks-bialoleka-war
+ szawa-wawerriors-warszawa
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261007T163000Z
 DTSTART:20261007T163000Z
 DTEND:20261007T180000Z
 SUMMARY:MKS Ochota Warszawa - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234988/mks-ochota
- -warszawa-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234988/mks-ochota-warsza
+ wa-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234989@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261025T090000Z
 DTSTART:20261025T090000Z
 DTEND:20261025T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234989/akademia-k
- oszykowki-ozarow-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234989/akademia-koszykow
+ ki-ozarow-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234994@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261107T100000Z
 DTSTART:20261107T100000Z
 DTEND:20261107T113000Z
 SUMMARY:Klub Sportowy Raszyn - Sokół-Żubry Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234994/klub-sport
- owy-raszyn-sokol-zubry-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234994/klub-sportowy-ras
+ zyn-sokol-zubry-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234996@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261115T111500Z
 DTSTART:20261115T111500Z
 DTEND:20261115T124500Z
 SUMMARY:AZS UW-MBA II Warszawa - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234996/azs-uw-mba
- -ii-warszawa-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234996/azs-uw-mba-ii-war
+ szawa-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234999@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261122T130000Z
 DTSTART:20261122T130000Z
 DTEND:20261122T143000Z
 SUMMARY:Klub Sportowy Raszyn - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234999/klub-sport
- owy-raszyn-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234999/klub-sportowy-ras
+ zyn-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235003@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261203T180000Z
 DTSTART:20261203T180000Z
 DTEND:20261203T193000Z
 SUMMARY:Klub Sportowy Raszyn - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235003/klub-sport
- owy-raszyn-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235003/klub-sportowy-ras
+ zyn-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235004@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261213T120000Z
 DTSTART:20261213T120000Z
 DTEND:20261213T133000Z
 SUMMARY:Klub Sportowy Raszyn - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235004/klub-sport
- owy-raszyn-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235004/klub-sportowy-ras
+ zyn-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235011@wozkosz
@@ -72,8 +72,11 @@ DTSTAMP:20270116T100000Z
 DTSTART:20270116T100000Z
 DTEND:20270116T113000Z
 SUMMARY:Klub Sportowy Raszyn - AZS UW-MBA II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235011/klub-sport
- owy-raszyn-azs-uw-mba-ii-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Sportu+Raszyn%2C+ul.+Sportowa+30%2C+05-090+Raszyn
+Szczegóły: https://w
+ ozkosz.pl/mecz/235011/klub-sportowy-raszyn-azs-uw-mba-ii-warszawa
+LOCATION:Centrum Sportu Raszyn\, ul. Sportowa 30\, 05-090 Raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235009@wozkosz
@@ -81,8 +84,13 @@ DTSTAMP:20270120T170000Z
 DTSTART:20270120T170000Z
 DTEND:20270120T183000Z
 SUMMARY:Sokół-Żubry Ostrów Mazowiecka - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235009/sokol-zubr
- y-ostrow-mazowiecka-klub-sportowy-raszyn
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-Widowiskowa+im.+Jana+Paw%C5%82a+II%2C+ul.+Tr%C4%99bickiego+10%2C+0
+ 7-300+Ostr%C3%B3w+Mazowiecka
+Szczegóły: https://wozkosz.pl/mecz/235009/
+ sokol-zubry-ostrow-mazowiecka-klub-sportowy-raszyn
+LOCATION:Hala Sportowo-Widowiskowa im. Jana Pawła II\, ul. Trębickiego 
+ 10\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235014@wozkosz
@@ -90,7 +98,10 @@ DTSTAMP:20270121T173000Z
 DTSTART:20270121T173000Z
 DTEND:20270121T190000Z
 SUMMARY:SKS Basket Siedlce - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235014/sks-basket
- -siedlce-klub-sportowy-raszyn
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/235014/sks-basket-siedlce-klub-sportowy-raszyn
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
 END:VEVENT
 END:VCALENDAR

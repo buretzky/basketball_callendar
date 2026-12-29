@@ -9,8 +9,8 @@ DTSTAMP:20261018T110000Z
 DTSTART:20261018T110000Z
 DTEND:20261018T123000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236025/akademia-k
- oszykowki-warriors-warszawa-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236025/akademia-koszykow
+ ki-warriors-warszawa-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236024@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261108T100000Z
 DTSTART:20261108T100000Z
 DTEND:20261108T113000Z
 SUMMARY:KS Legion Legionowo - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236024/ks-legion-
- legionowo-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236024/ks-legion-legiono
+ wo-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236030@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261114T150000Z
 DTSTART:20261114T150000Z
 DTEND:20261114T163000Z
 SUMMARY:Legia Basket Schools - MKS Świt Nowy Dwór Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236030/legia-bask
- et-schools-mks-swit-nowy-dwor-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236030/legia-basket-scho
+ ols-mks-swit-nowy-dwor-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236035@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261115T180000Z
 DTSTART:20261115T180000Z
 DTEND:20261115T193000Z
 SUMMARY:Legia Basket Schools - GKK Grodzisk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236035/legia-bask
- et-schools-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236035/legia-basket-scho
+ ols-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236039@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261122T123000Z
 DTSTART:20261122T123000Z
 DTEND:20261122T140000Z
 SUMMARY:Legia Basket Schools - KS Legion Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236039/legia-bask
- et-schools-ks-legion-legionowo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236039/legia-basket-scho
+ ols-ks-legion-legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236040@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261129T124500Z
 DTSTART:20261129T124500Z
 DTEND:20261129T141500Z
 SUMMARY:Legia Basket Schools - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236040/legia-bask
- et-schools-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236040/legia-basket-scho
+ ols-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236045@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261212T170000Z
 DTSTART:20261212T170000Z
 DTEND:20261212T183000Z
 SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236045/mks-swit-n
- owy-dwor-mazowiecki-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236045/mks-swit-nowy-dwo
+ r-mazowiecki-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236050@wozkosz
@@ -72,7 +72,7 @@ DTSTAMP:20261222T171500Z
 DTSTART:20261222T171500Z
 DTEND:20261222T184500Z
 SUMMARY:GKK Grodzisk Mazowiecki - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236050/gkk-grodzi
- sk-mazowiecki-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236050/gkk-grodzisk-mazo
+ wiecki-legia-basket-schools
 END:VEVENT
 END:VCALENDAR

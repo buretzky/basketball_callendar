@@ -9,8 +9,8 @@ DTSTAMP:20260918T180000Z
 DTSTART:20260918T180000Z
 DTEND:20260918T193000Z
 SUMMARY:AZS UW-MBA Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225929/azs-uw-mba
- -warszawa-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225929/azs-uw-mba-warsza
+ wa-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225932@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260919T080000Z
 DTSTART:20260919T080000Z
 DTEND:20260919T093000Z
 SUMMARY:Akademia Koszykówki Komorów - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225932/akademia-k
- oszykowki-komorow-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225932/akademia-koszykow
+ ki-komorow-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225933@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260920T083000Z
 DTSTART:20260920T083000Z
 DTEND:20260920T100000Z
 SUMMARY:uks LA BASKET Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225933/uks-la-bas
- ket-warszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225933/uks-la-basket-war
+ szawa-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235997@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261018T080000Z
 DTSTART:20261018T080000Z
 DTEND:20261018T093000Z
 SUMMARY:uks LA BASKET Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235997/uks-la-bas
- ket-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235997/uks-la-basket-war
+ szawa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235999@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261024T080000Z
 DTSTART:20261024T080000Z
 DTEND:20261024T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235999/akademia-k
- oszykowki-ozarow-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235999/akademia-koszykow
+ ki-ozarow-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236002@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261108T093000Z
 DTSTART:20261108T093000Z
 DTEND:20261108T110000Z
 SUMMARY:uks LA BASKET Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236002/uks-la-bas
- ket-warszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236002/uks-la-basket-war
+ szawa-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236006@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261128T170000Z
 DTSTART:20261128T170000Z
 DTEND:20261128T183000Z
 SUMMARY:Warsaw Basketball Select - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236006/warsaw-bas
- ketball-select-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236006/warsaw-basketball
+ -select-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236012@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T110000Z
 DTSTART:20261129T110000Z
 DTEND:20261129T123000Z
 SUMMARY:Lajkers - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236012/lajkers-uk
- s-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236012/lajkers-uks-la-ba
+ sket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236014@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261214T183000Z
 DTSTART:20261214T183000Z
 DTEND:20261214T200000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236014/uks-la-bas
- ket-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236014/uks-la-basket-war
+ szawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236017@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261215T193000Z
 DTSTART:20261215T193000Z
 DTEND:20261215T210000Z
 SUMMARY:KKS Polonia Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236017/kks-poloni
- a-warszawa-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236017/kks-polonia-warsz
+ awa-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236021@wozkosz
@@ -99,7 +99,7 @@ DTSTAMP:20261220T093000Z
 DTSTART:20261220T093000Z
 DTEND:20261220T110000Z
 SUMMARY:uks LA BASKET Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236021/uks-la-bas
- ket-warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236021/uks-la-basket-war
+ szawa-warsaw-basketball-select
 END:VEVENT
 END:VCALENDAR

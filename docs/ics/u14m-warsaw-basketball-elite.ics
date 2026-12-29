@@ -9,8 +9,8 @@ DTSTAMP:20261011T100000Z
 DTSTART:20261011T100000Z
 DTEND:20261011T113000Z
 SUMMARY:Warsaw Basketball Elite - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235873/warsaw-bas
- ketball-elite-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235873/warsaw-basketball
+ -elite-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235881@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261018T100000Z
 DTSTART:20261018T100000Z
 DTEND:20261018T113000Z
 SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235881/muks-baske
- t-warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235881/muks-basket-warsz
+ awa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235891@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261024T140000Z
 DTSTART:20261024T140000Z
 DTEND:20261024T153000Z
 SUMMARY:Warsaw Basketball Elite - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235891/warsaw-bas
- ketball-elite-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235891/warsaw-basketball
+ -elite-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235882@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261025T140000Z
 DTSTART:20261025T140000Z
 DTEND:20261025T153000Z
 SUMMARY:Warsaw Basketball Elite - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235882/warsaw-bas
- ketball-elite-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235882/warsaw-basketball
+ -elite-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235893@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261115T173000Z
 DTSTART:20261115T173000Z
 DTEND:20261115T190000Z
 SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235893/uks-bialol
- eka-warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235893/uks-bialoleka-war
+ szawa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235900@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261122T111500Z
 DTSTART:20261122T111500Z
 DTEND:20261122T124500Z
 SUMMARY:Warsaw Basketball Elite - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235900/warsaw-bas
- ketball-elite-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235900/warsaw-basketball
+ -elite-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235909@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261213T140000Z
 DTSTART:20261213T140000Z
 DTEND:20261213T153000Z
 SUMMARY:Warsaw Basketball Elite - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235909/warsaw-bas
- ketball-elite-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235909/warsaw-basketball
+ -elite-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235915@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261216T180000Z
 DTSTART:20261216T180000Z
 DTEND:20261216T193000Z
 SUMMARY:Trybański Basketball Academy - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235915/trybanski-
- basketball-academy-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235915/trybanski-basketb
+ all-academy-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235918@wozkosz
@@ -81,8 +81,12 @@ DTSTAMP:20270110T170000Z
 DTSTART:20270110T170000Z
 DTEND:20270110T183000Z
 SUMMARY:Akademia Koszykówki Komorów - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235918/akademia-k
- oszykowki-komorow-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235918/akademia-koszykowki-komorow-warsaw-bask
+ etball-elite
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235904@wozkosz
@@ -90,8 +94,11 @@ DTSTAMP:20270112T171500Z
 DTSTART:20270112T171500Z
 DTEND:20270112T184500Z
 SUMMARY:MKS Grójec - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235904/mks-grojec
- -warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/235904/mks-grojec-warsaw-basketball-elite
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235926@wozkosz
@@ -99,8 +106,13 @@ DTSTAMP:20270117T120000Z
 DTSTART:20270117T120000Z
 DTEND:20270117T133000Z
 SUMMARY:Warsaw Basketball Elite - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235926/warsaw-bas
- ketball-elite-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/235926/warsaw-basketball-elite-muks-bask
+ et-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235927@wozkosz
@@ -108,8 +120,11 @@ DTSTAMP:20270122T160000Z
 DTSTART:20270122T160000Z
 DTEND:20270122T173000Z
 SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235927/kks-redcit
- y-zyrardow-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/235927/kks-redcity-zyrardow-warsaw-basketball-elite
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235936@wozkosz
@@ -117,8 +132,12 @@ DTSTAMP:20270221T130000Z
 DTSTART:20270221T130000Z
 DTEND:20270221T143000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235936/akademia-m
- lodych-dzikow-warszawa-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/235936/akademia-mlodych-dzikow-warszawa-warsaw-b
+ asketball-elite
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235938@wozkosz
@@ -127,8 +146,13 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - UKS Białołęka 
  Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235938/warsaw-bas
- ketball-elite-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/235938/warsaw-basketball-elite-uks-bialo
+ leka-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235945@wozkosz
@@ -136,8 +160,13 @@ DTSTAMP:20270306T140000Z
 DTSTART:20270306T140000Z
 DTEND:20270306T153000Z
 SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235945/ak-legii-w
- arszawa-sj-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235945/ak-legii-warszawa-sj-war
+ saw-basketball-elite
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235949@wozkosz
@@ -145,8 +174,8 @@ DTSTAMP:20270410T220000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235949/warsaw-bas
- ketball-elite-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235949/warsaw-basketball
+ -elite-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235954@wozkosz
@@ -154,8 +183,8 @@ DTSTAMP:20270418T133000Z
 DTSTART:20270418T133000Z
 DTEND:20270418T150000Z
 SUMMARY:AZS UW-MBA Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235954/azs-uw-mba
- -warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235954/azs-uw-mba-warsza
+ wa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235960@wozkosz
@@ -164,7 +193,7 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Trybański Basket
  ball Academy
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235960/warsaw-bas
- ketball-elite-trybanski-basketball-academy
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235960/warsaw-basketball
+ -elite-trybanski-basketball-academy
 END:VEVENT
 END:VCALENDAR

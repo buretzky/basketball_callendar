@@ -9,8 +9,8 @@ DTSTAMP:20260911T180000Z
 DTSTART:20260911T180000Z
 DTEND:20260911T193000Z
 SUMMARY:AZS UW-MBA Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/226353/azs-uw-mba
- -warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/226353/azs-uw-mba-warsza
+ wa-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-226355@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T141500Z
 DTSTART:20260912T141500Z
 DTEND:20260912T154500Z
 SUMMARY:UKS Białołęka Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/226355/uks-bialol
- eka-warszawa-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/226355/uks-bialoleka-war
+ szawa-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-226357@wozkosz
@@ -28,8 +28,8 @@ DTSTART:20260913T100000Z
 DTEND:20260913T113000Z
 SUMMARY:AZS UW-MBA Warszawa - CarGlass Akademia Koszykówki HydroTruck Ra
  dom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/226357/azs-uw-mba
- -warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/226357/azs-uw-mba-warsza
+ wa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234170@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20260927T153000Z
 DTSTART:20260927T153000Z
 DTEND:20260927T170000Z
 SUMMARY:AZS UW-MBA Warszawa - Klub Sportowy SOKUDO
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234170/azs-uw-mba
- -warszawa-klub-sportowy-sokudo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234170/azs-uw-mba-warsza
+ wa-klub-sportowy-sokudo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234174@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261003T103000Z
 DTSTART:20261003T103000Z
 DTEND:20261003T120000Z
 SUMMARY:MUKS Piaseczno - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234174/muks-piase
- czno-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234174/muks-piaseczno-az
+ s-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234175@wozkosz
@@ -56,8 +56,8 @@ DTSTART:20261018T153000Z
 DTEND:20261018T170000Z
 SUMMARY:AZS UW-MBA Warszawa - CarGlass Akademia Koszykówki HydroTruck Ra
  dom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234175/azs-uw-mba
- -warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234175/azs-uw-mba-warsza
+ wa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234180@wozkosz
@@ -65,8 +65,8 @@ DTSTAMP:20261025T163000Z
 DTSTART:20261025T163000Z
 DTEND:20261025T180000Z
 SUMMARY:AZS UW-MBA Warszawa - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234180/azs-uw-mba
- -warszawa-gds-wilki-radzymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234180/azs-uw-mba-warsza
+ wa-gds-wilki-radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234182@wozkosz
@@ -74,8 +74,8 @@ DTSTAMP:20261107T153000Z
 DTSTART:20261107T153000Z
 DTEND:20261107T170000Z
 SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234182/sport-grup
- a-ks-probasket-minsk-mazowiecki-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234182/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234185@wozkosz
@@ -83,8 +83,8 @@ DTSTAMP:20261113T180000Z
 DTSTART:20261113T180000Z
 DTEND:20261113T193000Z
 SUMMARY:Klub Sportowy SOKUDO - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234185/klub-sport
- owy-sokudo-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234185/klub-sportowy-sok
+ udo-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234189@wozkosz
@@ -92,8 +92,8 @@ DTSTAMP:20261129T140000Z
 DTSTART:20261129T140000Z
 DTEND:20261129T153000Z
 SUMMARY:AZS UW-MBA Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234189/azs-uw-mba
- -warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234189/azs-uw-mba-warsza
+ wa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234190@wozkosz
@@ -102,8 +102,8 @@ DTSTART:20261206T083000Z
 DTEND:20261206T100000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - AZS UW-MBA Warsz
  awa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234190/carglass-a
- kademia-koszykowki-hydrotruck-radom-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234190/carglass-akademia
+ -koszykowki-hydrotruck-radom-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234195@wozkosz
@@ -111,8 +111,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:GDS Wilki Radzymin - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234195/gds-wilki-
- radzymin-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234195/gds-wilki-radzymi
+ n-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234197@wozkosz
@@ -120,7 +120,7 @@ DTSTAMP:20261220T163000Z
 DTSTART:20261220T163000Z
 DTEND:20261220T180000Z
 SUMMARY:AZS UW-MBA Warszawa - Sport Grupa KS Probasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234197/azs-uw-mba
- -warszawa-sport-grupa-ks-probasket-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234197/azs-uw-mba-warsza
+ wa-sport-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
 END:VCALENDAR

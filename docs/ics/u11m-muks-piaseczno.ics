@@ -9,8 +9,8 @@ DTSTAMP:20261126T153000Z
 DTSTART:20261126T153000Z
 DTEND:20261126T170000Z
 SUMMARY:KKS RedCity Żyrardów - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239017/kks-redcit
- y-zyrardow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239017/kks-redcity-zyrar
+ dow-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239021@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261213T170000Z
 DTSTART:20261213T170000Z
 DTEND:20261213T183000Z
 SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239021/muks-piase
- czno-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239021/muks-piaseczno-mk
+ s-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239025@wozkosz
@@ -27,8 +27,11 @@ DTSTAMP:20270109T130000Z
 DTSTART:20270109T130000Z
 DTEND:20270109T143000Z
 SUMMARY:MKS Grójec - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239025/mks-grojec
- -muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/239025/mks-grojec-muks-piaseczno
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239029@wozkosz
@@ -36,8 +39,11 @@ DTSTAMP:20270124T163000Z
 DTSTART:20270124T163000Z
 DTEND:20270124T180000Z
 SUMMARY:MUKS Piaseczno - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239029/muks-piase
- czno-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239029/muks-piaseczno-akademia-koszykowki-ozarow
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239033@wozkosz
@@ -45,8 +51,12 @@ DTSTAMP:20270221T140000Z
 DTSTART:20270221T140000Z
 DTEND:20270221T153000Z
 SUMMARY:Team Tigers Radom - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239033/team-tiger
- s-radom-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Publicz
+ na+Szko%C5%82a+Podstawowa+nr+17%2C+ul.+Czarnoleska+10%2C+26-600+Radom
+Szc
+ zegóły: https://wozkosz.pl/mecz/239033/team-tigers-radom-muks-piaseczno
+LOCATION:Publiczna Szkoła Podstawowa nr 17\, ul. Czarnoleska 10\, 26-600
+  Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239037@wozkosz
@@ -54,8 +64,11 @@ DTSTAMP:20270307T163000Z
 DTSTART:20270307T163000Z
 DTEND:20270307T180000Z
 SUMMARY:MUKS Piaseczno - GKK Grodzisk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239037/muks-piase
- czno-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239037/muks-piaseczno-gkk-grodzisk-mazowiecki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239041@wozkosz
@@ -63,7 +76,10 @@ DTSTAMP:20270313T111500Z
 DTSTART:20270313T111500Z
 DTEND:20270313T124500Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239041/uks-gim-92
- -ursynow-warszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/239041/uks-gim-92-ursynow-warszawa-muks-piaseczno
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 END:VCALENDAR

@@ -10,8 +10,8 @@ DTSTART:20261010T143000Z
 DTEND:20261010T160000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS LA BASKET/4 Ursus Wa
  rszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232412/akademia-k
- oszykowki-warriors-warszawa-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232412/akademia-koszykow
+ ki-warriors-warszawa-uks-la-basket-4-ursus-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232416@wozkosz
@@ -19,8 +19,8 @@ DTSTAMP:20261025T090000Z
 DTSTART:20261025T090000Z
 DTEND:20261025T103000Z
 SUMMARY:UKS MKK Siedlce - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232416/uks-mkk-si
- edlce-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232416/uks-mkk-siedlce-a
+ kademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232419@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261114T151500Z
 DTSTART:20261114T151500Z
 DTEND:20261114T164500Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232419/akademia-k
- oszykowki-warriors-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232419/akademia-koszykow
+ ki-warriors-warszawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232426@wozkosz
@@ -38,8 +38,8 @@ DTSTART:20261212T151500Z
 DTEND:20261212T164500Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - MPKK Sokołów S.A. Soko
  łów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232426/akademia-k
- oszykowki-warriors-warszawa-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232426/akademia-koszykow
+ ki-warriors-warszawa-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232425@wozkosz
@@ -48,8 +48,8 @@ DTSTART:20261217T163000Z
 DTEND:20261217T180000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Akademia Koszykówki Oż
  arów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232425/akademia-k
- oszykowki-warriors-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232425/akademia-koszykow
+ ki-warriors-warszawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232433@wozkosz
@@ -57,8 +57,13 @@ DTSTAMP:20270109T103000Z
 DTSTART:20270109T103000Z
 DTEND:20270109T120000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232433/akademia-k
- oszykowki-warriors-warszawa-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/232433/akademia-koszykowki-warriors-warszawa-uk
+ s-4-lomza
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232435@wozkosz
@@ -66,8 +71,12 @@ DTSTAMP:20270120T163000Z
 DTSTART:20270120T163000Z
 DTEND:20270120T180000Z
 SUMMARY:UKS Huragan Wołomin - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232435/uks-huraga
- n-wolomin-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/232435/uks-huragan-wolomin-akademia-koszykowki-warriors-warszaw
+ a
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232440@wozkosz
@@ -76,8 +85,12 @@ DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - Akademia Koszykówki Warriors Wa
  rszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232440/uks-la-bas
- ket-4-ursus-warszawa-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/232440/uks-la-basket-4-ursus-warszawa-aka
+ demia-koszykowki-warriors-warszawa
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232444@wozkosz
@@ -85,8 +98,13 @@ DTSTAMP:20270227T173000Z
 DTSTART:20270227T173000Z
 DTEND:20270227T190000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232444/akademia-k
- oszykowki-warriors-warszawa-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/232444/akademia-koszykowki-warriors-warszawa-uk
+ s-mkk-siedlce
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232447@wozkosz
@@ -94,8 +112,8 @@ DTSTAMP:20270314T130000Z
 DTSTART:20270314T130000Z
 DTEND:20270314T143000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232447/ak-legii-w
- arszawa-sj-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232447/ak-legii-warszawa
+ -sj-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232453@wozkosz
@@ -104,8 +122,8 @@ DTSTART:20270403T163000Z
 DTEND:20270403T180000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Koszykówki Warriors War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232453/akademia-k
- oszykowki-ozarow-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232453/akademia-koszykow
+ ki-ozarow-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232454@wozkosz
@@ -114,8 +132,8 @@ DTSTART:20270417T103000Z
 DTEND:20270417T120000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Akademia Koszykówki War
  riors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232454/mpkk-sokol
- ow-s-a-sokolow-podlaski-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232454/mpkk-sokolow-s-a-
+ sokolow-podlaski-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232461@wozkosz
@@ -123,8 +141,8 @@ DTSTAMP:20270507T150000Z
 DTSTART:20270507T150000Z
 DTEND:20270507T163000Z
 SUMMARY:UKS 4 Łomża - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232461/uks-4-lomz
- a-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232461/uks-4-lomza-akade
+ mia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232463@wozkosz
@@ -132,7 +150,7 @@ DTSTAMP:20270515T163000Z
 DTSTART:20270515T163000Z
 DTEND:20270515T180000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232463/akademia-k
- oszykowki-warriors-warszawa-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232463/akademia-koszykow
+ ki-warriors-warszawa-uks-huragan-wolomin
 END:VEVENT
 END:VCALENDAR

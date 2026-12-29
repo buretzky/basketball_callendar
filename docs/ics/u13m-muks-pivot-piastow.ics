@@ -9,8 +9,8 @@ DTSTAMP:20261001T163000Z
 DTSTART:20261001T163000Z
 DTEND:20261001T180000Z
 SUMMARY:MUKS Pivot Piastów - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233256/muks-pivot
- -piastow-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233256/muks-pivot-piasto
+ w-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233258@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261028T180000Z
 DTSTART:20261028T180000Z
 DTEND:20261028T193000Z
 SUMMARY:Klub Sportowy Raszyn - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233258/klub-sport
- owy-raszyn-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233258/klub-sportowy-ras
+ zyn-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233261@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261029T171500Z
 DTSTART:20261029T171500Z
 DTEND:20261029T184500Z
 SUMMARY:MUKS Pivot Piastów - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233261/muks-pivot
- -piastow-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233261/muks-pivot-piasto
+ w-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233266@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261119T173000Z
 DTSTART:20261119T173000Z
 DTEND:20261119T190000Z
 SUMMARY:MUKS Pivot Piastów - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233266/muks-pivot
- -piastow-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233266/muks-pivot-piasto
+ w-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233271@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261129T150000Z
 DTSTART:20261129T150000Z
 DTEND:20261129T163000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233271/uks-olimpi
- jczyk-2008-mszczonow-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233271/uks-olimpijczyk-2
+ 008-mszczonow-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233273@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261210T173000Z
 DTSTART:20261210T173000Z
 DTEND:20261210T190000Z
 SUMMARY:MUKS Pivot Piastów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233273/muks-pivot
- -piastow-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233273/muks-pivot-piasto
+ w-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233276@wozkosz
@@ -63,8 +63,11 @@ DTSTAMP:20270110T093000Z
 DTSTART:20270110T093000Z
 DTEND:20270110T110000Z
 SUMMARY:KKS RedCity Żyrardów - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233276/kks-redcit
- y-zyrardow-muks-pivot-piastow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/233276/kks-redcity-zyrardow-muks-pivot-piastow
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233281@wozkosz
@@ -72,7 +75,11 @@ DTSTAMP:20270124T130000Z
 DTSTART:20270124T130000Z
 DTEND:20270124T143000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233281/akademia-m
- lodych-dzikow-warszawa-orange-muks-pivot-piastow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/233281/akademia-mlodych-dzikow-warszawa-orange-m
+ uks-pivot-piastow
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

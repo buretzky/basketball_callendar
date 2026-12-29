@@ -9,8 +9,8 @@ DTSTAMP:20261010T160000Z
 DTSTART:20261010T160000Z
 DTEND:20261010T173000Z
 SUMMARY:UKS Huragan Wołomin - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233541/uks-huraga
- n-wolomin-wawerians-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233541/uks-huragan-wolom
+ in-wawerians-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233543@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261017T130000Z
 DTSTART:20261017T130000Z
 DTEND:20261017T143000Z
 SUMMARY:AK Legii Warszawa SJ - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233543/ak-legii-w
- arszawa-sj-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233543/ak-legii-warszawa
+ -sj-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233546@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261024T130000Z
 DTSTART:20261024T130000Z
 DTEND:20261024T143000Z
 SUMMARY:UKS Huragan Wołomin - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233546/uks-huraga
- n-wolomin-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233546/uks-huragan-wolom
+ in-ks-trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233556@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261128T120000Z
 DTSTART:20261128T120000Z
 DTEND:20261128T133000Z
 SUMMARY:Wawerians Warszawa - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233556/wawerians-
- warszawa-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233556/wawerians-warszaw
+ a-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233550@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261129T113000Z
 DTSTART:20261129T113000Z
 DTEND:20261129T130000Z
 SUMMARY:UKS Huragan Wołomin - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233550/uks-huraga
- n-wolomin-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233550/uks-huragan-wolom
+ in-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233558@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261205T090000Z
 DTSTART:20261205T090000Z
 DTEND:20261205T103000Z
 SUMMARY:UKS Huragan Wołomin - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233558/uks-huraga
- n-wolomin-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233558/uks-huragan-wolom
+ in-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233561@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:KS Trójka Żyrardów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233561/ks-trojka-
- zyrardow-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233561/ks-trojka-zyrardo
+ w-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233565@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261219T080000Z
 DTSTART:20261219T080000Z
 DTEND:20261219T093000Z
 SUMMARY:Warsaw Basketball Select - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233565/warsaw-bas
- ketball-select-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233565/warsaw-basketball
+ -select-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240410@wozkosz
@@ -81,8 +81,11 @@ DTSTAMP:20270107T180000Z
 DTSTART:20270107T180000Z
 DTEND:20270107T193000Z
 SUMMARY:MUKS Piaseczno - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240410/muks-piase
- czno-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 240410/muks-piaseczno-uks-huragan-wolomin
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240409@wozkosz
@@ -90,8 +93,13 @@ DTSTAMP:20270110T100000Z
 DTSTART:20270110T100000Z
 DTEND:20270110T113000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240409/mpkk-sokol
- ow-s-a-sokolow-podlaski-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/240409/mpkk-sokolow-s-a-sokolow-
+ podlaski-uks-huragan-wolomin
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240415@wozkosz
@@ -99,8 +107,11 @@ DTSTAMP:20270116T140000Z
 DTSTART:20270116T140000Z
 DTEND:20270116T153000Z
 SUMMARY:UKS Huragan Wołomin - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240415/uks-huraga
- n-wolomin-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240415/uks-huragan-wolomin-warsaw-basketball-elite
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240417@wozkosz
@@ -109,8 +120,12 @@ DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Ursus - UKS Hura
  gan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240417/uczniowski
- -klub-sportowy-4-ursus-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szkolna%2C+Zakrzewska+24%2C+00-737+Warszawa
+Szczegóły: https://w
+ ozkosz.pl/mecz/240417/uczniowski-klub-sportowy-4-ursus-uks-huragan-wolomi
+ n
+LOCATION:Hala Sportowa Szkolna\, Zakrzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240421@wozkosz
@@ -118,8 +133,11 @@ DTSTAMP:20270130T140000Z
 DTSTART:20270130T140000Z
 DTEND:20270130T153000Z
 SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240421/uks-huraga
- n-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240421/uks-huragan-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240422@wozkosz
@@ -127,8 +145,11 @@ DTSTAMP:20270220T140000Z
 DTSTART:20270220T140000Z
 DTEND:20270220T153000Z
 SUMMARY:UKS Huragan Wołomin - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240422/uks-huraga
- n-wolomin-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240422/uks-huragan-wolomin-muks-piaseczno
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240427@wozkosz
@@ -137,8 +158,13 @@ DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - UKS Huragan Woło
  min
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240427/warsaw-bas
- ketball-elite-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240427/warsaw-basketball-elite-uks-hurag
+ an-wolomin
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240429@wozkosz
@@ -146,7 +172,10 @@ DTSTAMP:20270306T140000Z
 DTSTART:20270306T140000Z
 DTEND:20270306T153000Z
 SUMMARY:UKS Huragan Wołomin - Uczniowski Klub Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240429/uks-huraga
- n-wolomin-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240429/uks-huragan-wolomin-uczniowski-klub-sportowy-4-ursus
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 END:VCALENDAR

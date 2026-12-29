@@ -9,8 +9,8 @@ DTSTAMP:20261011T120000Z
 DTSTART:20261011T120000Z
 DTEND:20261011T133000Z
 SUMMARY:AK Legii Warszawa SJ - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232410/ak-legii-w
- arszawa-sj-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232410/ak-legii-warszawa
+ -sj-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232417@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261108T140000Z
 DTSTART:20261108T140000Z
 DTEND:20261108T153000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232417/ak-legii-w
- arszawa-sj-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232417/ak-legii-warszawa
+ -sj-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232419@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261114T151500Z
 DTSTART:20261114T151500Z
 DTEND:20261114T164500Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232419/akademia-k
- oszykowki-warriors-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232419/akademia-koszykow
+ ki-warriors-warszawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232424@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261129T153000Z
 DTSTART:20261129T153000Z
 DTEND:20261129T170000Z
 SUMMARY:AK Legii Warszawa SJ - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232424/ak-legii-w
- arszawa-sj-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232424/ak-legii-warszawa
+ -sj-uks-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232428@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261213T090000Z
 DTSTART:20261213T090000Z
 DTEND:20261213T103000Z
 SUMMARY:UKS Huragan Wołomin - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232428/uks-huraga
- n-wolomin-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232428/uks-huragan-wolom
+ in-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232431@wozkosz
@@ -54,8 +54,13 @@ DTSTAMP:20270110T130000Z
 DTSTART:20270110T130000Z
 DTEND:20270110T143000Z
 SUMMARY:AK Legii Warszawa SJ - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232431/ak-legii-w
- arszawa-sj-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/232431/ak-legii-warszawa-sj-uks
+ -la-basket-4-ursus-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232437@wozkosz
@@ -63,8 +68,11 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:UKS MKK Siedlce - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232437/uks-mkk-si
- edlce-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/232437/uks-mkk-siedlce-ak-legii-warszawa-sj
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232438@wozkosz
@@ -72,8 +80,13 @@ DTSTAMP:20270220T113000Z
 DTSTART:20270220T113000Z
 DTEND:20270220T130000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232438/mpkk-sokol
- ow-s-a-sokolow-podlaski-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/232438/mpkk-sokolow-s-a-sokolow-
+ podlaski-ak-legii-warszawa-sj
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232445@wozkosz
@@ -81,8 +94,13 @@ DTSTAMP:20270227T093000Z
 DTSTART:20270227T093000Z
 DTEND:20270227T110000Z
 SUMMARY:Akademia Koszykówki Ożarów - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232445/akademia-k
- oszykowki-ozarow-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+nr+1+im.+Janusza+Kusoci%C5%84skiego%2C+Szkolna+2%2C+05-85
+ 0+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/232445
+ /akademia-koszykowki-ozarow-ak-legii-warszawa-sj
+LOCATION:Szkoła Podstawowa nr 1 im. Janusza Kusocińskiego\, Szkolna 2\,
+  05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232447@wozkosz
@@ -90,8 +108,8 @@ DTSTAMP:20270314T130000Z
 DTSTART:20270314T130000Z
 DTEND:20270314T143000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232447/ak-legii-w
- arszawa-sj-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232447/ak-legii-warszawa
+ -sj-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232452@wozkosz
@@ -99,8 +117,8 @@ DTSTAMP:20270402T150000Z
 DTSTART:20270402T150000Z
 DTEND:20270402T163000Z
 SUMMARY:UKS 4 Łomża - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232452/uks-4-lomz
- a-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232452/uks-4-lomza-ak-le
+ gii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232459@wozkosz
@@ -108,8 +126,8 @@ DTSTAMP:20270411T080000Z
 DTSTART:20270411T080000Z
 DTEND:20270411T093000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232459/uks-la-bas
- ket-4-ursus-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232459/uks-la-basket-4-u
+ rsus-warszawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232456@wozkosz
@@ -117,8 +135,8 @@ DTSTAMP:20270418T120000Z
 DTSTART:20270418T120000Z
 DTEND:20270418T133000Z
 SUMMARY:AK Legii Warszawa SJ - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232456/ak-legii-w
- arszawa-sj-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232456/ak-legii-warszawa
+ -sj-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232465@wozkosz
@@ -126,7 +144,7 @@ DTSTAMP:20270516T143000Z
 DTSTART:20270516T143000Z
 DTEND:20270516T160000Z
 SUMMARY:AK Legii Warszawa SJ - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232465/ak-legii-w
- arszawa-sj-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232465/ak-legii-warszawa
+ -sj-uks-mkk-siedlce
 END:VEVENT
 END:VCALENDAR

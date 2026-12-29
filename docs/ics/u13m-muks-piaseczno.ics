@@ -9,8 +9,8 @@ DTSTAMP:20261011T073000Z
 DTSTART:20261011T073000Z
 DTEND:20261011T090000Z
 SUMMARY:Lajkers - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233289/lajkers-mu
- ks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233289/lajkers-muks-pias
+ eczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233295@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261106T173000Z
 DTSTART:20261106T173000Z
 DTEND:20261106T190000Z
 SUMMARY:MUKS Piaseczno - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233295/muks-piase
- czno-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233295/muks-piaseczno-wa
+ werriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233290@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261107T093000Z
 DTSTART:20261107T093000Z
 DTEND:20261107T110000Z
 SUMMARY:Akademia Młodych Dzików Warszawa White - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233290/akademia-m
- lodych-dzikow-warszawa-white-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233290/akademia-mlodych-
+ dzikow-warszawa-white-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233297@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261121T120000Z
 DTSTART:20261121T120000Z
 DTEND:20261121T133000Z
 SUMMARY:MKS Świt Nowy Dwór Mazowiecki - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233297/mks-swit-n
- owy-dwor-mazowiecki-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233297/mks-swit-nowy-dwo
+ r-mazowiecki-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233304@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261204T173000Z
 DTSTART:20261204T173000Z
 DTEND:20261204T190000Z
 SUMMARY:MUKS Piaseczno - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233304/muks-piase
- czno-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233304/muks-piaseczno-la
+ jkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233305@wozkosz
@@ -55,8 +55,11 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:(godzina nieustalona) MUKS Piaseczno - Akademia Młodych Dzików 
  Warszawa White
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233305/muks-piase
- czno-akademia-mlodych-dzikow-warszawa-white
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+AO
+ N%2C+Frontowa+2%2C+00-910+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/2
+ 33305/muks-piaseczno-akademia-mlodych-dzikow-warszawa-white
+LOCATION:Hala AON\, Frontowa 2\, 00-910 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233310@wozkosz
@@ -64,8 +67,11 @@ DTSTAMP:20270117T123000Z
 DTSTART:20270117T123000Z
 DTEND:20270117T140000Z
 SUMMARY:Wawerriors Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233310/wawerriors
- -warszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/233310/wawerriors-warszawa-muks-piaseczno
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233312@wozkosz
@@ -73,7 +79,10 @@ DTSTAMP:20270122T173000Z
 DTSTART:20270122T173000Z
 DTEND:20270122T190000Z
 SUMMARY:MUKS Piaseczno - MKS Świt Nowy Dwór Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233312/muks-piase
- czno-mks-swit-nowy-dwor-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ZSP+J%C
+ 3%B3zefos%C5%82aw%2C+ul.+Kameralna+11%2C+05-509+Piaseczno
+Szczegóły: ht
+ tps://wozkosz.pl/mecz/233312/muks-piaseczno-mks-swit-nowy-dwor-mazowiecki
+LOCATION:ZSP Józefosław\, ul. Kameralna 11\, 05-509 Piaseczno
 END:VEVENT
 END:VCALENDAR

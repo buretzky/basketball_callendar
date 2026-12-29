@@ -9,8 +9,8 @@ DTSTAMP:20260916T143000Z
 DTSTART:20260916T143000Z
 DTEND:20260916T160000Z
 SUMMARY:KKS Polonia Warszawa - Sokół-Żubry Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225960/kks-poloni
- a-warszawa-sokol-zubry-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225960/kks-polonia-warsz
+ awa-sokol-zubry-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225958@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260917T183000Z
 DTSTART:20260917T183000Z
 DTEND:20260917T200000Z
 SUMMARY:KKS Polonia Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225958/kks-poloni
- a-warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225958/kks-polonia-warsz
+ awa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225963@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260920T110000Z
 DTSTART:20260920T110000Z
 DTEND:20260920T123000Z
 SUMMARY:Polonia Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225963/polonia-wa
- rszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225963/polonia-warszawa-
+ kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234899@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261017T103000Z
 DTSTART:20261017T103000Z
 DTEND:20261017T120000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234899/akademia-m
- lodych-dzikow-warszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234899/akademia-mlodych-
+ dzikow-warszawa-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234910@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261108T090000Z
 DTSTART:20261108T090000Z
 DTEND:20261108T103000Z
 SUMMARY:MUKS Piaseczno - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234910/muks-piase
- czno-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234910/muks-piaseczno-kk
+ s-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234911@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261115T120000Z
 DTSTART:20261115T120000Z
 DTEND:20261115T133000Z
 SUMMARY:Warsaw Basketball Elite - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234911/warsaw-bas
- ketball-elite-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234911/warsaw-basketball
+ -elite-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234902@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261119T193000Z
 DTSTART:20261119T193000Z
 DTEND:20261119T210000Z
 SUMMARY:KKS Polonia Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234902/kks-poloni
- a-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234902/kks-polonia-warsz
+ awa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234920@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261126T193000Z
 DTSTART:20261126T193000Z
 DTEND:20261126T210000Z
 SUMMARY:KKS Polonia Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234920/kks-poloni
- a-warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234920/kks-polonia-warsz
+ awa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234922@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261128T104500Z
 DTSTART:20261128T104500Z
 DTEND:20261128T121500Z
 SUMMARY:RKS Skra Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234922/rks-skra-w
- arszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234922/rks-skra-warszawa
+ -kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234933@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:UKS Białołęka Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234933/uks-bialol
- eka-warszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234933/uks-bialoleka-war
+ szawa-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234929@wozkosz
@@ -99,8 +99,13 @@ DTSTAMP:20270107T193000Z
 DTSTART:20270107T193000Z
 DTEND:20270107T210000Z
 SUMMARY:KKS Polonia Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234929/kks-poloni
- a-warszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234929/kks-polonia-warszawa-gim92-azs-uw-mba-w
+ arszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234944@wozkosz
@@ -108,8 +113,13 @@ DTSTAMP:20270110T093000Z
 DTSTART:20270110T093000Z
 DTEND:20270110T110000Z
 SUMMARY:KKS Polonia Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234944/kks-poloni
- a-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234944/kks-polonia-warszawa-akademia-mlodych-d
+ zikow-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234947@wozkosz
@@ -117,8 +127,13 @@ DTSTAMP:20270116T163000Z
 DTSTART:20270116T163000Z
 DTEND:20270116T180000Z
 SUMMARY:AK Legii Warszawa SJ - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234947/ak-legii-w
- arszawa-sj-kks-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/234947/ak-legii-warszawa-sj-kks
+ -polonia-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234938@wozkosz
@@ -127,8 +142,13 @@ DTSTART:20270119T193000Z
 DTEND:20270119T210000Z
 SUMMARY:KKS Polonia Warszawa - CarGlass Akademia Koszykówki HydroTruck R
  adom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234938/kks-poloni
- a-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234938/kks-polonia-warszawa-carglass-akademia-
+ koszykowki-hydrotruck-radom
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234955@wozkosz
@@ -136,8 +156,12 @@ DTSTAMP:20270121T230000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234955/kks-poloni
- a-warszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234955/kks-polonia-warszawa-muks-piaseczno
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234956@wozkosz
@@ -146,8 +170,13 @@ DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - Warsaw Basketball El
  ite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234956/kks-poloni
- a-warszawa-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234956/kks-polonia-warszawa-warsaw-basketball-
+ elite
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234965@wozkosz
@@ -155,8 +184,11 @@ DTSTAMP:20270301T160000Z
 DTSTART:20270301T160000Z
 DTEND:20270301T173000Z
 SUMMARY:MKS Pruszków - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234965/mks-pruszk
- ow-kks-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/234965/mks-pruszkow-kks-polonia-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234967@wozkosz
@@ -164,8 +196,12 @@ DTSTAMP:20270311T230000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234967/kks-poloni
- a-warszawa-rks-skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234967/kks-polonia-warszawa-rks-skra-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234974@wozkosz
@@ -173,8 +209,8 @@ DTSTAMP:20270403T080000Z
 DTSTART:20270403T080000Z
 DTEND:20270403T093000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234974/gim92-azs-
- uw-mba-warszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234974/gim92-azs-uw-mba-
+ warszawa-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234978@wozkosz
@@ -183,8 +219,8 @@ DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - UKS Białołęka War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234978/kks-poloni
- a-warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234978/kks-polonia-warsz
+ awa-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234983@wozkosz
@@ -193,7 +229,7 @@ DTSTART:20270425T110000Z
 DTEND:20270425T123000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - KKS Polonia Wars
  zawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234983/carglass-a
- kademia-koszykowki-hydrotruck-radom-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234983/carglass-akademia
+ -koszykowki-hydrotruck-radom-kks-polonia-warszawa
 END:VEVENT
 END:VCALENDAR

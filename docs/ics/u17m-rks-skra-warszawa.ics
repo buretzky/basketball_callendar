@@ -9,8 +9,8 @@ DTSTAMP:20260911T150000Z
 DTSTART:20260911T150000Z
 DTEND:20260911T163000Z
 SUMMARY:SKS Basket Siedlce - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225518/sks-basket
- -siedlce-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225518/sks-basket-siedlc
+ e-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225521@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T113000Z
 DTSTART:20260912T113000Z
 DTEND:20260912T130000Z
 SUMMARY:RKS Skra Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225521/rks-skra-w
- arszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225521/rks-skra-warszawa
+ -profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225522@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260913T090000Z
 DTSTART:20260913T090000Z
 DTEND:20260913T103000Z
 SUMMARY:Warsaw Basketball Elite - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225522/warsaw-bas
- ketball-elite-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225522/warsaw-basketball
+ -elite-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232954@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20260927T100000Z
 DTSTART:20260927T100000Z
 DTEND:20260927T113000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232954/akademia-m
- lodych-dzikow-warszawa-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232954/akademia-mlodych-
+ dzikow-warszawa-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232959@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261003T094500Z
 DTSTART:20261003T094500Z
 DTEND:20261003T111500Z
 SUMMARY:RKS Skra Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232959/rks-skra-w
- arszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232959/rks-skra-warszawa
+ -gim92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232964@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261021T170000Z
 DTSTART:20261021T170000Z
 DTEND:20261021T183000Z
 SUMMARY:KS Legion Legionowo - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232964/ks-legion-
- legionowo-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232964/ks-legion-legiono
+ wo-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232969@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261023T151000Z
 DTSTART:20261023T151000Z
 DTEND:20261023T164000Z
 SUMMARY:RKS Skra Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232969/rks-skra-w
- arszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232969/rks-skra-warszawa
+ -profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232979@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261106T173000Z
 DTSTART:20261106T173000Z
 DTEND:20261106T190000Z
 SUMMARY:RKS Skra Warszawa - PGE Znicz Basket Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232979/rks-skra-w
- arszawa-pge-znicz-basket-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232979/rks-skra-warszawa
+ -pge-znicz-basket-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232984@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:Polonia Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232984/polonia-wa
- rszawa-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232984/polonia-warszawa-
+ rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232974@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261118T163000Z
 DTSTART:20261118T163000Z
 DTEND:20261118T180000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232974/akademia-k
- oszykowki-komorow-ozarow-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232974/akademia-koszykow
+ ki-komorow-ozarow-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232989@wozkosz
@@ -99,8 +99,8 @@ DTSTAMP:20261120T173000Z
 DTSTART:20261120T173000Z
 DTEND:20261120T190000Z
 SUMMARY:RKS Skra Warszawa - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232989/rks-skra-w
- arszawa-kks-polonia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232989/rks-skra-warszawa
+ -kks-polonia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232994@wozkosz
@@ -109,8 +109,8 @@ DTSTART:20261129T100000Z
 DTEND:20261129T113000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - RKS Skra Warszaw
  a
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232994/carglass-a
- kademia-koszykowki-hydrotruck-radom-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232994/carglass-akademia
+ -koszykowki-hydrotruck-radom-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232999@wozkosz
@@ -118,8 +118,8 @@ DTSTAMP:20261205T104500Z
 DTSTART:20261205T104500Z
 DTEND:20261205T121500Z
 SUMMARY:RKS Skra Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232999/rks-skra-w
- arszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232999/rks-skra-warszawa
+ -akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233004@wozkosz
@@ -127,8 +127,8 @@ DTSTAMP:20261213T090000Z
 DTSTART:20261213T090000Z
 DTEND:20261213T103000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233004/gim92-azs-
- uw-mba-warszawa-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233004/gim92-azs-uw-mba-
+ warszawa-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233009@wozkosz
@@ -136,8 +136,8 @@ DTSTAMP:20261218T173000Z
 DTSTART:20261218T173000Z
 DTEND:20261218T190000Z
 SUMMARY:RKS Skra Warszawa - KS Legion Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233009/rks-skra-w
- arszawa-ks-legion-legionowo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233009/rks-skra-warszawa
+ -ks-legion-legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233014@wozkosz
@@ -145,8 +145,13 @@ DTSTAMP:20270103T090000Z
 DTSTART:20270103T090000Z
 DTEND:20270103T103000Z
 SUMMARY:Profbud Legia Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233014/profbud-le
- gia-warszawa-rks-skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/233014/profbud-legia-warszawa-rks-skra-
+ warszawa
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233019@wozkosz
@@ -154,8 +159,13 @@ DTSTAMP:20270115T173000Z
 DTSTART:20270115T173000Z
 DTEND:20270115T190000Z
 SUMMARY:RKS Skra Warszawa - Akademia Koszykówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233019/rks-skra-w
- arszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/233019/rk
+ s-skra-warszawa-akademia-koszykowki-komorow-ozarow
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233024@wozkosz
@@ -164,8 +174,12 @@ DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:(godzina nieustalona) PGE Znicz Basket Pruszków - RKS Skra Warsz
  awa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233024/pge-znicz-
- basket-pruszkow-rks-skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Zn
+ icz%2C+ul.+Bohater%C3%B3w+Warszawy+4%2C+05-800+Pruszk%C3%B3w
+Szczegóły:
+  https://wozkosz.pl/mecz/233024/pge-znicz-basket-pruszkow-rks-skra-warsza
+ wa
+LOCATION:Hala Znicz\, ul. Bohaterów Warszawy 4\, 05-800 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233029@wozkosz
@@ -173,8 +187,13 @@ DTSTAMP:20270123T104500Z
 DTSTART:20270123T104500Z
 DTEND:20270123T121500Z
 SUMMARY:RKS Skra Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233029/rks-skra-w
- arszawa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/233029/rk
+ s-skra-warszawa-polonia-warszawa
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233034@wozkosz
@@ -182,8 +201,13 @@ DTSTAMP:20270220T230000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:(godzina nieustalona) KKS Polonia I Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233034/kks-poloni
- a-i-warszawa-rks-skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/233034/kks-polonia-i-warszawa-rks-skra-warszaw
+ a
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233039@wozkosz
@@ -192,7 +216,12 @@ DTSTART:20270227T104500Z
 DTEND:20270227T121500Z
 SUMMARY:RKS Skra Warszawa - CarGlass Akademia Koszykówki HydroTruck Rado
  m
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233039/rks-skra-w
- arszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/233039/rk
+ s-skra-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 END:VCALENDAR

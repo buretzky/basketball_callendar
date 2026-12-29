@@ -9,8 +9,8 @@ DTSTAMP:20261003T151500Z
 DTSTART:20261003T151500Z
 DTEND:20261003T164500Z
 SUMMARY:Legia Basket Schools - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235019/legia-bask
- et-schools-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235019/legia-basket-scho
+ ols-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235027@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261017T120000Z
 DTSTART:20261017T120000Z
 DTEND:20261017T133000Z
 SUMMARY:UKS La Basket Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235027/uks-la-bas
- ket-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235027/uks-la-basket-war
+ szawa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235029@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261022T150000Z
 DTSTART:20261022T150000Z
 DTEND:20261022T163000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235029/uks-olimpi
- jczyk-2008-mszczonow-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235029/uks-olimpijczyk-2
+ 008-mszczonow-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235034@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261107T110000Z
 DTSTART:20261107T110000Z
 DTEND:20261107T123000Z
 SUMMARY:UKS La Basket Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235034/uks-la-bas
- ket-warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235034/uks-la-basket-war
+ szawa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235038@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261114T083000Z
 DTSTART:20261114T083000Z
 DTEND:20261114T100000Z
 SUMMARY:Polonia Warszawa - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235038/polonia-wa
- rszawa-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235038/polonia-warszawa-
+ uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235047@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261129T113000Z
 DTSTART:20261129T113000Z
 DTEND:20261129T130000Z
 SUMMARY:UKS La Basket Warszawa - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235047/uks-la-bas
- ket-warszawa-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235047/uks-la-basket-war
+ szawa-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235041@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261207T182500Z
 DTSTART:20261207T182500Z
 DTEND:20261207T195500Z
 SUMMARY:UKS La Basket Warszawa - Wisła Płock Basketball
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235041/uks-la-bas
- ket-warszawa-wisla-plock-basketball
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235041/uks-la-basket-war
+ szawa-wisla-plock-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235055@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261213T110000Z
 DTSTART:20261213T110000Z
 DTEND:20261213T123000Z
 SUMMARY:Lajkers - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235055/lajkers-uk
- s-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235055/lajkers-uks-la-ba
+ sket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235057@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261219T131500Z
 DTSTART:20261219T131500Z
 DTEND:20261219T144500Z
 SUMMARY:UKS La Basket Warszawa - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235057/uks-la-bas
- ket-warszawa-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235057/uks-la-basket-war
+ szawa-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235062@wozkosz
@@ -90,8 +90,13 @@ DTSTAMP:20270113T183000Z
 DTSTART:20270113T183000Z
 DTEND:20270113T200000Z
 SUMMARY:MUKS Basket Warszawa - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235062/muks-baske
- t-warszawa-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/235062/muks-basket-warszawa-
+ uks-la-basket-warszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235066@wozkosz
@@ -99,8 +104,12 @@ DTSTAMP:20270116T110000Z
 DTSTART:20270116T110000Z
 DTEND:20270116T123000Z
 SUMMARY:UKS La Basket Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235066/uks-la-bas
- ket-warszawa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/235066/uks-la-basket-warszawa-polonia-war
+ szawa
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235069@wozkosz
@@ -108,7 +117,12 @@ DTSTAMP:20270123T100000Z
 DTSTART:20270123T100000Z
 DTEND:20270123T113000Z
 SUMMARY:Wisła Płock Basketball - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235069/wisla-ploc
- k-basketball-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/235069/wisla-plock-basketb
+ all-uks-la-basket-warszawa
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
 END:VEVENT
 END:VCALENDAR

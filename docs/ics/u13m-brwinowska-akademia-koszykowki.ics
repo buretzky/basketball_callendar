@@ -9,8 +9,8 @@ DTSTAMP:20260911T150000Z
 DTSTART:20260911T150000Z
 DTEND:20260911T163000Z
 SUMMARY:UKS Białołęka Warszawa - Brwinowska Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225515/uks-bialol
- eka-warszawa-brwinowska-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225515/uks-bialoleka-war
+ szawa-brwinowska-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225516@wozkosz
@@ -18,7 +18,7 @@ DTSTAMP:20260912T123000Z
 DTSTART:20260912T123000Z
 DTEND:20260912T140000Z
 SUMMARY:Brwinowska Akademia Koszykówki - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225516/brwinowska
- -akademia-koszykowki-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225516/brwinowska-akadem
+ ia-koszykowki-mks-piotrowka-radom
 END:VEVENT
 END:VCALENDAR

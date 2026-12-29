@@ -9,8 +9,8 @@ DTSTAMP:20260909T153000Z
 DTSTART:20260909T153000Z
 DTEND:20260909T170000Z
 SUMMARY:MUKS Piaseczno - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225945/muks-piase
- czno-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225945/muks-piaseczno-kk
+ s-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225947@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260910T155000Z
 DTSTART:20260910T155000Z
 DTEND:20260910T172000Z
 SUMMARY:KKS Polonia Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225947/kks-poloni
- a-warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225947/kks-polonia-warsz
+ awa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225950@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260911T163000Z
 DTSTART:20260911T163000Z
 DTEND:20260911T180000Z
 SUMMARY:SKS Basket Siedlce - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225950/sks-basket
- -siedlce-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225950/sks-basket-siedlc
+ e-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225954@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20260913T130000Z
 DTSTART:20260913T130000Z
 DTEND:20260913T143000Z
 SUMMARY:KKS Polonia Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225954/kks-poloni
- a-warszawa-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225954/kks-polonia-warsz
+ awa-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234144@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261010T080000Z
 DTSTART:20261010T080000Z
 DTEND:20261010T093000Z
 SUMMARY:MKS Grójec - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234144/mks-grojec
- -kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234144/mks-grojec-kks-po
+ lonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234150@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261024T080000Z
 DTSTART:20261024T080000Z
 DTEND:20261024T093000Z
 SUMMARY:Lajkers - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234150/lajkers-kk
- s-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234150/lajkers-kks-polon
+ ia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234152@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261107T090000Z
 DTSTART:20261107T090000Z
 DTEND:20261107T103000Z
 SUMMARY:Sokół Ostrów Mazowiecka - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234152/sokol-ostr
- ow-mazowiecka-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234152/sokol-ostrow-mazo
+ wiecka-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234159@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T133000Z
 DTSTART:20261129T133000Z
 DTEND:20261129T150000Z
 SUMMARY:KKS Polonia Warszawa - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234159/kks-poloni
- a-warszawa-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234159/kks-polonia-warsz
+ awa-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234165@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261215T173000Z
 DTSTART:20261215T173000Z
 DTEND:20261215T190000Z
 SUMMARY:KKS Polonia Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234165/kks-poloni
- a-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234165/kks-polonia-warsz
+ awa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234167@wozkosz
@@ -90,7 +90,7 @@ DTSTAMP:20261222T193000Z
 DTSTART:20261222T193000Z
 DTEND:20261222T210000Z
 SUMMARY:KKS Polonia Warszawa - Sokół Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234167/kks-poloni
- a-warszawa-sokol-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234167/kks-polonia-warsz
+ awa-sokol-ostrow-mazowiecka
 END:VEVENT
 END:VCALENDAR

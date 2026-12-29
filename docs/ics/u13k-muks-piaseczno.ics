@@ -9,8 +9,8 @@ DTSTAMP:20261009T170000Z
 DTSTART:20261009T170000Z
 DTEND:20261009T183000Z
 SUMMARY:MUKS Piaseczno - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233315/muks-piase
- czno-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233315/muks-piaseczno-or
+ ly-basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233319@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T143000Z
 DTSTART:20261011T143000Z
 DTEND:20261011T160000Z
 SUMMARY:KS Trójka Żyradów - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233319/ks-trojka-
- zyradow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233319/ks-trojka-zyradow
+ -muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233325@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261025T190000Z
 DTSTART:20261025T190000Z
 DTEND:20261025T203000Z
 SUMMARY:MUKS Piaseczno - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233325/muks-piase
- czno-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233325/muks-piaseczno-uk
+ s-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233327@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261108T090000Z
 DTSTART:20261108T090000Z
 DTEND:20261108T103000Z
 SUMMARY:Wawerians Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233327/wawerians-
- warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233327/wawerians-warszaw
+ a-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233330@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261115T163000Z
 DTSTART:20261115T163000Z
 DTEND:20261115T180000Z
 SUMMARY:Orły Basketu - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233330/orly-baske
- tu-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233330/orly-basketu-muks
+ -piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233334@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261129T120000Z
 DTSTART:20261129T120000Z
 DTEND:20261129T133000Z
 SUMMARY:MUKS Piaseczno - KS Trójka Żyradów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233334/muks-piase
- czno-ks-trojka-zyradow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233334/muks-piaseczno-ks
+ -trojka-zyradow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233340@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261212T133000Z
 DTSTART:20261212T133000Z
 DTEND:20261212T150000Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233340/uks-bialol
- eka-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233340/uks-bialoleka-war
+ szawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233342@wozkosz
@@ -72,7 +72,85 @@ DTSTAMP:20261220T130000Z
 DTSTART:20261220T130000Z
 DTEND:20261220T143000Z
 SUMMARY:MUKS Piaseczno - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233342/muks-piase
- czno-wawerians-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233342/muks-piaseczno-wa
+ werians-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241054@wozkosz
+DTSTAMP:20270110T130000Z
+DTSTART:20270110T130000Z
+DTEND:20270110T143000Z
+SUMMARY:MUKS Piaseczno - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+Go%C
+ 5%82k%C3%B3w%2C+ul.+G%C5%82%C3%B3wna+50%2C+05-502+Piaseczno
+Szczegóły: 
+ https://wozkosz.pl/mecz/241054/muks-piaseczno-mpkk-sokolow-s-a-sokolow-po
+ dlaski
+LOCATION:SP Gołków\, ul. Główna 50\, 05-502 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241057@wozkosz
+DTSTAMP:20270115T163000Z
+DTSTART:20270115T163000Z
+DTEND:20270115T180000Z
+SUMMARY:MUKS Pivot Piastów - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241057/muks-pivot-piastow-muks-piaseczno
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241060@wozkosz
+DTSTAMP:20270124T130000Z
+DTSTART:20270124T130000Z
+DTEND:20270124T143000Z
+SUMMARY:MUKS Piaseczno - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+Go%C
+ 5%82k%C3%B3w%2C+ul.+G%C5%82%C3%B3wna+50%2C+05-502+Piaseczno
+Szczegóły: 
+ https://wozkosz.pl/mecz/241060/muks-piaseczno-warsaw-basketball-select
+LOCATION:SP Gołków\, ul. Główna 50\, 05-502 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241063@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - MU
+ KS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/241063/mpkk-sokolow-s-a-sokolow-
+ podlaski-muks-piaseczno
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241066@wozkosz
+DTSTAMP:20270228T130000Z
+DTSTART:20270228T130000Z
+DTEND:20270228T143000Z
+SUMMARY:MUKS Piaseczno - MUKS Pivot Piastów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+Go%C
+ 5%82k%C3%B3w%2C+ul.+G%C5%82%C3%B3wna+50%2C+05-502+Piaseczno
+Szczegóły: 
+ https://wozkosz.pl/mecz/241066/muks-piaseczno-muks-pivot-piastow
+LOCATION:SP Gołków\, ul. Główna 50\, 05-502 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241069@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241069/warsaw-basketball-select-muks-pia
+ seczno
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

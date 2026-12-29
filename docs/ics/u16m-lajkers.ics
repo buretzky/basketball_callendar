@@ -9,8 +9,8 @@ DTSTAMP:20261011T093000Z
 DTSTART:20261011T093000Z
 DTEND:20261011T110000Z
 SUMMARY:Lajkers - Wisła Płock Basketball
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235018/lajkers-wi
- sla-plock-basketball
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235018/lajkers-wisla-plo
+ ck-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235021@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T113000Z
 DTSTART:20261011T113000Z
 DTEND:20261011T130000Z
 SUMMARY:Lajkers - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235021/lajkers-le
- gia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235021/lajkers-legia-bas
+ ket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235027@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261017T120000Z
 DTSTART:20261017T120000Z
 DTEND:20261017T133000Z
 SUMMARY:UKS La Basket Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235027/uks-la-bas
- ket-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235027/uks-la-basket-war
+ szawa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235035@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261108T110000Z
 DTSTART:20261108T110000Z
 DTEND:20261108T123000Z
 SUMMARY:Lajkers - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235035/lajkers-uk
- s-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235035/lajkers-uks-olimp
+ ijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235037@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261121T163000Z
 DTSTART:20261121T163000Z
 DTEND:20261121T180000Z
 SUMMARY:Lajkers - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235037/lajkers-mu
- ks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235037/lajkers-muks-bask
+ et-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235042@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261122T163000Z
 DTSTART:20261122T163000Z
 DTEND:20261122T180000Z
 SUMMARY:Lajkers - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235042/lajkers-po
- lonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235042/lajkers-polonia-w
+ arszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235046@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261128T110000Z
 DTSTART:20261128T110000Z
 DTEND:20261128T123000Z
 SUMMARY:Wisła Płock Basketball - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235046/wisla-ploc
- k-basketball-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235046/wisla-plock-baske
+ tball-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235049@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261205T140000Z
 DTSTART:20261205T140000Z
 DTEND:20261205T153000Z
 SUMMARY:Legia Basket Schools - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235049/legia-bask
- et-schools-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235049/legia-basket-scho
+ ols-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235055@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261213T110000Z
 DTSTART:20261213T110000Z
 DTEND:20261213T123000Z
 SUMMARY:Lajkers - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235055/lajkers-uk
- s-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235055/lajkers-uks-la-ba
+ sket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235063@wozkosz
@@ -90,8 +90,13 @@ DTSTAMP:20270111T170000Z
 DTSTART:20270111T170000Z
 DTEND:20270111T183000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235063/uks-olimpi
- jczyk-2008-mszczonow-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Urz%C4%85dze%C5%84+Sportowych+i+Rekreacyjnych%2C+ul.+Szkolna+1%
+ 2C+96-320+Mszczon%C3%B3w
+Szczegóły: https://wozkosz.pl/mecz/235063/uks-
+ olimpijczyk-2008-mszczonow-lajkers
+LOCATION:Zespół Urządzeń Sportowych i Rekreacyjnych\, ul. Szkolna 1\,
+  96-320 Mszczonów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235065@wozkosz
@@ -99,8 +104,11 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:MUKS Basket Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235065/muks-baske
- t-warszawa-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/235065/muks-basket-warszawa-lajkers
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235070@wozkosz
@@ -108,7 +116,11 @@ DTSTAMP:20270123T110000Z
 DTSTART:20270123T110000Z
 DTEND:20270123T123000Z
 SUMMARY:Polonia Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235070/polonia-wa
- rszawa-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/235070/polonia-warszawa-lajkers
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261212T103000Z
 DTSTART:20261212T103000Z
 DTEND:20261212T120000Z
 SUMMARY:Wawerians Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239079/wawerians-
- warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239079/wawerians-warszaw
+ a-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239076@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261213T163000Z
 DTSTART:20261213T163000Z
 DTEND:20261213T180000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239076/mpkk-sokol
- ow-s-a-sokolow-podlaski-wawerians-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239076/mpkk-sokolow-s-a-
+ sokolow-podlaski-wawerians-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239087@wozkosz
@@ -27,8 +27,11 @@ DTSTAMP:20270116T113000Z
 DTSTART:20270116T113000Z
 DTEND:20270116T130000Z
 SUMMARY:UKS Huragan Wołomin - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239087/uks-huraga
- n-wolomin-wawerians-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/239087/uks-huragan-wolomin-wawerians-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239097@wozkosz
@@ -36,8 +39,11 @@ DTSTAMP:20270124T160000Z
 DTSTART:20270124T160000Z
 DTEND:20270124T173000Z
 SUMMARY:Wawerians Warszawa - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239097/wawerians-
- warszawa-orly-basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/239097/wawerians-warszawa-orly-basketu
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239099@wozkosz
@@ -45,8 +51,11 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:uks LA BASKET Warszawa - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239099/uks-la-bas
- ket-warszawa-wawerians-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239099/uks-la-basket-warszawa-wawerians-warszawa
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239106@wozkosz
@@ -54,8 +63,11 @@ DTSTAMP:20270228T170000Z
 DTSTART:20270228T170000Z
 DTEND:20270228T183000Z
 SUMMARY:Wawerians Warszawa - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239106/wawerians-
- warszawa-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/239106/wawerians-warszawa-ak-kusy-lomianki
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239110@wozkosz
@@ -63,8 +75,11 @@ DTSTAMP:20270304T173000Z
 DTSTART:20270304T173000Z
 DTEND:20270304T190000Z
 SUMMARY:Ks Trójka Żyrardów - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239110/ks-trojka-
- zyrardow-wawerians-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239110/ks-trojka-zyrardow-wawerians-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239115@wozkosz
@@ -72,7 +87,7 @@ DTSTAMP:20270321T170000Z
 DTSTART:20270321T170000Z
 DTEND:20270321T183000Z
 SUMMARY:Wawerians Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239115/wawerians-
- warszawa-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239115/wawerians-warszaw
+ a-uks-4-lomza
 END:VEVENT
 END:VCALENDAR

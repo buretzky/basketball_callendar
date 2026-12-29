@@ -9,8 +9,8 @@ DTSTAMP:20261122T163000Z
 DTSTART:20261122T163000Z
 DTEND:20261122T180000Z
 SUMMARY:UKS 4 Łomża - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239075/uks-4-lomz
- a-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239075/uks-4-lomza-orly-
+ basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239092@wozkosz
@@ -18,8 +18,11 @@ DTSTAMP:20270107T173000Z
 DTSTART:20270107T173000Z
 DTEND:20270107T190000Z
 SUMMARY:Ks Trójka Żyrardów - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239092/ks-trojka-
- zyrardow-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239092/ks-trojka-zyrardow-uks-4-lomza
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239084@wozkosz
@@ -27,8 +30,13 @@ DTSTAMP:20270111T153000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T170000Z
 SUMMARY:UKS 4 Łomża - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239084/uks-4-lomz
- a-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+wi
+ dowiskowo-+sportowa+im.+Olimpijczyk%C3%B3w+Polskich+przy+SP9+w+%C5%81om%C
+ 5%BCy%2C+Ksi%C4%99%C5%BCnej+Anny+18%2C+18-400+%C5%81om%C5%BCa
+Szczegóły
+ : https://wozkosz.pl/mecz/239084/uks-4-lomza-ak-kusy-lomianki
+LOCATION:Hala widowiskowo- sportowa im. Olimpijczyków Polskich przy SP9 
+ w Łomży\, Księżnej Anny 18\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239081@wozkosz
@@ -36,8 +44,11 @@ DTSTAMP:20270116T090000Z
 DTSTART:20270116T090000Z
 DTEND:20270116T103000Z
 SUMMARY:uks LA BASKET Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239081/uks-la-bas
- ket-warszawa-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239081/uks-la-basket-warszawa-uks-4-lomza
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239102@wozkosz
@@ -45,8 +56,14 @@ DTSTAMP:20270221T093000Z
 DTSTART:20270221T093000Z
 DTEND:20270221T110000Z
 SUMMARY:UKS 4 Łomża - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239102/uks-4-lomz
- a-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+wi
+ dowiskowo-+sportowa+im.+Olimpijczyk%C3%B3w+Polskich+przy+SP9+w+%C5%81om%C
+ 5%BCy%2C+Ksi%C4%99%C5%BCnej+Anny+18%2C+18-400+%C5%81om%C5%BCa
+Szczegóły
+ : https://wozkosz.pl/mecz/239102/uks-4-lomza-mpkk-sokolow-s-a-sokolow-pod
+ laski
+LOCATION:Hala widowiskowo- sportowa im. Olimpijczyków Polskich przy SP9 
+ w Łomży\, Księżnej Anny 18\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239104@wozkosz
@@ -54,8 +71,11 @@ DTSTAMP:20270227T230000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:(godzina nieustalona) Lajkers - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239104/lajkers-uk
- s-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239104/lajkers-uks-4-lomza
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239111@wozkosz
@@ -63,8 +83,13 @@ DTSTAMP:20270307T093000Z
 DTSTART:20270307T093000Z
 DTEND:20270307T110000Z
 SUMMARY:UKS 4 Łomża - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239111/uks-4-lomz
- a-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+wi
+ dowiskowo-+sportowa+im.+Olimpijczyk%C3%B3w+Polskich+przy+SP9+w+%C5%81om%C
+ 5%BCy%2C+Ksi%C4%99%C5%BCnej+Anny+18%2C+18-400+%C5%81om%C5%BCa
+Szczegóły
+ : https://wozkosz.pl/mecz/239111/uks-4-lomza-uks-huragan-wolomin
+LOCATION:Hala widowiskowo- sportowa im. Olimpijczyków Polskich przy SP9 
+ w Łomży\, Księżnej Anny 18\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239115@wozkosz
@@ -72,7 +97,7 @@ DTSTAMP:20270321T170000Z
 DTSTART:20270321T170000Z
 DTEND:20270321T183000Z
 SUMMARY:Wawerians Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239115/wawerians-
- warszawa-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239115/wawerians-warszaw
+ a-uks-4-lomza
 END:VEVENT
 END:VCALENDAR

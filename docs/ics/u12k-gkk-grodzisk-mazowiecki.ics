@@ -9,8 +9,8 @@ DTSTAMP:20261021T143000Z
 DTSTART:20261021T143000Z
 DTEND:20261021T160000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236112/gkk-grodzi
- sk-mazowiecki-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236112/gkk-grodzisk-mazo
+ wiecki-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236114@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261107T090000Z
 DTSTART:20261107T090000Z
 DTEND:20261107T103000Z
 SUMMARY:SP 65 Warszawa Żoliborz - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236114/sp-65-wars
- zawa-zoliborz-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236114/sp-65-warszawa-zo
+ liborz-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236121@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261118T153000Z
 DTSTART:20261118T153000Z
 DTEND:20261118T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236121/gkk-grodzi
- sk-mazowiecki-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236121/gkk-grodzisk-mazo
+ wiecki-uks-mkk-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236130@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261202T153000Z
 DTSTART:20261202T153000Z
 DTEND:20261202T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - AK KUSY Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236130/gkk-grodzi
- sk-mazowiecki-ak-kusy-lomianki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236130/gkk-grodzisk-mazo
+ wiecki-ak-kusy-lomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236125@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:uks LA BASKET Warszawa - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236125/uks-la-bas
- ket-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236125/uks-la-basket-war
+ szawa-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236136@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261219T093000Z
 DTSTART:20261219T093000Z
 DTEND:20261219T110000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236136/akademia-k
- oszykowki-warriors-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236136/akademia-koszykow
+ ki-warriors-warszawa-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236139@wozkosz
@@ -63,8 +63,13 @@ DTSTAMP:20270113T153000Z
 DTSTART:20270113T153000Z
 DTEND:20270113T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236139/gkk-grodzi
- sk-mazowiecki-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236139/gkk-grodzisk-mazowiecki-akademia-ml
+ odych-dzikow-warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236147@wozkosz
@@ -72,8 +77,12 @@ DTSTAMP:20270115T153000Z
 DTSTART:20270115T153000Z
 DTEND:20270115T170000Z
 SUMMARY:Akademia Sportu Trójka Legionowo - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236147/akademia-s
- portu-trojka-legionowo-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+sp
+ ortowa+SP3%2C+ul.+Broniewskiego+7%2C+05-120+Legionowo
+Szczegóły: https:
+ //wozkosz.pl/mecz/236147/akademia-sportu-trojka-legionowo-gkk-grodzisk-ma
+ zowiecki
+LOCATION:Sala sportowa SP3\, ul. Broniewskiego 7\, 05-120 Legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236148@wozkosz
@@ -81,8 +90,13 @@ DTSTAMP:20270127T153000Z
 DTSTART:20270127T153000Z
 DTEND:20270127T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236148/gkk-grodzi
- sk-mazowiecki-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236148/gkk-grodzisk-mazowiecki-akademia-ko
+ szykowki-ozarow
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236157@wozkosz
@@ -90,8 +104,13 @@ DTSTAMP:20270218T163000Z
 DTSTART:20270218T163000Z
 DTEND:20270218T180000Z
 SUMMARY:Klub Sportowy Greens Słupno - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236157/klub-sport
- owy-greens-slupno-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 157/klub-sportowy-greens-slupno-gkk-grodzisk-mazowiecki
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236159@wozkosz
@@ -99,8 +118,13 @@ DTSTAMP:20270224T153000Z
 DTSTART:20270224T153000Z
 DTEND:20270224T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236159/gkk-grodzi
- sk-mazowiecki-sp-65-warszawa-zoliborz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236159/gkk-grodzisk-mazowiecki-sp-65-warsz
+ awa-zoliborz
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236166@wozkosz
@@ -108,8 +132,8 @@ DTSTAMP:20270314T120000Z
 DTSTART:20270314T120000Z
 DTEND:20270314T133000Z
 SUMMARY:UKS MKK Siedlce - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236166/uks-mkk-si
- edlce-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236166/uks-mkk-siedlce-g
+ kk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236170@wozkosz
@@ -117,8 +141,8 @@ DTSTAMP:20270317T153000Z
 DTSTART:20270317T153000Z
 DTEND:20270317T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236170/gkk-grodzi
- sk-mazowiecki-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236170/gkk-grodzisk-mazo
+ wiecki-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236175@wozkosz
@@ -126,8 +150,8 @@ DTSTAMP:20270411T140000Z
 DTSTART:20270411T140000Z
 DTEND:20270411T153000Z
 SUMMARY:AK KUSY Łomianki - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236175/ak-kusy-lo
- mianki-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236175/ak-kusy-lomianki-
+ gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236181@wozkosz
@@ -135,8 +159,8 @@ DTSTAMP:20270421T143000Z
 DTSTART:20270421T143000Z
 DTEND:20270421T160000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236181/gkk-grodzi
- sk-mazowiecki-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236181/gkk-grodzisk-mazo
+ wiecki-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236184@wozkosz
@@ -144,8 +168,8 @@ DTSTAMP:20270508T083000Z
 DTSTART:20270508T083000Z
 DTEND:20270508T100000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236184/akademia-m
- lodych-dzikow-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236184/akademia-mlodych-
+ dzikow-warszawa-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236192@wozkosz
@@ -153,8 +177,8 @@ DTSTAMP:20270512T143000Z
 DTSTART:20270512T143000Z
 DTEND:20270512T160000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Sportu Trójka Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236192/gkk-grodzi
- sk-mazowiecki-akademia-sportu-trojka-legionowo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236192/gkk-grodzisk-mazo
+ wiecki-akademia-sportu-trojka-legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236193@wozkosz
@@ -162,7 +186,7 @@ DTSTAMP:20270523T080000Z
 DTSTART:20270523T080000Z
 DTEND:20270523T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236193/akademia-k
- oszykowki-ozarow-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236193/akademia-koszykow
+ ki-ozarow-gkk-grodzisk-mazowiecki
 END:VEVENT
 END:VCALENDAR

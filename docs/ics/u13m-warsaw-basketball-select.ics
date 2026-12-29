@@ -9,8 +9,8 @@ DTSTAMP:20261003T080000Z
 DTSTART:20261003T080000Z
 DTEND:20261003T093000Z
 SUMMARY:Warsaw Basketball Select - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233138/warsaw-bas
- ketball-select-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233138/warsaw-basketball
+ -select-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233140@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261010T080000Z
 DTSTART:20261010T080000Z
 DTEND:20261010T093000Z
 SUMMARY:Akademia Koszykówki Komorów - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233140/akademia-k
- oszykowki-komorow-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233140/akademia-koszykow
+ ki-komorow-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233147@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261017T120000Z
 DTSTART:20261017T120000Z
 DTEND:20261017T133000Z
 SUMMARY:Warsaw Basketball Select - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233147/warsaw-bas
- ketball-select-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233147/warsaw-basketball
+ -select-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233151@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261029T190000Z
 DTSTART:20261029T190000Z
 DTEND:20261029T203000Z
 SUMMARY:UKS Jedynka Marki - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233151/uks-jedynk
- a-marki-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233151/uks-jedynka-marki
+ -warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233156@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261107T133000Z
 DTSTART:20261107T133000Z
 DTEND:20261107T150000Z
 SUMMARY:Warsaw Basketball Select - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233156/warsaw-bas
- ketball-select-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233156/warsaw-basketball
+ -select-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233162@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261115T153000Z
 DTSTART:20261115T153000Z
 DTEND:20261115T170000Z
 SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233162/ak-legii-w
- arszawa-sj-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233162/ak-legii-warszawa
+ -sj-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233165@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261123T174500Z
 DTSTART:20261123T174500Z
 DTEND:20261123T191500Z
 SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233165/muks-baske
- t-warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233165/muks-basket-warsz
+ awa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233173@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T100000Z
 DTSTART:20261129T100000Z
 DTEND:20261129T113000Z
 SUMMARY:AZS UW-MBA Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233173/azs-uw-mba
- -warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233173/azs-uw-mba-warsza
+ wa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233174@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261205T133000Z
 DTSTART:20261205T133000Z
 DTEND:20261205T150000Z
 SUMMARY:Warsaw Basketball Select - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233174/warsaw-bas
- ketball-select-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233174/warsaw-basketball
+ -select-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233192@wozkosz
@@ -90,8 +90,12 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233192/uks-bialol
- eka-warszawa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/233192/uks-bialoleka-warszawa
+ -warsaw-basketball-select
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233185@wozkosz
@@ -99,8 +103,13 @@ DTSTAMP:20270110T090000Z
 DTSTART:20270110T090000Z
 DTEND:20270110T103000Z
 SUMMARY:Warsaw Basketball Select - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233185/warsaw-bas
- ketball-select-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/233185/warsaw-basketball-select-akademia
+ -koszykowki-komorow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233183@wozkosz
@@ -108,8 +117,11 @@ DTSTAMP:20270116T093000Z
 DTSTART:20270116T093000Z
 DTEND:20270116T110000Z
 SUMMARY:MKS Pruszków - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233183/mks-pruszk
- ow-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/233183/mks-pruszkow-warsaw-basketball-select
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233196@wozkosz
@@ -117,8 +129,13 @@ DTSTAMP:20270116T150000Z
 DTSTART:20270116T150000Z
 DTEND:20270116T163000Z
 SUMMARY:Warsaw Basketball Select - UKS Jedynka Marki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233196/warsaw-bas
- ketball-select-uks-jedynka-marki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/233196/warsaw-basketball-select-uks-jedy
+ nka-marki
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233201@wozkosz
@@ -126,8 +143,12 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233201/akademia-m
- lodych-dzikow-warszawa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/233201/akademia-mlodych-dzikow-warszawa-warsaw-b
+ asketball-select
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233207@wozkosz
@@ -136,8 +157,13 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - AK Legii Warszaw
  a SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233207/warsaw-bas
- ketball-select-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/233207/warsaw-basketball-select-ak-legii
+ -warszawa-sj
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233210@wozkosz
@@ -145,8 +171,13 @@ DTSTAMP:20270228T090000Z
 DTSTART:20270228T090000Z
 DTEND:20270228T103000Z
 SUMMARY:Warsaw Basketball Select - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233210/warsaw-bas
- ketball-select-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/233210/warsaw-basketball-sel
+ ect-muks-basket-warszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233218@wozkosz
@@ -155,8 +186,13 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - AZS UW-MBA Warsz
  awa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233218/warsaw-bas
- ketball-select-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/233218/warsaw-basketball-select-azs-uw-m
+ ba-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233219@wozkosz
@@ -164,7 +200,7 @@ DTSTAMP:20270320T100000Z
 DTSTART:20270320T100000Z
 DTEND:20270320T113000Z
 SUMMARY:MKS Piotrówka Radom - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233219/mks-piotro
- wka-radom-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233219/mks-piotrowka-rad
+ om-warsaw-basketball-select
 END:VEVENT
 END:VCALENDAR

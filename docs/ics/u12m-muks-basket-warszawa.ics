@@ -9,8 +9,8 @@ DTSTAMP:20261017T100000Z
 DTSTART:20261017T100000Z
 DTEND:20261017T113000Z
 SUMMARY:MUKS Basket Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236461/muks-baske
- t-warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236461/muks-basket-warsz
+ awa-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236470@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261107T110000Z
 DTSTART:20261107T110000Z
 DTEND:20261107T123000Z
 SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236470/muks-baske
- t-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236470/muks-basket-warsz
+ awa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236479@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261121T110000Z
 DTSTART:20261121T110000Z
 DTEND:20261121T123000Z
 SUMMARY:MUKS Basket Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236479/muks-baske
- t-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236479/muks-basket-warsz
+ awa-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236472@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261201T174500Z
 DTSTART:20261201T174500Z
 DTEND:20261201T191500Z
 SUMMARY:MUKS Basket Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236472/muks-baske
- t-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236472/muks-basket-warsz
+ awa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236488@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261205T110000Z
 DTSTART:20261205T110000Z
 DTEND:20261205T123000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236488/muks-baske
- t-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236488/muks-basket-warsz
+ awa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236494@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261210T180000Z
 DTSTART:20261210T180000Z
 DTEND:20261210T193000Z
 SUMMARY:MUKS Basket Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236494/muks-baske
- t-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236494/muks-basket-warsz
+ awa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236483@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261219T180000Z
 DTSTART:20261219T180000Z
 DTEND:20261219T193000Z
 SUMMARY:Warsaw Basketball Select - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236483/warsaw-bas
- ketball-select-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236483/warsaw-basketball
+ -select-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236497@wozkosz
@@ -72,8 +72,13 @@ DTSTAMP:20270109T110000Z
 DTSTART:20270109T110000Z
 DTEND:20270109T123000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236497/muks-baske
- t-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236497/muks-basket-warszawa-
+ akademia-koszykowki-komorow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236505@wozkosz
@@ -81,8 +86,11 @@ DTSTAMP:20270113T173000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T190000Z
 SUMMARY:MKS Pruszków - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236505/mks-pruszk
- ow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236505/mks-pruszkow-muks-basket-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236506@wozkosz
@@ -90,8 +98,11 @@ DTSTAMP:20270124T100000Z
 DTSTART:20270124T100000Z
 DTEND:20270124T113000Z
 SUMMARY:MKS Piotrówka Radom - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236506/mks-piotro
- wka-radom-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/236506/mks-piotrowka-radom-muks-basket-warszawa
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236515@wozkosz
@@ -99,8 +110,13 @@ DTSTAMP:20270220T113000Z
 DTSTART:20270220T113000Z
 DTEND:20270220T130000Z
 SUMMARY:AK Legii Warszawa SJ - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236515/ak-legii-w
- arszawa-sj-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/236515/ak-legii-warszawa-sj-muk
+ s-basket-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236517@wozkosz
@@ -108,8 +124,8 @@ DTSTAMP:20270227T090000Z
 DTSTART:20270227T090000Z
 DTEND:20270227T103000Z
 SUMMARY:Polonia Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236517/polonia-wa
- rszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236517/polonia-warszawa-
+ muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236524@wozkosz
@@ -117,8 +133,11 @@ DTSTAMP:20270311T160000Z
 DTSTART:20270311T160000Z
 DTEND:20270311T173000Z
 SUMMARY:KKS RedCity Żyrardów - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236524/kks-redcit
- y-zyrardow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/236524/kks-redcity-zyrardow-muks-basket-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236528@wozkosz
@@ -126,8 +145,8 @@ DTSTAMP:20270320T110000Z
 DTSTART:20270320T110000Z
 DTEND:20270320T123000Z
 SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236528/muks-baske
- t-warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236528/muks-basket-warsz
+ awa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236533@wozkosz
@@ -135,8 +154,8 @@ DTSTAMP:20270404T080000Z
 DTSTART:20270404T080000Z
 DTEND:20270404T093000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236533/akademia-m
- lodych-dzikow-warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236533/akademia-mlodych-
+ dzikow-warszawa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236539@wozkosz
@@ -144,8 +163,8 @@ DTSTAMP:20270417T100000Z
 DTSTART:20270417T100000Z
 DTEND:20270417T113000Z
 SUMMARY:Lajkers - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236539/lajkers-mu
- ks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236539/lajkers-muks-bask
+ et-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236542@wozkosz
@@ -153,8 +172,8 @@ DTSTAMP:20270508T073000Z
 DTSTART:20270508T073000Z
 DTEND:20270508T090000Z
 SUMMARY:Akademia Koszykówki Komorów - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236542/akademia-k
- oszykowki-komorow-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236542/akademia-koszykow
+ ki-komorow-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236550@wozkosz
@@ -162,7 +181,7 @@ DTSTAMP:20270522T100000Z
 DTSTART:20270522T100000Z
 DTEND:20270522T113000Z
 SUMMARY:MUKS Basket Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236550/muks-baske
- t-warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236550/muks-basket-warsz
+ awa-mks-pruszkow
 END:VEVENT
 END:VCALENDAR

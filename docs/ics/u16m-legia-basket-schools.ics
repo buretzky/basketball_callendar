@@ -9,8 +9,8 @@ DTSTAMP:20261003T151500Z
 DTSTART:20261003T151500Z
 DTEND:20261003T164500Z
 SUMMARY:Legia Basket Schools - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235019/legia-bask
- et-schools-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235019/legia-basket-scho
+ ols-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235021@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T113000Z
 DTSTART:20261011T113000Z
 DTEND:20261011T130000Z
 SUMMARY:Lajkers - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235021/lajkers-le
- gia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235021/lajkers-legia-bas
+ ket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235030@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261028T184500Z
 DTSTART:20261028T184500Z
 DTEND:20261028T201500Z
 SUMMARY:MUKS Basket Warszawa - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235030/muks-baske
- t-warszawa-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235030/muks-basket-warsz
+ awa-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235033@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261107T150000Z
 DTSTART:20261107T150000Z
 DTEND:20261107T163000Z
 SUMMARY:Legia Basket Schools - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235033/legia-bask
- et-schools-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235033/legia-basket-scho
+ ols-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235026@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261114T170000Z
 DTSTART:20261114T170000Z
 DTEND:20261114T183000Z
 SUMMARY:Legia Basket Schools - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235026/legia-bask
- et-schools-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235026/legia-basket-scho
+ ols-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235039@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261128T133000Z
 DTSTART:20261128T133000Z
 DTEND:20261128T150000Z
 SUMMARY:Wisła Płock Basketball - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235039/wisla-ploc
- k-basketball-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235039/wisla-plock-baske
+ tball-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235047@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261129T113000Z
 DTSTART:20261129T113000Z
 DTEND:20261129T130000Z
 SUMMARY:UKS La Basket Warszawa - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235047/uks-la-bas
- ket-warszawa-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235047/uks-la-basket-war
+ szawa-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235049@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261205T140000Z
 DTSTART:20261205T140000Z
 DTEND:20261205T153000Z
 SUMMARY:Legia Basket Schools - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235049/legia-bask
- et-schools-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235049/legia-basket-scho
+ ols-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235054@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261210T160000Z
 DTSTART:20261210T160000Z
 DTEND:20261210T173000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235054/uks-olimpi
- jczyk-2008-mszczonow-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235054/uks-olimpijczyk-2
+ 008-mszczonow-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235058@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261219T164500Z
 DTSTART:20261219T164500Z
 DTEND:20261219T181500Z
 SUMMARY:Legia Basket Schools - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235058/legia-bask
- et-schools-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235058/legia-basket-scho
+ ols-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235061@wozkosz
@@ -99,8 +99,12 @@ DTSTAMP:20270109T110000Z
 DTSTART:20270109T110000Z
 DTEND:20270109T123000Z
 SUMMARY:Polonia Warszawa - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235061/polonia-wa
- rszawa-legia-basket-schools
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/235061/polonia-warszawa-legia-basket-schools
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235067@wozkosz
@@ -108,7 +112,12 @@ DTSTAMP:20270116T140000Z
 DTSTART:20270116T140000Z
 DTEND:20270116T153000Z
 SUMMARY:Legia Basket Schools - Wisła Płock Basketball
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235067/legia-bask
- et-schools-wisla-plock-basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/235067/legia-basket-schools-wisla-plock
+ -basketball
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

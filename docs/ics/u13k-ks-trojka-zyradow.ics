@@ -9,8 +9,8 @@ DTSTAMP:20261011T143000Z
 DTSTART:20261011T143000Z
 DTEND:20261011T160000Z
 SUMMARY:KS Trójka Żyradów - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233319/ks-trojka-
- zyradow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233319/ks-trojka-zyradow
+ -muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233321@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261017T163000Z
 DTSTART:20261017T163000Z
 DTEND:20261017T180000Z
 SUMMARY:UKS Białołęka Warszawa - KS Trójka Żyradów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233321/uks-bialol
- eka-warszawa-ks-trojka-zyradow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233321/uks-bialoleka-war
+ szawa-ks-trojka-zyradow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233324@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261025T093000Z
 DTSTART:20261025T093000Z
 DTEND:20261025T110000Z
 SUMMARY:KS Trójka Żyradów - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233324/ks-trojka-
- zyradow-wawerians-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233324/ks-trojka-zyradow
+ -wawerians-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233328@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261113T133000Z
 DTSTART:20261113T133000Z
 DTEND:20261113T150000Z
 SUMMARY:Orły Basketu - KS Trójka Żyradów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233328/orly-baske
- tu-ks-trojka-zyradow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233328/orly-basketu-ks-t
+ rojka-zyradow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233334@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261129T120000Z
 DTSTART:20261129T120000Z
 DTEND:20261129T133000Z
 SUMMARY:MUKS Piaseczno - KS Trójka Żyradów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233334/muks-piase
- czno-ks-trojka-zyradow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233334/muks-piaseczno-ks
+ -trojka-zyradow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233343@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261211T163000Z
 DTSTART:20261211T163000Z
 DTEND:20261211T180000Z
 SUMMARY:KS Trójka Żyradów - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233343/ks-trojka-
- zyradow-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233343/ks-trojka-zyradow
+ -orly-basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233339@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261215T164500Z
 DTSTART:20261215T164500Z
 DTEND:20261215T181500Z
 SUMMARY:Wawerians Warszawa - KS Trójka Żyradów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233339/wawerians-
- warszawa-ks-trojka-zyradow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233339/wawerians-warszaw
+ a-ks-trojka-zyradow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233336@wozkosz
@@ -72,7 +72,86 @@ DTSTAMP:20261222T143000Z
 DTSTART:20261222T143000Z
 DTEND:20261222T160000Z
 SUMMARY:KS Trójka Żyradów - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233336/ks-trojka-
- zyradow-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233336/ks-trojka-zyradow
+ -uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241053@wozkosz
+DTSTAMP:20270110T093000Z
+DTSTART:20270110T093000Z
+DTEND:20270110T110000Z
+SUMMARY:KS Trójka Żyradów - MUKS Pivot Piastów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241053/ks-trojka-zyradow-muks-pivot-piastow
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241056@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - KS Trójka Żyra
+ dów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241056/warsaw-basketball-select-ks-trojk
+ a-zyradow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241059@wozkosz
+DTSTAMP:20270124T093000Z
+DTSTART:20270124T093000Z
+DTEND:20270124T110000Z
+SUMMARY:KS Trójka Żyradów - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241059/ks-trojka-zyradow-mpkk-sokolow-s-a-sokolow-podlas
+ ki
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241062@wozkosz
+DTSTAMP:20270219T163000Z
+DTSTART:20270219T163000Z
+DTEND:20270219T180000Z
+SUMMARY:MUKS Pivot Piastów - KS Trójka Żyradów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241062/muks-pivot-piastow-ks-trojka-zyradow
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241065@wozkosz
+DTSTAMP:20270228T093000Z
+DTSTART:20270228T093000Z
+DTEND:20270228T110000Z
+SUMMARY:KS Trójka Żyradów - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241065/ks-trojka-zyradow-warsaw-basketball-select
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241068@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - KS
+  Trójka Żyradów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/241068/mpkk-sokolow-s-a-sokolow-
+ podlaski-ks-trojka-zyradow
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 END:VCALENDAR

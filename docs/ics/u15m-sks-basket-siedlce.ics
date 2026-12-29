@@ -9,8 +9,8 @@ DTSTAMP:20260909T163000Z
 DTSTART:20260909T163000Z
 DTEND:20260909T180000Z
 SUMMARY:SKS Basket Siedlce - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225946/sks-basket
- -siedlce-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225946/sks-basket-siedlc
+ e-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225950@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260911T163000Z
 DTSTART:20260911T163000Z
 DTEND:20260911T180000Z
 SUMMARY:SKS Basket Siedlce - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225950/sks-basket
- -siedlce-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225950/sks-basket-siedlc
+ e-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225951@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260912T140000Z
 DTSTART:20260912T140000Z
 DTEND:20260912T153000Z
 SUMMARY:SKS Basket Siedlce - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225951/sks-basket
- -siedlce-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225951/sks-basket-siedlc
+ e-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225953@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20260913T123000Z
 DTSTART:20260913T123000Z
 DTEND:20260913T140000Z
 SUMMARY:MUKS Piaseczno - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225953/muks-piase
- czno-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225953/muks-piaseczno-sk
+ s-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234199@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20260927T073000Z
 DTSTART:20260927T073000Z
 DTEND:20260927T090000Z
 SUMMARY:SKS Basket Siedlce - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234199/sks-basket
- -siedlce-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234199/sks-basket-siedlc
+ e-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234204@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261004T130000Z
 DTSTART:20261004T130000Z
 DTEND:20261004T143000Z
 SUMMARY:SKS Basket Siedlce - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234204/sks-basket
- -siedlce-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234204/sks-basket-siedlc
+ e-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234206@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261017T103000Z
 DTSTART:20261017T103000Z
 DTEND:20261017T120000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234206/uks-kaback
- a-akademia-koszykowki-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234206/uks-kabacka-akade
+ mia-koszykowki-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234209@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261025T120000Z
 DTSTART:20261025T120000Z
 DTEND:20261025T133000Z
 SUMMARY:SKS Basket Siedlce - MKS Ochota II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234209/sks-basket
- -siedlce-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234209/sks-basket-siedlc
+ e-mks-ochota-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234213@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261107T123000Z
 DTSTART:20261107T123000Z
 DTEND:20261107T140000Z
 SUMMARY:RKS Skra Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234213/rks-skra-w
- arszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234213/rks-skra-warszawa
+ -sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234214@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261114T091500Z
 DTSTART:20261114T091500Z
 DTEND:20261114T104500Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234214/akademia-m
- lodych-dzikow-warszawa-orange-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234214/akademia-mlodych-
+ dzikow-warszawa-orange-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234219@wozkosz
@@ -99,8 +99,8 @@ DTSTAMP:20261122T103000Z
 DTSTART:20261122T103000Z
 DTEND:20261122T120000Z
 SUMMARY:Legia Basket Schools - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234219/legia-bask
- et-schools-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234219/legia-basket-scho
+ ols-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234221@wozkosz
@@ -108,8 +108,8 @@ DTSTAMP:20261206T120000Z
 DTSTART:20261206T120000Z
 DTEND:20261206T133000Z
 SUMMARY:SKS Basket Siedlce - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234221/sks-basket
- -siedlce-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234221/sks-basket-siedlc
+ e-uks-kabacka-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234224@wozkosz
@@ -117,8 +117,8 @@ DTSTAMP:20261212T100000Z
 DTSTART:20261212T100000Z
 DTEND:20261212T113000Z
 SUMMARY:MKS Ochota II Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234224/mks-ochota
- -ii-warszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234224/mks-ochota-ii-war
+ szawa-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234228@wozkosz
@@ -126,7 +126,7 @@ DTSTAMP:20261220T120000Z
 DTSTART:20261220T120000Z
 DTEND:20261220T133000Z
 SUMMARY:SKS Basket Siedlce - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234228/sks-basket
- -siedlce-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234228/sks-basket-siedlc
+ e-rks-skra-warszawa
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261024T120000Z
 DTSTART:20261024T120000Z
 DTEND:20261024T133000Z
 SUMMARY:Warsaw Basketball Select - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236465/warsaw-bas
- ketball-select-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236465/warsaw-basketball
+ -select-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236466@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261107T100000Z
 DTSTART:20261107T100000Z
 DTEND:20261107T113000Z
 SUMMARY:MKS Piotrówka Radom - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236466/mks-piotro
- wka-radom-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236466/mks-piotrowka-rad
+ om-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236475@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236475/akademia-m
- lodych-dzikow-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236475/akademia-mlodych-
+ dzikow-warszawa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236477@wozkosz
@@ -37,8 +37,8 @@ DTSTART:20261121T083000Z
 DTEND:20261121T100000Z
 SUMMARY:Akademia Koszykówki Komorów - Akademia Młodych Dzików Warszaw
  a
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236477/akademia-k
- oszykowki-komorow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236477/akademia-koszykow
+ ki-komorow-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236484@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261129T130000Z
 DTSTART:20261129T130000Z
 DTEND:20261129T143000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236484/akademia-m
- lodych-dzikow-warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236484/akademia-mlodych-
+ dzikow-warszawa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236488@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261205T110000Z
 DTSTART:20261205T110000Z
 DTEND:20261205T123000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236488/muks-baske
- t-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236488/muks-basket-warsz
+ awa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236493@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261220T130000Z
 DTSTART:20261220T130000Z
 DTEND:20261220T143000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236493/akademia-m
- lodych-dzikow-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236493/akademia-mlodych-
+ dzikow-warszawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236499@wozkosz
@@ -73,8 +73,13 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:Polonia Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236499/polonia-wa
- rszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/236499/polonia-warszawa-akademia-mlodych-dziko
+ w-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236502@wozkosz
@@ -82,8 +87,12 @@ DTSTAMP:20270117T110000Z
 DTSTART:20270117T110000Z
 DTEND:20270117T123000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236502/akademia-m
- lodych-dzikow-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236502/akademia-mlodych-dzikow-warszawa-kks-redc
+ ity-zyrardow
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236511@wozkosz
@@ -91,8 +100,12 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236511/akademia-m
- lodych-dzikow-warszawa-mks-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236511/akademia-mlodych-dzikow-warszawa-mks-piot
+ rowka-radom
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236520@wozkosz
@@ -100,8 +113,11 @@ DTSTAMP:20270228T093000Z
 DTSTART:20270228T093000Z
 DTEND:20270228T110000Z
 SUMMARY:Lajkers - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236520/lajkers-ak
- ademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/236520/lajkers-akademia-mlodych-dzikow-warszawa
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236510@wozkosz
@@ -109,8 +125,12 @@ DTSTAMP:20270307T090000Z
 DTSTART:20270307T090000Z
 DTEND:20270307T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236510/akademia-m
- lodych-dzikow-warszawa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236510/akademia-mlodych-dzikow-warszawa-warsaw-b
+ asketball-select
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236522@wozkosz
@@ -119,8 +139,12 @@ DTSTART:20270314T090000Z
 DTEND:20270314T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Komoró
  w
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236522/akademia-m
- lodych-dzikow-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236522/akademia-mlodych-dzikow-warszawa-akademia
+ -koszykowki-komorow
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236529@wozkosz
@@ -128,8 +152,8 @@ DTSTAMP:20270317T173000Z
 DTSTART:20270317T173000Z
 DTEND:20270317T190000Z
 SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236529/mks-pruszk
- ow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236529/mks-pruszkow-akad
+ emia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236533@wozkosz
@@ -137,8 +161,8 @@ DTSTAMP:20270404T080000Z
 DTSTART:20270404T080000Z
 DTEND:20270404T093000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236533/akademia-m
- lodych-dzikow-warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236533/akademia-mlodych-
+ dzikow-warszawa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236538@wozkosz
@@ -146,8 +170,8 @@ DTSTAMP:20270417T103000Z
 DTSTART:20270417T103000Z
 DTEND:20270417T120000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236538/ak-legii-w
- arszawa-sj-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236538/ak-legii-warszawa
+ -sj-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236544@wozkosz
@@ -155,8 +179,8 @@ DTSTAMP:20270509T080000Z
 DTSTART:20270509T080000Z
 DTEND:20270509T093000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236544/akademia-m
- lodych-dzikow-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236544/akademia-mlodych-
+ dzikow-warszawa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236547@wozkosz
@@ -164,7 +188,7 @@ DTSTAMP:20270520T150000Z
 DTSTART:20270520T150000Z
 DTEND:20270520T163000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236547/kks-redcit
- y-zyrardow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236547/kks-redcity-zyrar
+ dow-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 END:VCALENDAR

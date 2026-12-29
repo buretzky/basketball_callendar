@@ -9,8 +9,8 @@ DTSTAMP:20261024T100000Z
 DTSTART:20261024T100000Z
 DTEND:20261024T113000Z
 SUMMARY:AZS UW-MBA Warszawa - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236586/azs-uw-mba
- -warszawa-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236586/azs-uw-mba-warsza
+ wa-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236582@wozkosz
@@ -19,8 +19,8 @@ DTSTART:20261115T151500Z
 DTEND:20261115T164500Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Klub Sportowy Greens Sł
  upno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236582/akademia-k
- oszykowki-warriors-warszawa-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236582/akademia-koszykow
+ ki-warriors-warszawa-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236592@wozkosz
@@ -29,8 +29,8 @@ DTSTART:20261122T130000Z
 DTEND:20261122T143000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Akademia Koszykówki Oż
  arów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236592/akademia-k
- oszykowki-warriors-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236592/akademia-koszykow
+ ki-warriors-warszawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236594@wozkosz
@@ -38,8 +38,8 @@ DTSTAMP:20261128T160000Z
 DTSTART:20261128T160000Z
 DTEND:20261128T173000Z
 SUMMARY:GDS Wilki Radzymin - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236594/gds-wilki-
- radzymin-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236594/gds-wilki-radzymi
+ n-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236597@wozkosz
@@ -48,8 +48,8 @@ DTSTART:20261210T171500Z
 DTEND:20261210T184500Z
 SUMMARY:Klub Sportowy Greens Słupno - Akademia Koszykówki Warriors Wars
  zawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236597/klub-sport
- owy-greens-slupno-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236597/klub-sportowy-gre
+ ens-slupno-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236601@wozkosz
@@ -57,8 +57,8 @@ DTSTAMP:20261220T093000Z
 DTSTART:20261220T093000Z
 DTEND:20261220T110000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236601/akademia-k
- oszykowki-warriors-warszawa-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236601/akademia-koszykow
+ ki-warriors-warszawa-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236607@wozkosz
@@ -67,8 +67,14 @@ DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Koszykówki Warriors War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236607/akademia-k
- oszykowki-ozarow-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236607/akademia-koszykowki-ozarow-akademia-koszykowki-warriors-w
+ arszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236609@wozkosz
@@ -76,7 +82,12 @@ DTSTAMP:20270124T153000Z
 DTSTART:20270124T153000Z
 DTEND:20270124T170000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236609/akademia-k
- oszykowki-warriors-warszawa-gds-wilki-radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/236609/akademia-koszykowki-warriors-warszawa-gd
+ s-wilki-radzymin
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

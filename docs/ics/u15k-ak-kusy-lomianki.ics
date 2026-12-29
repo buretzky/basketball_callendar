@@ -9,8 +9,8 @@ DTSTAMP:20261003T100000Z
 DTSTART:20261003T100000Z
 DTEND:20261003T113000Z
 SUMMARY:uks LA BASKET Warszawa - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233507/uks-la-bas
- ket-warszawa-ak-kusy-lomianki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233507/uks-la-basket-war
+ szawa-ak-kusy-lomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233514@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261018T104500Z
 DTSTART:20261018T104500Z
 DTEND:20261018T121500Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233514/mpkk-sokol
- ow-s-a-sokolow-podlaski-ak-kusy-lomianki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233514/mpkk-sokolow-s-a-
+ sokolow-podlaski-ak-kusy-lomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233510@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261028T181500Z
 DTSTART:20261028T181500Z
 DTEND:20261028T194500Z
 SUMMARY:AK Kusy Łomianki - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233510/ak-kusy-lo
- mianki-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233510/ak-kusy-lomianki-
+ gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233522@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261115T150000Z
 DTSTART:20261115T150000Z
 DTEND:20261115T163000Z
 SUMMARY:AK Kusy Łomianki - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233522/ak-kusy-lo
- mianki-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233522/ak-kusy-lomianki-
+ uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233520@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261117T180000Z
 DTSTART:20261117T180000Z
 DTEND:20261117T193000Z
 SUMMARY:MUKS Piaseczno - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233520/muks-piase
- czno-ak-kusy-lomianki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233520/muks-piaseczno-ak
+ -kusy-lomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233525@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261127T153000Z
 DTSTART:20261127T153000Z
 DTEND:20261127T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233525/gkk-grodzi
- sk-mazowiecki-ak-kusy-lomianki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233525/gkk-grodzisk-mazo
+ wiecki-ak-kusy-lomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233529@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261206T120000Z
 DTSTART:20261206T120000Z
 DTEND:20261206T133000Z
 SUMMARY:AK Kusy Łomianki - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233529/ak-kusy-lo
- mianki-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233529/ak-kusy-lomianki-
+ mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233535@wozkosz
@@ -72,7 +72,7 @@ DTSTAMP:20261216T163000Z
 DTSTART:20261216T163000Z
 DTEND:20261216T180000Z
 SUMMARY:AK Kusy Łomianki - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233535/ak-kusy-lo
- mianki-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233535/ak-kusy-lomianki-
+ muks-piaseczno
 END:VEVENT
 END:VCALENDAR

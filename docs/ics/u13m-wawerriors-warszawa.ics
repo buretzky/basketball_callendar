@@ -9,8 +9,8 @@ DTSTAMP:20261018T103000Z
 DTSTART:20261018T103000Z
 DTEND:20261018T120000Z
 SUMMARY:Wawerriors Warszawa - MKS Świt Nowy Dwór Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233286/wawerriors
- -warszawa-mks-swit-nowy-dwor-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233286/wawerriors-warsza
+ wa-mks-swit-nowy-dwor-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233291@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261025T093000Z
 DTSTART:20261025T093000Z
 DTEND:20261025T110000Z
 SUMMARY:Wawerriors Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233291/wawerriors
- -warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233291/wawerriors-warsza
+ wa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233295@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261106T173000Z
 DTSTART:20261106T173000Z
 DTEND:20261106T190000Z
 SUMMARY:MUKS Piaseczno - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233295/muks-piase
- czno-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233295/muks-piaseczno-wa
+ werriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233296@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261122T113000Z
 DTSTART:20261122T113000Z
 DTEND:20261122T130000Z
 SUMMARY:Wawerriors Warszawa - Akademia Młodych Dzików Warszawa White
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233296/wawerriors
- -warszawa-akademia-mlodych-dzikow-warszawa-white
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233296/wawerriors-warsza
+ wa-akademia-mlodych-dzikow-warszawa-white
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233301@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261128T113000Z
 DTSTART:20261128T113000Z
 DTEND:20261128T130000Z
 SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233301/mks-swit-n
- owy-dwor-mazowiecki-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233301/mks-swit-nowy-dwo
+ r-mazowiecki-wawerriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233306@wozkosz
@@ -54,8 +54,11 @@ DTSTAMP:20270109T143000Z
 DTSTART:20270109T143000Z
 DTEND:20270109T160000Z
 SUMMARY:Lajkers - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233306/lajkers-wa
- werriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/233306/lajkers-wawerriors-warszawa
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233310@wozkosz
@@ -63,8 +66,11 @@ DTSTAMP:20270117T123000Z
 DTSTART:20270117T123000Z
 DTEND:20270117T140000Z
 SUMMARY:Wawerriors Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233310/wawerriors
- -warszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/233310/wawerriors-warszawa-muks-piaseczno
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233311@wozkosz
@@ -73,7 +79,10 @@ DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa White - 
  Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233311/akademia-m
- lodych-dzikow-warszawa-white-wawerriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+AO
+ N%2C+Frontowa+2%2C+00-910+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/2
+ 33311/akademia-mlodych-dzikow-warszawa-white-wawerriors-warszawa
+LOCATION:Hala AON\, Frontowa 2\, 00-910 Warszawa
 END:VEVENT
 END:VCALENDAR

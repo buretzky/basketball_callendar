@@ -9,8 +9,8 @@ DTSTAMP:20261129T140000Z
 DTSTART:20261129T140000Z
 DTEND:20261129T153000Z
 SUMMARY:Team Tigers Radom - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239019/team-tiger
- s-radom-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239019/team-tigers-radom
+ -akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239022@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261212T161500Z
 DTSTART:20261212T161500Z
 DTEND:20261212T174500Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239022/akademia-k
- oszykowki-ozarow-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239022/akademia-koszykow
+ ki-ozarow-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239028@wozkosz
@@ -27,8 +27,13 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:MKS Ochota Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239028/mks-ochota
- -warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/239028/mks-ochota-warszawa-a
+ kademia-koszykowki-ozarow
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239029@wozkosz
@@ -36,8 +41,11 @@ DTSTAMP:20270124T163000Z
 DTSTART:20270124T163000Z
 DTEND:20270124T180000Z
 SUMMARY:MUKS Piaseczno - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239029/muks-piase
- czno-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239029/muks-piaseczno-akademia-koszykowki-ozarow
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239036@wozkosz
@@ -45,8 +53,8 @@ DTSTAMP:20270220T113000Z
 DTSTART:20270220T113000Z
 DTEND:20270220T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - GKK Grodzisk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239036/akademia-k
- oszykowki-ozarow-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239036/akademia-koszykow
+ ki-ozarow-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239038@wozkosz
@@ -54,8 +62,11 @@ DTSTAMP:20270304T153000Z
 DTSTART:20270304T153000Z
 DTEND:20270304T170000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239038/kks-redcit
- y-zyrardow-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239038/kks-redcity-zyrardow-akademia-koszykowki-ozarow
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239043@wozkosz
@@ -63,7 +74,7 @@ DTSTAMP:20270313T113000Z
 DTSTART:20270313T113000Z
 DTEND:20270313T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239043/akademia-k
- oszykowki-ozarow-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239043/akademia-koszykow
+ ki-ozarow-mks-grojec
 END:VEVENT
 END:VCALENDAR

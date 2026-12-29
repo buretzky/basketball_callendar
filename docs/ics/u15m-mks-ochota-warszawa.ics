@@ -9,8 +9,8 @@ DTSTAMP:20260910T170000Z
 DTSTART:20260910T170000Z
 DTEND:20260910T183000Z
 SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225948/muks-piase
- czno-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225948/muks-piaseczno-mk
+ s-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225951@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T140000Z
 DTSTART:20260912T140000Z
 DTEND:20260912T153000Z
 SUMMARY:SKS Basket Siedlce - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225951/sks-basket
- -siedlce-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225951/sks-basket-siedlc
+ e-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225949@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260913T080000Z
 DTSTART:20260913T080000Z
 DTEND:20260913T093000Z
 SUMMARY:MKS Ochota Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225949/mks-ochota
- -warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225949/mks-ochota-warsza
+ wa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225954@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20260913T130000Z
 DTSTART:20260913T130000Z
 DTEND:20260913T143000Z
 SUMMARY:KKS Polonia Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225954/kks-poloni
- a-warszawa-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225954/kks-polonia-warsz
+ awa-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234049@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20260926T081500Z
 DTSTART:20260926T081500Z
 DTEND:20260926T094500Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234049/akademia-m
- lodych-dzikow-warszawa-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234049/akademia-mlodych-
+ dzikow-warszawa-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234054@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261004T083000Z
 DTSTART:20261004T083000Z
 DTEND:20261004T100000Z
 SUMMARY:MKS Pruszków - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234054/mks-pruszk
- ow-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234054/mks-pruszkow-mks-
+ ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234059@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261011T140000Z
 DTSTART:20261011T140000Z
 DTEND:20261011T153000Z
 SUMMARY:Warsaw Basketball Elite - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234059/warsaw-bas
- ketball-elite-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234059/warsaw-basketball
+ -elite-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234074@wozkosz
@@ -73,8 +73,8 @@ DTSTART:20261020T180000Z
 DTEND:20261020T193000Z
 SUMMARY:MKS Ochota Warszawa - CarGlass Akademia Koszykówki HydroTruck Ra
  dom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234074/mks-ochota
- -warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234074/mks-ochota-warsza
+ wa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234069@wozkosz
@@ -82,8 +82,8 @@ DTSTAMP:20261025T180000Z
 DTSTART:20261025T180000Z
 DTEND:20261025T193000Z
 SUMMARY:AK Legii Warszawa SJ - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234069/ak-legii-w
- arszawa-sj-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234069/ak-legii-warszawa
+ -sj-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234094@wozkosz
@@ -91,8 +91,8 @@ DTSTAMP:20261027T190000Z
 DTSTART:20261027T190000Z
 DTEND:20261027T203000Z
 SUMMARY:MKS Ochota Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234094/mks-ochota
- -warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234094/mks-ochota-warsza
+ wa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234064@wozkosz
@@ -100,8 +100,8 @@ DTSTAMP:20261103T190000Z
 DTSTART:20261103T190000Z
 DTEND:20261103T203000Z
 SUMMARY:MKS Ochota Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234064/mks-ochota
- -warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234064/mks-ochota-warsza
+ wa-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234079@wozkosz
@@ -109,8 +109,8 @@ DTSTAMP:20261114T140000Z
 DTSTART:20261114T140000Z
 DTEND:20261114T153000Z
 SUMMARY:Wawerriors Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234079/wawerriors
- -warszawa-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234079/wawerriors-warsza
+ wa-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234084@wozkosz
@@ -118,8 +118,8 @@ DTSTAMP:20261122T093000Z
 DTSTART:20261122T093000Z
 DTEND:20261122T110000Z
 SUMMARY:MKS Ochota Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234084/mks-ochota
- -warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234084/mks-ochota-warsza
+ wa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234099@wozkosz
@@ -127,8 +127,8 @@ DTSTAMP:20261201T190000Z
 DTSTART:20261201T190000Z
 DTEND:20261201T203000Z
 SUMMARY:MKS Pruszków - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234099/mks-pruszk
- ow-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234099/mks-pruszkow-mks-
+ ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234089@wozkosz
@@ -136,8 +136,8 @@ DTSTAMP:20261206T083000Z
 DTSTART:20261206T083000Z
 DTEND:20261206T100000Z
 SUMMARY:uks LA BASKET Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234089/uks-la-bas
- ket-warszawa-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234089/uks-la-basket-war
+ szawa-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234104@wozkosz
@@ -145,8 +145,13 @@ DTSTAMP:20270103T090000Z
 DTSTART:20270103T090000Z
 DTEND:20270103T103000Z
 SUMMARY:MKS Ochota Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234104/mks-ochota
- -warszawa-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/234104/mks-ochota-warszawa-w
+ arsaw-basketball-elite
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234109@wozkosz
@@ -154,8 +159,12 @@ DTSTAMP:20270110T150000Z
 DTSTART:20270110T150000Z
 DTEND:20270110T163000Z
 SUMMARY:Akademia Koszykówki Komorów - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234109/akademia-k
- oszykowki-komorow-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/234109/akademia-koszykowki-komorow-mks-ochota-
+ warszawa
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234114@wozkosz
@@ -163,8 +172,13 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:MKS Ochota Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234114/mks-ochota
- -warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/234114/mks-ochota-warszawa-a
+ k-legii-warszawa-sj
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234119@wozkosz
@@ -173,8 +187,13 @@ DTSTART:20270123T140000Z
 DTEND:20270123T153000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MKS Ochota Warsz
  awa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234119/carglass-a
- kademia-koszykowki-hydrotruck-radom-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/234119/carglass-akademia-koszyko
+ wki-hydrotruck-radom-mks-ochota-warszawa
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234124@wozkosz
@@ -182,8 +201,13 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:MKS Ochota Warszawa - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234124/mks-ochota
- -warszawa-wawerriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/234124/mks-ochota-warszawa-w
+ awerriors-warszawa
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234129@wozkosz
@@ -191,8 +215,13 @@ DTSTAMP:20270227T090000Z
 DTSTART:20270227T090000Z
 DTEND:20270227T103000Z
 SUMMARY:MUKS Basket Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234129/muks-baske
- t-warszawa-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/234129/muks-basket-warszawa-
+ mks-ochota-warszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234134@wozkosz
@@ -200,7 +229,12 @@ DTSTAMP:20270307T090000Z
 DTSTART:20270307T090000Z
 DTEND:20270307T103000Z
 SUMMARY:MKS Ochota Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234134/mks-ochota
- -warszawa-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/234134/mks-ochota-warszawa-u
+ ks-la-basket-warszawa
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 END:VCALENDAR

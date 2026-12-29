@@ -9,8 +9,8 @@ DTSTAMP:20260926T100000Z
 DTSTART:20260926T100000Z
 DTEND:20260926T113000Z
 SUMMARY:MKS Ochota Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225906/mks-ochota
- -warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225906/mks-ochota-warsza
+ wa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225908@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260926T143000Z
 DTSTART:20260926T143000Z
 DTEND:20260926T160000Z
 SUMMARY:MKS Pruszków - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225908/mks-pruszk
- ow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225908/mks-pruszkow-muks
+ -piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225909@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260927T080000Z
 DTSTART:20260927T080000Z
 DTEND:20260927T093000Z
 SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225909/mks-pruszk
- ow-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225909/mks-pruszkow-akad
+ emia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236469@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261021T163000Z
 DTSTART:20261021T163000Z
 DTEND:20261021T180000Z
 SUMMARY:MKS Pruszków - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236469/mks-pruszk
- ow-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236469/mks-pruszkow-polo
+ nia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236462@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261028T173000Z
 DTSTART:20261028T173000Z
 DTEND:20261028T190000Z
 SUMMARY:MKS Pruszków - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236462/mks-pruszk
- ow-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236462/mks-pruszkow-ak-l
+ egii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236473@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261112T160000Z
 DTSTART:20261112T160000Z
 DTEND:20261112T173000Z
 SUMMARY:KKS RedCity Żyrardów - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236473/kks-redcit
- y-zyrardow-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236473/kks-redcity-zyrar
+ dow-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236478@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261118T173000Z
 DTSTART:20261118T173000Z
 DTEND:20261118T190000Z
 SUMMARY:MKS Pruszków - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236478/mks-pruszk
- ow-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236478/mks-pruszkow-wars
+ aw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236484@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T130000Z
 DTSTART:20261129T130000Z
 DTEND:20261129T143000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236484/akademia-m
- lodych-dzikow-warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236484/akademia-mlodych-
+ dzikow-warszawa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236495@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261223T083000Z
 DTSTART:20261223T083000Z
 DTEND:20261223T100000Z
 SUMMARY:Akademia Koszykówki Komorów - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236495/akademia-k
- oszykowki-komorow-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236495/akademia-koszykow
+ ki-komorow-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236487@wozkosz
@@ -90,8 +90,11 @@ DTSTAMP:20270109T163000Z
 DTSTART:20270109T163000Z
 DTEND:20270109T180000Z
 SUMMARY:Lajkers - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236487/lajkers-mk
- s-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/236487/lajkers-mks-pruszkow
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236496@wozkosz
@@ -99,8 +102,11 @@ DTSTAMP:20270110T100000Z
 DTSTART:20270110T100000Z
 DTEND:20270110T113000Z
 SUMMARY:MKS Piotrówka Radom - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236496/mks-piotro
- wka-radom-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/236496/mks-piotrowka-radom-mks-pruszkow
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236505@wozkosz
@@ -108,8 +114,11 @@ DTSTAMP:20270113T173000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T190000Z
 SUMMARY:MKS Pruszków - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236505/mks-pruszk
- ow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236505/mks-pruszkow-muks-basket-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236507@wozkosz
@@ -117,8 +126,8 @@ DTSTAMP:20270120T153000Z
 DTSTART:20270120T153000Z
 DTEND:20270120T170000Z
 SUMMARY:AK Legii Warszawa SJ - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236507/ak-legii-w
- arszawa-sj-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236507/ak-legii-warszawa
+ -sj-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236514@wozkosz
@@ -126,8 +135,12 @@ DTSTAMP:20270220T090000Z
 DTSTART:20270220T090000Z
 DTEND:20270220T103000Z
 SUMMARY:Polonia Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236514/polonia-wa
- rszawa-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/236514/polonia-warszawa-mks-pruszkow
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236518@wozkosz
@@ -135,8 +148,11 @@ DTSTAMP:20270224T173000Z
 DTSTART:20270224T173000Z
 DTEND:20270224T190000Z
 SUMMARY:MKS Pruszków - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236518/mks-pruszk
- ow-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236518/mks-pruszkow-kks-redcity-zyrardow
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236523@wozkosz
@@ -144,8 +160,13 @@ DTSTAMP:20270312T230000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236523/warsaw-bas
- ketball-select-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236523/warsaw-basketball-select-mks-prus
+ zkow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236529@wozkosz
@@ -153,8 +174,8 @@ DTSTAMP:20270317T173000Z
 DTSTART:20270317T173000Z
 DTEND:20270317T190000Z
 SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236529/mks-pruszk
- ow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236529/mks-pruszkow-akad
+ emia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236532@wozkosz
@@ -162,8 +183,8 @@ DTSTAMP:20270404T083000Z
 DTSTART:20270404T083000Z
 DTEND:20270404T100000Z
 SUMMARY:MKS Pruszków - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236532/mks-pruszk
- ow-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236532/mks-pruszkow-lajk
+ ers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236540@wozkosz
@@ -171,8 +192,8 @@ DTSTAMP:20270414T163000Z
 DTSTART:20270414T163000Z
 DTEND:20270414T180000Z
 SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236540/mks-pruszk
- ow-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236540/mks-pruszkow-akad
+ emia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236541@wozkosz
@@ -180,8 +201,8 @@ DTSTAMP:20270505T163000Z
 DTSTART:20270505T163000Z
 DTEND:20270505T180000Z
 SUMMARY:MKS Pruszków - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236541/mks-pruszk
- ow-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236541/mks-pruszkow-mks-
+ piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236550@wozkosz
@@ -189,7 +210,7 @@ DTSTAMP:20270522T100000Z
 DTSTART:20270522T100000Z
 DTEND:20270522T113000Z
 SUMMARY:MUKS Basket Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236550/muks-baske
- t-warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236550/muks-basket-warsz
+ awa-mks-pruszkow
 END:VEVENT
 END:VCALENDAR

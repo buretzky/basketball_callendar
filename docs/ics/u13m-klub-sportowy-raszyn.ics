@@ -9,8 +9,8 @@ DTSTAMP:20261025T150000Z
 DTSTART:20261025T150000Z
 DTEND:20261025T163000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233262/uks-olimpi
- jczyk-2008-mszczonow-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233262/uks-olimpijczyk-2
+ 008-mszczonow-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233258@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261028T180000Z
 DTSTART:20261028T180000Z
 DTEND:20261028T193000Z
 SUMMARY:Klub Sportowy Raszyn - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233258/klub-sport
- owy-raszyn-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233258/klub-sportowy-ras
+ zyn-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233263@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261108T080000Z
 DTSTART:20261108T080000Z
 DTEND:20261108T093000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233263/akademia-m
- lodych-dzikow-warszawa-orange-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233263/akademia-mlodych-
+ dzikow-warszawa-orange-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233268@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261122T100000Z
 DTSTART:20261122T100000Z
 DTEND:20261122T113000Z
 SUMMARY:Klub Sportowy Raszyn - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233268/klub-sport
- owy-raszyn-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233268/klub-sportowy-ras
+ zyn-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233273@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261210T173000Z
 DTSTART:20261210T173000Z
 DTEND:20261210T190000Z
 SUMMARY:MUKS Pivot Piastów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233273/muks-pivot
- -piastow-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233273/muks-pivot-piasto
+ w-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233277@wozkosz
@@ -54,8 +54,11 @@ DTSTAMP:20270109T100000Z
 DTSTART:20270109T100000Z
 DTEND:20270109T113000Z
 SUMMARY:Klub Sportowy Raszyn - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233277/klub-sport
- owy-raszyn-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Sportu+Raszyn%2C+ul.+Sportowa+30%2C+05-090+Raszyn
+Szczegóły: https://w
+ ozkosz.pl/mecz/233277/klub-sportowy-raszyn-uks-olimpijczyk-2008-mszczonow
+LOCATION:Centrum Sportu Raszyn\, ul. Sportowa 30\, 05-090 Raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233278@wozkosz
@@ -63,8 +66,12 @@ DTSTAMP:20270116T130000Z
 DTSTART:20270116T130000Z
 DTEND:20270116T143000Z
 SUMMARY:Klub Sportowy Raszyn - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233278/klub-sport
- owy-raszyn-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Sportu+Raszyn%2C+ul.+Sportowa+30%2C+05-090+Raszyn
+Szczegóły: https://w
+ ozkosz.pl/mecz/233278/klub-sportowy-raszyn-akademia-mlodych-dzikow-warsza
+ wa-orange
+LOCATION:Centrum Sportu Raszyn\, ul. Sportowa 30\, 05-090 Raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233283@wozkosz
@@ -72,7 +79,10 @@ DTSTAMP:20270124T093000Z
 DTSTART:20270124T093000Z
 DTEND:20270124T110000Z
 SUMMARY:KKS RedCity Żyrardów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233283/kks-redcit
- y-zyrardow-klub-sportowy-raszyn
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/233283/kks-redcity-zyrardow-klub-sportowy-raszyn
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 END:VCALENDAR

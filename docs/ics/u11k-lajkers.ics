@@ -9,8 +9,8 @@ DTSTAMP:20261122T113000Z
 DTSTART:20261122T113000Z
 DTEND:20261122T130000Z
 SUMMARY:Lajkers - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239077/lajkers-uk
- s-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239077/lajkers-uks-hurag
+ an-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239079@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261212T103000Z
 DTSTART:20261212T103000Z
 DTEND:20261212T120000Z
 SUMMARY:Wawerians Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239079/wawerians-
- warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239079/wawerians-warszaw
+ a-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239090@wozkosz
@@ -27,8 +27,11 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:uks LA BASKET Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239090/uks-la-bas
- ket-warszawa-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239090/uks-la-basket-warszawa-lajkers
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239086@wozkosz
@@ -36,8 +39,11 @@ DTSTAMP:20270117T093000Z
 DTSTART:20270117T093000Z
 DTEND:20270117T110000Z
 SUMMARY:Lajkers - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239086/lajkers-or
- ly-basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/239086/lajkers-orly-basketu
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239095@wozkosz
@@ -45,8 +51,11 @@ DTSTAMP:20270124T123000Z
 DTSTART:20270124T123000Z
 DTEND:20270124T140000Z
 SUMMARY:Lajkers - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239095/lajkers-ak
- -kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239095/lajkers-ak-kusy-lomianki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239101@wozkosz
@@ -54,8 +63,11 @@ DTSTAMP:20270218T173000Z
 DTSTART:20270218T173000Z
 DTEND:20270218T190000Z
 SUMMARY:Ks Trójka Żyrardów - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239101/ks-trojka-
- zyrardow-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239101/ks-trojka-zyrardow-lajkers
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239104@wozkosz
@@ -63,8 +75,11 @@ DTSTAMP:20270227T230000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:(godzina nieustalona) Lajkers - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239104/lajkers-uk
- s-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239104/lajkers-uks-4-lomza
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239112@wozkosz
@@ -72,7 +87,12 @@ DTSTAMP:20270307T120000Z
 DTSTART:20270307T120000Z
 DTEND:20270307T133000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239112/mpkk-sokol
- ow-s-a-sokolow-podlaski-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/239112/mpkk-sokolow-s-a-sokolow-
+ podlaski-lajkers
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 END:VCALENDAR

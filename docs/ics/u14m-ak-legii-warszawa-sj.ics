@@ -9,8 +9,8 @@ DTSTAMP:20261030T183000Z
 DTSTART:20261030T183000Z
 DTEND:20261030T200000Z
 SUMMARY:AK Legii Warszawa SJ - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235876/ak-legii-w
- arszawa-sj-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235876/ak-legii-warszawa
+ -sj-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235878@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261108T123000Z
 DTSTART:20261108T123000Z
 DTEND:20261108T140000Z
 SUMMARY:AZS UW-MBA Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235878/azs-uw-mba
- -warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235878/azs-uw-mba-warsza
+ wa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235889@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261108T170000Z
 DTSTART:20261108T170000Z
 DTEND:20261108T183000Z
 SUMMARY:Akademia Koszykówki Komorów - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235889/akademia-k
- oszykowki-komorow-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235889/akademia-koszykow
+ ki-komorow-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235894@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261114T123000Z
 DTSTART:20261114T123000Z
 DTEND:20261114T140000Z
 SUMMARY:AK Legii Warszawa SJ - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235894/ak-legii-w
- arszawa-sj-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235894/ak-legii-warszawa
+ -sj-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235900@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261122T111500Z
 DTSTART:20261122T111500Z
 DTEND:20261122T124500Z
 SUMMARY:Warsaw Basketball Elite - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235900/warsaw-bas
- ketball-elite-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235900/warsaw-basketball
+ -elite-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235885@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261126T160000Z
 DTSTART:20261126T160000Z
 DTEND:20261126T173000Z
 SUMMARY:AK Legii Warszawa SJ - Trybański Basketball Academy
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235885/ak-legii-w
- arszawa-sj-trybanski-basketball-academy
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235885/ak-legii-warszawa
+ -sj-trybanski-basketball-academy
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235911@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261213T132000Z
 DTSTART:20261213T132000Z
 DTEND:20261213T145000Z
 SUMMARY:UKS Białołęka Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235911/uks-bialol
- eka-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235911/uks-bialoleka-war
+ szawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235903@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261217T180000Z
 DTSTART:20261217T180000Z
 DTEND:20261217T193000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235903/ak-legii-w
- arszawa-sj-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235903/ak-legii-warszawa
+ -sj-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235912@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261219T093000Z
 DTSTART:20261219T093000Z
 DTEND:20261219T110000Z
 SUMMARY:AK Legii Warszawa SJ - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235912/ak-legii-w
- arszawa-sj-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235912/ak-legii-warszawa
+ -sj-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235923@wozkosz
@@ -90,8 +90,13 @@ DTSTAMP:20270116T140000Z
 DTSTART:20270116T140000Z
 DTEND:20270116T153000Z
 SUMMARY:AK Legii Warszawa SJ - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235923/ak-legii-w
- arszawa-sj-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235923/ak-legii-warszawa-sj-azs
+ -uw-mba-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235921@wozkosz
@@ -99,8 +104,11 @@ DTSTAMP:20270119T170000Z
 DTSTART:20270119T170000Z
 DTEND:20270119T183000Z
 SUMMARY:MKS Grójec - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235921/mks-grojec
- -ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/235921/mks-grojec-ak-legii-warszawa-sj
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235930@wozkosz
@@ -108,8 +116,13 @@ DTSTAMP:20270120T180000Z
 DTSTART:20270120T180000Z
 DTEND:20270120T193000Z
 SUMMARY:Trybański Basketball Academy - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235930/trybanski-
- basketball-academy-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szko%C5%82y+Podstawowej+nr+364%2C+ul.+Andriollego+1%2C+01-494+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235930/trybanski-basketball-aca
+ demy-ak-legii-warszawa-sj
+LOCATION:Hala Sportowa Szkoły Podstawowej nr 364\, ul. Andriollego 1\, 0
+ 1-494 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235934@wozkosz
@@ -117,8 +130,13 @@ DTSTAMP:20270220T140000Z
 DTSTART:20270220T140000Z
 DTEND:20270220T153000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235934/ak-legii-w
- arszawa-sj-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235934/ak-legii-warszawa-sj-aka
+ demia-koszykowki-komorow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235939@wozkosz
@@ -126,8 +144,13 @@ DTSTAMP:20270228T110000Z
 DTSTART:20270228T110000Z
 DTEND:20270228T123000Z
 SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235939/muks-baske
- t-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/235939/muks-basket-warszawa-
+ ak-legii-warszawa-sj
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235945@wozkosz
@@ -135,8 +158,13 @@ DTSTAMP:20270306T140000Z
 DTSTART:20270306T140000Z
 DTEND:20270306T153000Z
 SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235945/ak-legii-w
- arszawa-sj-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235945/ak-legii-warszawa-sj-war
+ saw-basketball-elite
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235948@wozkosz
@@ -145,8 +173,8 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - AK Leg
  ii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235948/akademia-m
- lodych-dzikow-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235948/akademia-mlodych-
+ dzikow-warszawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235956@wozkosz
@@ -154,8 +182,8 @@ DTSTAMP:20270417T130000Z
 DTSTART:20270417T130000Z
 DTEND:20270417T143000Z
 SUMMARY:AK Legii Warszawa SJ - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235956/ak-legii-w
- arszawa-sj-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235956/ak-legii-warszawa
+ -sj-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235957@wozkosz
@@ -163,7 +191,7 @@ DTSTAMP:20270423T150000Z
 DTSTART:20270423T150000Z
 DTEND:20270423T163000Z
 SUMMARY:KKS RedCity Żyrardów - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235957/kks-redcit
- y-zyrardow-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235957/kks-redcity-zyrar
+ dow-ak-legii-warszawa-sj
 END:VEVENT
 END:VCALENDAR

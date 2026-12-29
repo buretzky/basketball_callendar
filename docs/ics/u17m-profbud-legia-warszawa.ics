@@ -9,8 +9,8 @@ DTSTAMP:20260911T173000Z
 DTSTART:20260911T173000Z
 DTEND:20260911T190000Z
 SUMMARY:Profbud Legia Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225519/profbud-le
- gia-warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225519/profbud-legia-war
+ szawa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225521@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T113000Z
 DTSTART:20260912T113000Z
 DTEND:20260912T130000Z
 SUMMARY:RKS Skra Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225521/rks-skra-w
- arszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225521/rks-skra-warszawa
+ -profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225523@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260913T113000Z
 DTSTART:20260913T113000Z
 DTEND:20260913T130000Z
 SUMMARY:Profbud Legia Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225523/profbud-le
- gia-warszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225523/profbud-legia-war
+ szawa-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232957@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20260927T151500Z
 DTSTART:20260927T151500Z
 DTEND:20260927T164500Z
 SUMMARY:Polonia Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232957/polonia-wa
- rszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232957/polonia-warszawa-
+ profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232960@wozkosz
@@ -46,8 +46,8 @@ DTSTART:20261004T140000Z
 DTEND:20261004T153000Z
 SUMMARY:Profbud Legia Warszawa - CarGlass Akademia Koszykówki HydroTruck
   Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232960/profbud-le
- gia-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232960/profbud-legia-war
+ szawa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232968@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261011T080000Z
 DTSTART:20261011T080000Z
 DTEND:20261011T093000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232968/gim92-azs-
- uw-mba-warszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232968/gim92-azs-uw-mba-
+ warszawa-profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232969@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261023T151000Z
 DTSTART:20261023T151000Z
 DTEND:20261023T164000Z
 SUMMARY:RKS Skra Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232969/rks-skra-w
- arszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232969/rks-skra-warszawa
+ -profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232978@wozkosz
@@ -73,8 +73,8 @@ DTSTAMP:20261025T170000Z
 DTSTART:20261025T170000Z
 DTEND:20261025T183000Z
 SUMMARY:PGE Znicz Basket Pruszków - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232978/pge-znicz-
- basket-pruszkow-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232978/pge-znicz-basket-
+ pruszkow-profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232980@wozkosz
@@ -82,8 +82,8 @@ DTSTAMP:20261108T133000Z
 DTSTART:20261108T133000Z
 DTEND:20261108T150000Z
 SUMMARY:KKS Polonia I Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232980/kks-poloni
- a-i-warszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232980/kks-polonia-i-war
+ szawa-profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232987@wozkosz
@@ -91,8 +91,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:Profbud Legia Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232987/profbud-le
- gia-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232987/profbud-legia-war
+ szawa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232991@wozkosz
@@ -100,8 +100,8 @@ DTSTAMP:20261121T180000Z
 DTSTART:20261121T180000Z
 DTEND:20261121T193000Z
 SUMMARY:Profbud Legia Warszawa - KS Legion Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232991/profbud-le
- gia-warszawa-ks-legion-legionowo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232991/profbud-legia-war
+ szawa-ks-legion-legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233002@wozkosz
@@ -109,8 +109,8 @@ DTSTAMP:20261206T100000Z
 DTSTART:20261206T100000Z
 DTEND:20261206T113000Z
 SUMMARY:Profbud Legia Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233002/profbud-le
- gia-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233002/profbud-legia-war
+ szawa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232996@wozkosz
@@ -118,8 +118,8 @@ DTSTAMP:20261209T191500Z
 DTSTART:20261209T191500Z
 DTEND:20261209T204500Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232996/akademia-k
- oszykowki-komorow-ozarow-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232996/akademia-koszykow
+ ki-komorow-ozarow-profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233005@wozkosz
@@ -128,8 +128,8 @@ DTSTART:20261213T100000Z
 DTEND:20261213T113000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Profbud Legia Wa
  rszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233005/carglass-a
- kademia-koszykowki-hydrotruck-radom-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233005/carglass-akademia
+ -koszykowki-hydrotruck-radom-profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233013@wozkosz
@@ -137,8 +137,8 @@ DTSTAMP:20261220T090000Z
 DTSTART:20261220T090000Z
 DTEND:20261220T103000Z
 SUMMARY:Profbud Legia Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233013/profbud-le
- gia-warszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233013/profbud-legia-war
+ szawa-gim92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233014@wozkosz
@@ -146,8 +146,13 @@ DTSTAMP:20270103T090000Z
 DTSTART:20270103T090000Z
 DTEND:20270103T103000Z
 SUMMARY:Profbud Legia Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233014/profbud-le
- gia-warszawa-rks-skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/233014/profbud-legia-warszawa-rks-skra-
+ warszawa
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233023@wozkosz
@@ -155,8 +160,13 @@ DTSTAMP:20270109T143000Z
 DTSTART:20270109T143000Z
 DTEND:20270109T160000Z
 SUMMARY:Profbud Legia Warszawa - PGE Znicz Basket Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233023/profbud-le
- gia-warszawa-pge-znicz-basket-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/233023/profbud-legia-warszawa-pge-znicz
+ -basket-pruszkow
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233025@wozkosz
@@ -164,8 +174,13 @@ DTSTAMP:20270117T100000Z
 DTSTART:20270117T100000Z
 DTEND:20270117T113000Z
 SUMMARY:Profbud Legia Warszawa - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233025/profbud-le
- gia-warszawa-kks-polonia-i-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/233025/profbud-legia-warszawa-kks-polon
+ ia-i-warszawa
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233032@wozkosz
@@ -173,8 +188,12 @@ DTSTAMP:20270124T110000Z
 DTSTART:20270124T110000Z
 DTEND:20270124T123000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233032/akademia-m
- lodych-dzikow-warszawa-profbud-legia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/233032/akademia-mlodych-dzikow-warszawa-profbud-
+ legia-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233036@wozkosz
@@ -183,8 +202,13 @@ DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:(godzina nieustalona) KS Legion Legionowo - Profbud Legia Warszaw
  a
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233036/ks-legion-
- legionowo-profbud-legia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/233036/ks-legion-legionowo-profbud-legi
+ a-warszawa
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233041@wozkosz
@@ -192,7 +216,12 @@ DTSTAMP:20270227T090000Z
 DTSTART:20270227T090000Z
 DTEND:20270227T103000Z
 SUMMARY:Profbud Legia Warszawa - Akademia Koszykówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233041/profbud-le
- gia-warszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/233041/profbud-legia-warszawa-akademia-koszykowki-komorow-ozarow
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 END:VCALENDAR

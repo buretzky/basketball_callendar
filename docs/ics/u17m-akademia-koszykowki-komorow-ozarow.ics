@@ -10,8 +10,8 @@ DTSTART:20261030T180000Z
 DTEND:20261030T193000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - PGE Znicz Basket Prusz
  ków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232956/akademia-k
- oszykowki-komorow-ozarow-pge-znicz-basket-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232956/akademia-koszykow
+ ki-komorow-ozarow-pge-znicz-basket-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232965@wozkosz
@@ -20,8 +20,8 @@ DTSTART:20261031T180000Z
 DTEND:20261031T193000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - Akademia Młodych Dzik
  ów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232965/akademia-k
- oszykowki-komorow-ozarow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232965/akademia-koszykow
+ ki-komorow-ozarow-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232962@wozkosz
@@ -29,8 +29,8 @@ DTSTAMP:20261103T152000Z
 DTSTART:20261103T152000Z
 DTEND:20261103T165000Z
 SUMMARY:KKS Polonia I Warszawa - Akademia Koszykówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232962/kks-poloni
- a-i-warszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232962/kks-polonia-i-war
+ szawa-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232973@wozkosz
@@ -38,8 +38,8 @@ DTSTAMP:20261104T181500Z
 DTSTART:20261104T181500Z
 DTEND:20261104T194500Z
 SUMMARY:KS Legion Legionowo - Akademia Koszykówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232973/ks-legion-
- legionowo-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232973/ks-legion-legiono
+ wo-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232983@wozkosz
@@ -47,8 +47,8 @@ DTSTAMP:20261108T090000Z
 DTSTART:20261108T090000Z
 DTEND:20261108T103000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232983/akademia-k
- oszykowki-komorow-ozarow-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232983/akademia-koszykow
+ ki-komorow-ozarow-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232974@wozkosz
@@ -56,8 +56,8 @@ DTSTAMP:20261118T163000Z
 DTSTART:20261118T163000Z
 DTEND:20261118T180000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232974/akademia-k
- oszykowki-komorow-ozarow-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232974/akademia-koszykow
+ ki-komorow-ozarow-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232985@wozkosz
@@ -66,8 +66,8 @@ DTSTART:20261203T171500Z
 DTEND:20261203T184500Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Akademia Koszyk
  ówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232985/carglass-a
- kademia-koszykowki-hydrotruck-radom-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232985/carglass-akademia
+ -koszykowki-hydrotruck-radom-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232996@wozkosz
@@ -75,8 +75,8 @@ DTSTAMP:20261209T191500Z
 DTSTART:20261209T191500Z
 DTEND:20261209T204500Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232996/akademia-k
- oszykowki-komorow-ozarow-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232996/akademia-koszykow
+ ki-komorow-ozarow-profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233010@wozkosz
@@ -85,8 +85,8 @@ DTSTART:20261220T110000Z
 DTEND:20261220T123000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Komoró
  w - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233010/akademia-m
- lodych-dzikow-warszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233010/akademia-mlodych-
+ dzikow-warszawa-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232992@wozkosz
@@ -95,8 +95,8 @@ DTSTART:20261222T164500Z
 DTEND:20261222T181500Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - Akademia Koszykówki Komorów - Oż
  arów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232992/gim92-azs-
- uw-mba-warszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232992/gim92-azs-uw-mba-
+ warszawa-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233001@wozkosz
@@ -105,8 +105,8 @@ DTSTART:20261223T130000Z
 DTEND:20261223T143000Z
 SUMMARY:PGE Znicz Basket Pruszków - Akademia Koszykówki Komorów - Oża
  rów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233001/pge-znicz-
- basket-pruszkow-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233001/pge-znicz-basket-
+ pruszkow-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233018@wozkosz
@@ -114,8 +114,13 @@ DTSTAMP:20270102T090000Z
 DTSTART:20270102T090000Z
 DTEND:20270102T103000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - KS Legion Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233018/akademia-k
- oszykowki-komorow-ozarow-ks-legion-legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/233018/akademia-koszykowki-komorow-ozarow-ks-legion-legionowo
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233019@wozkosz
@@ -123,8 +128,13 @@ DTSTAMP:20270115T173000Z
 DTSTART:20270115T173000Z
 DTEND:20270115T190000Z
 SUMMARY:RKS Skra Warszawa - Akademia Koszykówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233019/rks-skra-w
- arszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/233019/rk
+ s-skra-warszawa-akademia-koszykowki-komorow-ozarow
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233028@wozkosz
@@ -132,8 +142,13 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:Polonia Warszawa - Akademia Koszykówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233028/polonia-wa
- rszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/233028/polonia-warszawa-akademia-koszykowki-ko
+ morow-ozarow
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233007@wozkosz
@@ -141,8 +156,12 @@ DTSTAMP:20270120T163000Z
 DTSTART:20270120T163000Z
 DTEND:20270120T180000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233007/akademia-k
- oszykowki-komorow-ozarow-kks-polonia-i-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/233007/akademia-koszykowki-komorow-ozarow-kks-
+ polonia-i-warszawa
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233030@wozkosz
@@ -151,8 +170,14 @@ DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - CarGlass Akademia Kosz
  ykówki HydroTruck Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233030/akademia-k
- oszykowki-komorow-ozarow-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/233030/akademia-koszykowki-komorow-ozarow-carglass-akademia-kosz
+ ykowki-hydrotruck-radom
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233037@wozkosz
@@ -161,8 +186,12 @@ DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - GIM92 - AZS UW MBA War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233037/akademia-k
- oszykowki-komorow-ozarow-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/233037/akademia-koszykowki-komorow-ozarow-gim92-azs-u
+ w-mba-warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233041@wozkosz
@@ -170,7 +199,12 @@ DTSTAMP:20270227T090000Z
 DTSTART:20270227T090000Z
 DTEND:20270227T103000Z
 SUMMARY:Profbud Legia Warszawa - Akademia Koszykówki Komorów - Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233041/profbud-le
- gia-warszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/233041/profbud-legia-warszawa-akademia-koszykowki-komorow-ozarow
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 END:VCALENDAR

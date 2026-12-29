@@ -9,8 +9,8 @@ DTSTAMP:20261003T122500Z
 DTSTART:20261003T122500Z
 DTEND:20261003T135500Z
 SUMMARY:UKS Białołęka Warszawa - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233316/uks-bialol
- eka-warszawa-wawerians-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233316/uks-bialoleka-war
+ szawa-wawerians-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233321@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261017T163000Z
 DTSTART:20261017T163000Z
 DTEND:20261017T180000Z
 SUMMARY:UKS Białołęka Warszawa - KS Trójka Żyradów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233321/uks-bialol
- eka-warszawa-ks-trojka-zyradow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233321/uks-bialoleka-war
+ szawa-ks-trojka-zyradow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233318@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261023T130000Z
 DTSTART:20261023T130000Z
 DTEND:20261023T143000Z
 SUMMARY:Orły Basketu - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233318/orly-baske
- tu-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233318/orly-basketu-uks-
+ bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233325@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261025T190000Z
 DTSTART:20261025T190000Z
 DTEND:20261025T203000Z
 SUMMARY:MUKS Piaseczno - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233325/muks-piase
- czno-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233325/muks-piaseczno-uk
+ s-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233331@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261121T100000Z
 DTSTART:20261121T100000Z
 DTEND:20261121T113000Z
 SUMMARY:Wawerians Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233331/wawerians-
- warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233331/wawerians-warszaw
+ a-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233333@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261129T112500Z
 DTSTART:20261129T112500Z
 DTEND:20261129T125500Z
 SUMMARY:UKS Białołęka Warszawa - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233333/uks-bialol
- eka-warszawa-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233333/uks-bialoleka-war
+ szawa-orly-basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233340@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261212T133000Z
 DTSTART:20261212T133000Z
 DTEND:20261212T150000Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233340/uks-bialol
- eka-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233340/uks-bialoleka-war
+ szawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233336@wozkosz
@@ -72,7 +72,92 @@ DTSTAMP:20261222T143000Z
 DTSTART:20261222T143000Z
 DTEND:20261222T160000Z
 SUMMARY:KS Trójka Żyradów - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233336/ks-trojka-
- zyradow-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233336/ks-trojka-zyradow
+ -uks-bialoleka-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241055@wozkosz
+DTSTAMP:20270109T132500Z
+DTSTART:20270109T132500Z
+DTEND:20270109T145500Z
+SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+ul.+%C5%9Awiatowida+56%2C+03-18
+ 5+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241055/uks-bialoleka-wars
+ zawa-warsaw-basketball-select
+LOCATION:Białołęcki Ośrodek Sportu\, ul. Światowida 56\, 03-185 Wars
+ zawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241058@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - UK
+ S Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/241058/mpkk-sokolow-s-a-sokolow-
+ podlaski-uks-bialoleka-warszawa
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241061@wozkosz
+DTSTAMP:20270123T132500Z
+DTSTART:20270123T132500Z
+DTEND:20270123T145500Z
+SUMMARY:UKS Białołęka Warszawa - MUKS Pivot Piastów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+ul.+%C5%9Awiatowida+56%2C+03-18
+ 5+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241061/uks-bialoleka-wars
+ zawa-muks-pivot-piastow
+LOCATION:Białołęcki Ośrodek Sportu\, ul. Światowida 56\, 03-185 Wars
+ zawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241064@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - UKS Białołęka
+  Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241064/warsaw-basketball-select-uks-bial
+ oleka-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241067@wozkosz
+DTSTAMP:20270227T132500Z
+DTSTART:20270227T132500Z
+DTEND:20270227T145500Z
+SUMMARY:UKS Białołęka Warszawa - MPKK Sokołów S.A. Sokołów Podlask
+ i
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+ul.+%C5%9Awiatowida+56%2C+03-18
+ 5+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241067/uks-bialoleka-wars
+ zawa-mpkk-sokolow-s-a-sokolow-podlaski
+LOCATION:Białołęcki Ośrodek Sportu\, ul. Światowida 56\, 03-185 Wars
+ zawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241070@wozkosz
+DTSTAMP:20270305T163000Z
+DTSTART:20270305T163000Z
+DTEND:20270305T180000Z
+SUMMARY:MUKS Pivot Piastów - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241070/muks-pivot-piastow-uks-bialoleka-warszawa
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
 END:VEVENT
 END:VCALENDAR

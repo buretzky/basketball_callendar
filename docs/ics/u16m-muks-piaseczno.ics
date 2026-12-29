@@ -9,8 +9,8 @@ DTSTAMP:20261010T153000Z
 DTSTART:20261010T153000Z
 DTEND:20261010T170000Z
 SUMMARY:AK Legii Warszawa SJ - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234900/ak-legii-w
- arszawa-sj-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234900/ak-legii-warszawa
+ -sj-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234901@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261018T110000Z
 DTSTART:20261018T110000Z
 DTEND:20261018T123000Z
 SUMMARY:Warsaw Basketball Elite - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234901/warsaw-bas
- ketball-elite-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234901/warsaw-basketball
+ -elite-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234910@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261108T090000Z
 DTSTART:20261108T090000Z
 DTEND:20261108T103000Z
 SUMMARY:MUKS Piaseczno - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234910/muks-piase
- czno-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234910/muks-piaseczno-kk
+ s-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234912@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261116T160000Z
 DTSTART:20261116T160000Z
 DTEND:20261116T173000Z
 SUMMARY:MKS Pruszków - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234912/mks-pruszk
- ow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234912/mks-pruszkow-muks
+ -piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234919@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261122T090000Z
 DTSTART:20261122T090000Z
 DTEND:20261122T103000Z
 SUMMARY:MUKS Piaseczno - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234919/muks-piase
- czno-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234919/muks-piaseczno-rk
+ s-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234923@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261128T090000Z
 DTSTART:20261128T090000Z
 DTEND:20261128T103000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234923/gim92-azs-
- uw-mba-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234923/gim92-azs-uw-mba-
+ warszawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234928@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261206T090000Z
 DTSTART:20261206T090000Z
 DTEND:20261206T103000Z
 SUMMARY:MUKS Piaseczno - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234928/muks-piase
- czno-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234928/muks-piaseczno-uk
+ s-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234934@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261213T150000Z
 DTSTART:20261213T150000Z
 DTEND:20261213T163000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234934/carglass-a
- kademia-koszykowki-hydrotruck-radom-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234934/carglass-akademia
+ -koszykowki-hydrotruck-radom-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234937@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261220T090000Z
 DTSTART:20261220T090000Z
 DTEND:20261220T103000Z
 SUMMARY:MUKS Piaseczno - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234937/muks-piase
- czno-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234937/muks-piaseczno-ak
+ ademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234945@wozkosz
@@ -90,8 +90,11 @@ DTSTAMP:20270110T090000Z
 DTSTART:20270110T090000Z
 DTEND:20270110T103000Z
 SUMMARY:MUKS Piaseczno - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234945/muks-piase
- czno-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 234945/muks-piaseczno-ak-legii-warszawa-sj
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234946@wozkosz
@@ -99,8 +102,11 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:MUKS Piaseczno - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234946/muks-piase
- czno-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 234946/muks-piaseczno-warsaw-basketball-elite
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234955@wozkosz
@@ -108,8 +114,12 @@ DTSTAMP:20270121T230000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234955/kks-poloni
- a-warszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234955/kks-polonia-warszawa-muks-piaseczno
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234957@wozkosz
@@ -117,8 +127,11 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:MUKS Piaseczno - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234957/muks-piase
- czno-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 234957/muks-piaseczno-mks-pruszkow
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234964@wozkosz
@@ -126,8 +139,13 @@ DTSTAMP:20270226T173000Z
 DTSTART:20270226T173000Z
 DTEND:20270226T190000Z
 SUMMARY:RKS Skra Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234964/rks-skra-w
- arszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/234964/rk
+ s-skra-warszawa-muks-piaseczno
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234968@wozkosz
@@ -135,8 +153,8 @@ DTSTAMP:20270314T090000Z
 DTSTART:20270314T090000Z
 DTEND:20270314T103000Z
 SUMMARY:MUKS Piaseczno - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234968/muks-piase
- czno-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234968/muks-piaseczno-gi
+ m92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234973@wozkosz
@@ -144,8 +162,8 @@ DTSTAMP:20270403T080000Z
 DTSTART:20270403T080000Z
 DTEND:20270403T093000Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234973/uks-bialol
- eka-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234973/uks-bialoleka-war
+ szawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234979@wozkosz
@@ -153,8 +171,8 @@ DTSTAMP:20270418T080000Z
 DTSTART:20270418T080000Z
 DTEND:20270418T093000Z
 SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234979/muks-piase
- czno-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234979/muks-piaseczno-ca
+ rglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234982@wozkosz
@@ -162,7 +180,7 @@ DTSTAMP:20270424T103000Z
 DTSTART:20270424T103000Z
 DTEND:20270424T120000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234982/akademia-m
- lodych-dzikow-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234982/akademia-mlodych-
+ dzikow-warszawa-muks-piaseczno
 END:VEVENT
 END:VCALENDAR

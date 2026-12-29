@@ -9,8 +9,8 @@ DTSTAMP:20261128T120000Z
 DTSTART:20261128T120000Z
 DTEND:20261128T133000Z
 SUMMARY:MKS Grójec - GKK Grodzisk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239018/mks-grojec
- -gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239018/mks-grojec-gkk-gr
+ odzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239023@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261210T170000Z
 DTSTART:20261210T170000Z
 DTEND:20261210T183000Z
 SUMMARY:GKK Grodzisk Mazowiecki - Team Tigers Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239023/gkk-grodzi
- sk-mazowiecki-team-tigers-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239023/gkk-grodzisk-mazo
+ wiecki-team-tigers-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239027@wozkosz
@@ -27,8 +27,12 @@ DTSTAMP:20270109T111500Z
 DTSTART:20270109T111500Z
 DTEND:20270109T124500Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - GKK Grodzisk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239027/uks-gim-92
- -ursynow-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/239027/uks-gim-92-ursynow-warszawa-gkk-grodzisk-mazow
+ iecki
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239030@wozkosz
@@ -36,8 +40,13 @@ DTSTAMP:20270121T170000Z
 DTSTART:20270121T170000Z
 DTEND:20270121T183000Z
 SUMMARY:GKK Grodzisk Mazowiecki - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239030/gkk-grodzi
- sk-mazowiecki-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/239030/gkk-grodzisk-mazowiecki-mks-ochota-
+ warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239036@wozkosz
@@ -45,8 +54,8 @@ DTSTAMP:20270220T113000Z
 DTSTART:20270220T113000Z
 DTEND:20270220T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - GKK Grodzisk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239036/akademia-k
- oszykowki-ozarow-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239036/akademia-koszykow
+ ki-ozarow-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239037@wozkosz
@@ -54,8 +63,11 @@ DTSTAMP:20270307T163000Z
 DTSTART:20270307T163000Z
 DTEND:20270307T180000Z
 SUMMARY:MUKS Piaseczno - GKK Grodzisk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239037/muks-piase
- czno-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239037/muks-piaseczno-gkk-grodzisk-mazowiecki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239044@wozkosz
@@ -63,7 +75,12 @@ DTSTAMP:20270311T170000Z
 DTSTART:20270311T170000Z
 DTEND:20270311T183000Z
 SUMMARY:GKK Grodzisk Mazowiecki - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239044/gkk-grodzi
- sk-mazowiecki-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/239044/gkk-grodzisk-mazowiecki-kks-redcity
+ -zyrardow
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261022T153000Z
 DTSTART:20261022T153000Z
 DTEND:20261022T170000Z
 SUMMARY:Klub Sportowy Greens Słupno - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236585/klub-sport
- owy-greens-slupno-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236585/klub-sportowy-gre
+ ens-slupno-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236589@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261108T101500Z
 DTSTART:20261108T101500Z
 DTEND:20261108T114500Z
 SUMMARY:GDS Wilki Radzymin - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236589/gds-wilki-
- radzymin-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236589/gds-wilki-radzymi
+ n-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236582@wozkosz
@@ -28,8 +28,8 @@ DTSTART:20261115T151500Z
 DTEND:20261115T164500Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Klub Sportowy Greens Sł
  upno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236582/akademia-k
- oszykowki-warriors-warszawa-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236582/akademia-koszykow
+ ki-warriors-warszawa-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236595@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261126T180000Z
 DTSTART:20261126T180000Z
 DTEND:20261126T193000Z
 SUMMARY:Klub Sportowy Greens Słupno - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236595/klub-sport
- owy-greens-slupno-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236595/klub-sportowy-gre
+ ens-slupno-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236597@wozkosz
@@ -47,8 +47,8 @@ DTSTART:20261210T171500Z
 DTEND:20261210T184500Z
 SUMMARY:Klub Sportowy Greens Słupno - Akademia Koszykówki Warriors Wars
  zawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236597/klub-sport
- owy-greens-slupno-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236597/klub-sportowy-gre
+ ens-slupno-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236600@wozkosz
@@ -56,8 +56,8 @@ DTSTAMP:20261213T090000Z
 DTSTART:20261213T090000Z
 DTEND:20261213T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236600/akademia-k
- oszykowki-ozarow-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236600/akademia-koszykow
+ ki-ozarow-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236604@wozkosz
@@ -65,8 +65,13 @@ DTSTAMP:20270107T163000Z
 DTSTART:20270107T163000Z
 DTEND:20270107T180000Z
 SUMMARY:Klub Sportowy Greens Słupno - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236604/klub-sport
- owy-greens-slupno-gds-wilki-radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 604/klub-sportowy-greens-slupno-gds-wilki-radzymin
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236610@wozkosz
@@ -74,7 +79,12 @@ DTSTAMP:20270124T100000Z
 DTSTART:20270124T100000Z
 DTEND:20270124T113000Z
 SUMMARY:AZS UW-MBA Warszawa - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236610/azs-uw-mba
- -warszawa-klub-sportowy-greens-slupno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/236610/azs-uw-mba-warszawa-klub-s
+ portowy-greens-slupno
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 END:VCALENDAR

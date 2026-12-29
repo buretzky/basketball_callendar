@@ -9,8 +9,8 @@ DTSTAMP:20260918T180000Z
 DTSTART:20260918T180000Z
 DTEND:20260918T193000Z
 SUMMARY:Trybański Basketball Academy - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225926/trybanski-
- basketball-academy-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225926/trybanski-basketb
+ all-academy-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225927@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260919T084500Z
 DTSTART:20260919T084500Z
 DTEND:20260919T101500Z
 SUMMARY:MKS Pruszków - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225927/mks-pruszk
- ow-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225927/mks-pruszkow-kks-
+ redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235872@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261011T100000Z
 DTSTART:20261011T100000Z
 DTEND:20261011T113000Z
 SUMMARY:MUKS Basket Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235872/muks-baske
- t-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235872/muks-basket-warsz
+ awa-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235877@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261022T170000Z
 DTSTART:20261022T170000Z
 DTEND:20261022T183000Z
 SUMMARY:KKS RedCity Żyrardów - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235877/kks-redcit
- y-zyrardow-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235877/kks-redcity-zyrar
+ dow-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235882@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261025T140000Z
 DTSTART:20261025T140000Z
 DTEND:20261025T153000Z
 SUMMARY:Warsaw Basketball Elite - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235882/warsaw-bas
- ketball-elite-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235882/warsaw-basketball
+ -elite-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235887@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261106T173000Z
 DTSTART:20261106T173000Z
 DTEND:20261106T190000Z
 SUMMARY:KKS RedCity Żyrardów - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235887/kks-redcit
- y-zyrardow-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235887/kks-redcity-zyrar
+ dow-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235892@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261114T113000Z
 DTSTART:20261114T113000Z
 DTEND:20261114T130000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235892/akademia-m
- lodych-dzikow-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235892/akademia-mlodych-
+ dzikow-warszawa-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235897@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261120T150000Z
 DTSTART:20261120T150000Z
 DTEND:20261120T163000Z
 SUMMARY:KKS RedCity Żyrardów - Trybański Basketball Academy
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235897/kks-redcit
- y-zyrardow-trybanski-basketball-academy
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235897/kks-redcity-zyrar
+ dow-trybanski-basketball-academy
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235912@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261219T093000Z
 DTSTART:20261219T093000Z
 DTEND:20261219T110000Z
 SUMMARY:AK Legii Warszawa SJ - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235912/ak-legii-w
- arszawa-sj-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235912/ak-legii-warszawa
+ -sj-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235902@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261223T121500Z
 DTSTART:20261223T121500Z
 DTEND:20261223T134500Z
 SUMMARY:UKS Białołęka Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235902/uks-bialol
- eka-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235902/uks-bialoleka-war
+ szawa-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235917@wozkosz
@@ -99,8 +99,11 @@ DTSTAMP:20270108T160000Z
 DTSTART:20270108T160000Z
 DTEND:20270108T173000Z
 SUMMARY:KKS RedCity Żyrardów - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235917/kks-redcit
- y-zyrardow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/235917/kks-redcity-zyrardow-muks-basket-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235907@wozkosz
@@ -108,8 +111,12 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:Akademia Koszykówki Komorów - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235907/akademia-k
- oszykowki-komorow-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235907/akademia-koszykowki-komorow-kks-redcity
+ -zyrardow
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235922@wozkosz
@@ -117,8 +124,11 @@ DTSTAMP:20270116T150000Z
 DTSTART:20270116T150000Z
 DTEND:20270116T163000Z
 SUMMARY:MKS Grójec - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235922/mks-grojec
- -kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/235922/mks-grojec-kks-redcity-zyrardow
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235927@wozkosz
@@ -126,8 +136,11 @@ DTSTAMP:20270122T160000Z
 DTSTART:20270122T160000Z
 DTEND:20270122T173000Z
 SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235927/kks-redcit
- y-zyrardow-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/235927/kks-redcity-zyrardow-warsaw-basketball-elite
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235932@wozkosz
@@ -135,8 +148,13 @@ DTSTAMP:20270221T143000Z
 DTSTART:20270221T143000Z
 DTEND:20270221T160000Z
 SUMMARY:AZS UW-MBA Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235932/azs-uw-mba
- -warszawa-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/235932/azs-uw-mba-warszawa-kks-re
+ dcity-zyrardow
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235937@wozkosz
@@ -144,8 +162,12 @@ DTSTAMP:20270226T160000Z
 DTSTART:20270226T160000Z
 DTEND:20270226T173000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235937/kks-redcit
- y-zyrardow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/235937/kks-redcity-zyrardow-akademia-mlodych-dzikow-wars
+ zawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235942@wozkosz
@@ -153,8 +175,13 @@ DTSTAMP:20270303T180000Z
 DTSTART:20270303T180000Z
 DTEND:20270303T193000Z
 SUMMARY:Trybański Basketball Academy - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235942/trybanski-
- basketball-academy-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szko%C5%82y+Podstawowej+nr+364%2C+ul.+Andriollego+1%2C+01-494+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235942/trybanski-basketball-aca
+ demy-kks-redcity-zyrardow
+LOCATION:Hala Sportowa Szkoły Podstawowej nr 364\, ul. Andriollego 1\, 0
+ 1-494 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235947@wozkosz
@@ -162,8 +189,8 @@ DTSTAMP:20270409T150000Z
 DTSTART:20270409T150000Z
 DTEND:20270409T163000Z
 SUMMARY:KKS RedCity Żyrardów - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235947/kks-redcit
- y-zyrardow-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235947/kks-redcity-zyrar
+ dow-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235952@wozkosz
@@ -171,8 +198,8 @@ DTSTAMP:20270418T170000Z
 DTSTART:20270418T170000Z
 DTEND:20270418T183000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235952/kks-redcit
- y-zyrardow-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235952/kks-redcity-zyrar
+ dow-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235957@wozkosz
@@ -180,7 +207,7 @@ DTSTAMP:20270423T150000Z
 DTSTART:20270423T150000Z
 DTEND:20270423T163000Z
 SUMMARY:KKS RedCity Żyrardów - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235957/kks-redcit
- y-zyrardow-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235957/kks-redcity-zyrar
+ dow-ak-legii-warszawa-sj
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261009T170000Z
 DTSTART:20261009T170000Z
 DTEND:20261009T183000Z
 SUMMARY:MUKS Piaseczno - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233315/muks-piase
- czno-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233315/muks-piaseczno-or
+ ly-basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233322@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261018T130000Z
 DTSTART:20261018T130000Z
 DTEND:20261018T143000Z
 SUMMARY:Wawerians Warszawa - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233322/wawerians-
- warszawa-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233322/wawerians-warszaw
+ a-orly-basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233318@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261023T130000Z
 DTSTART:20261023T130000Z
 DTEND:20261023T143000Z
 SUMMARY:Orły Basketu - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233318/orly-baske
- tu-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233318/orly-basketu-uks-
+ bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233328@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261113T133000Z
 DTSTART:20261113T133000Z
 DTEND:20261113T150000Z
 SUMMARY:Orły Basketu - KS Trójka Żyradów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233328/orly-baske
- tu-ks-trojka-zyradow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233328/orly-basketu-ks-t
+ rojka-zyradow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233330@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261115T163000Z
 DTSTART:20261115T163000Z
 DTEND:20261115T180000Z
 SUMMARY:Orły Basketu - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233330/orly-baske
- tu-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233330/orly-basketu-muks
+ -piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233333@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261129T112500Z
 DTSTART:20261129T112500Z
 DTEND:20261129T125500Z
 SUMMARY:UKS Białołęka Warszawa - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233333/uks-bialol
- eka-warszawa-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233333/uks-bialoleka-war
+ szawa-orly-basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233337@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261202T193000Z
 DTSTART:20261202T193000Z
 DTEND:20261202T210000Z
 SUMMARY:Orły Basketu - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233337/orly-baske
- tu-wawerians-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233337/orly-basketu-wawe
+ rians-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233343@wozkosz
@@ -72,7 +72,7 @@ DTSTAMP:20261211T163000Z
 DTSTART:20261211T163000Z
 DTEND:20261211T180000Z
 SUMMARY:KS Trójka Żyradów - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233343/ks-trojka-
- zyradow-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233343/ks-trojka-zyradow
+ -orly-basketu
 END:VEVENT
 END:VCALENDAR

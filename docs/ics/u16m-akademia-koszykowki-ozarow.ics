@@ -9,8 +9,8 @@ DTSTAMP:20261011T080000Z
 DTSTART:20261011T080000Z
 DTEND:20261011T093000Z
 SUMMARY:AZS UW-MBA II Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234986/azs-uw-mba
- -ii-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234986/azs-uw-mba-ii-war
+ szawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234989@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261025T090000Z
 DTSTART:20261025T090000Z
 DTEND:20261025T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234989/akademia-k
- oszykowki-ozarow-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234989/akademia-koszykow
+ ki-ozarow-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234992@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261105T173000Z
 DTSTART:20261105T173000Z
 DTEND:20261105T190000Z
 SUMMARY:SKS Basket Siedlce - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234992/sks-basket
- -siedlce-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234992/sks-basket-siedlc
+ e-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234995@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261114T114500Z
 DTSTART:20261114T114500Z
 DTEND:20261114T131500Z
 SUMMARY:Akademia Koszykówki Ożarów - Sokół-Żubry Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234995/akademia-k
- oszykowki-ozarow-sokol-zubry-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234995/akademia-koszykow
+ ki-ozarow-sokol-zubry-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234998@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261118T173000Z
 DTSTART:20261118T173000Z
 DTEND:20261118T190000Z
 SUMMARY:MKS Ochota Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234998/mks-ochota
- -warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234998/mks-ochota-warsza
+ wa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235001@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261205T113000Z
 DTSTART:20261205T113000Z
 DTEND:20261205T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - AZS UW-MBA II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235001/akademia-k
- oszykowki-ozarow-azs-uw-mba-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235001/akademia-koszykow
+ ki-ozarow-azs-uw-mba-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235004@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261213T120000Z
 DTSTART:20261213T120000Z
 DTEND:20261213T133000Z
 SUMMARY:Klub Sportowy Raszyn - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235004/klub-sport
- owy-raszyn-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235004/klub-sportowy-ras
+ zyn-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235007@wozkosz
@@ -72,8 +72,13 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235007/akademia-k
- oszykowki-ozarow-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/235007/akademia-koszykowki-ozarow-sks-basket-siedlce
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235010@wozkosz
@@ -81,8 +86,13 @@ DTSTAMP:20270115T170000Z
 DTSTART:20270115T170000Z
 DTEND:20270115T183000Z
 SUMMARY:Sokół-Żubry Ostrów Mazowiecka - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235010/sokol-zubr
- y-ostrow-mazowiecka-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-Widowiskowa+im.+Jana+Paw%C5%82a+II%2C+ul.+Tr%C4%99bickiego+10%2C+0
+ 7-300+Ostr%C3%B3w+Mazowiecka
+Szczegóły: https://wozkosz.pl/mecz/235010/
+ sokol-zubry-ostrow-mazowiecka-akademia-koszykowki-ozarow
+LOCATION:Hala Sportowo-Widowiskowa im. Jana Pawła II\, ul. Trębickiego 
+ 10\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235013@wozkosz
@@ -90,7 +100,12 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235013/akademia-k
- oszykowki-ozarow-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/235013/akademia-koszykowki-ozarow-mks-ochota-warszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 END:VCALENDAR

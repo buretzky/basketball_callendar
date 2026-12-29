@@ -9,8 +9,8 @@ DTSTAMP:20261003T080000Z
 DTSTART:20261003T080000Z
 DTEND:20261003T093000Z
 SUMMARY:Polonia Warszawa - Miejski Klub Koszykówki w Górze Kalwarii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233224/polonia-wa
- rszawa-miejski-klub-koszykowki-w-gorze-kalwarii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233224/polonia-warszawa-
+ miejski-klub-koszykowki-w-gorze-kalwarii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233227@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261009T160000Z
 DTSTART:20261009T160000Z
 DTEND:20261009T173000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233227/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233227/miejski-klub-kosz
+ ykowki-w-gorze-kalwarii-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233233@wozkosz
@@ -28,9 +28,8 @@ DTSTART:20261106T170000Z
 DTEND:20261106T183000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - Uczniowski Klub Spor
  towy New Basket Gostynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233233/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-uczniowski-klub-sportowy-new-basket-gostyn
- in
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233233/miejski-klub-kosz
+ ykowki-w-gorze-kalwarii-uczniowski-klub-sportowy-new-basket-gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233230@wozkosz
@@ -39,8 +38,8 @@ DTSTART:20261114T094500Z
 DTEND:20261114T111500Z
 SUMMARY:Akademia Koszykówki Ożarów - Miejski Klub Koszykówki w Górze
   Kalwarii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233230/akademia-k
- oszykowki-ozarow-miejski-klub-koszykowki-w-gorze-kalwarii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233230/akademia-koszykow
+ ki-ozarow-miejski-klub-koszykowki-w-gorze-kalwarii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233236@wozkosz
@@ -49,8 +48,8 @@ DTSTART:20261122T120000Z
 DTEND:20261122T133000Z
 SUMMARY:uks LA BASKET Warszawa - Miejski Klub Koszykówki w Górze Kalwar
  ii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233236/uks-la-bas
- ket-warszawa-miejski-klub-koszykowki-w-gorze-kalwarii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233236/uks-la-basket-war
+ szawa-miejski-klub-koszykowki-w-gorze-kalwarii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233239@wozkosz
@@ -58,8 +57,8 @@ DTSTAMP:20261127T170000Z
 DTSTART:20261127T170000Z
 DTEND:20261127T183000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233239/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233239/miejski-klub-kosz
+ ykowki-w-gorze-kalwarii-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233242@wozkosz
@@ -67,8 +66,8 @@ DTSTAMP:20261212T120000Z
 DTSTART:20261212T120000Z
 DTEND:20261212T133000Z
 SUMMARY:SKS Basket Siedlce - Miejski Klub Koszykówki w Górze Kalwarii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233242/sks-basket
- -siedlce-miejski-klub-koszykowki-w-gorze-kalwarii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233242/sks-basket-siedlc
+ e-miejski-klub-koszykowki-w-gorze-kalwarii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233245@wozkosz
@@ -77,8 +76,13 @@ DTSTART:20270108T170000Z
 DTEND:20270108T183000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - Akademia Koszykówki
   Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233245/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-widowiskowa%2C+ul.+Bia%C5%82ka+7%2C+05-530+G%C3%B3ra+Kalwaria
+Szcz
+ egóły: https://wozkosz.pl/mecz/233245/miejski-klub-koszykowki-w-gorze-k
+ alwarii-akademia-koszykowki-ozarow
+LOCATION:Hala Sportowo-widowiskowa\, ul. Białka 7\, 05-530 Góra Kalwari
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233248@wozkosz
@@ -87,9 +91,12 @@ DTSTART:20270117T100000Z
 DTEND:20270117T113000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - Miejski Klub Koszy
  kówki w Górze Kalwarii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233248/uczniowski
- -klub-sportowy-new-basket-gostynin-miejski-klub-koszykowki-w-gorze-kalwar
- ii
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+MO
+ SiR+Gostynin%2C+ul.+Kutnowska+7A%2C+09-500+Gostynin
+Szczegóły: https://
+ wozkosz.pl/mecz/233248/uczniowski-klub-sportowy-new-basket-gostynin-miejs
+ ki-klub-koszykowki-w-gorze-kalwarii
+LOCATION:Hala MOSiR Gostynin\, ul. Kutnowska 7A\, 09-500 Gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233251@wozkosz
@@ -98,7 +105,12 @@ DTSTART:20270122T170000Z
 DTEND:20270122T183000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - uks LA BASKET Warsza
  wa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233251/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-widowiskowa%2C+ul.+Bia%C5%82ka+7%2C+05-530+G%C3%B3ra+Kalwaria
+Szcz
+ egóły: https://wozkosz.pl/mecz/233251/miejski-klub-koszykowki-w-gorze-k
+ alwarii-uks-la-basket-warszawa
+LOCATION:Hala Sportowo-widowiskowa\, ul. Białka 7\, 05-530 Góra Kalwari
+ a
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20260926T100000Z
 DTSTART:20260926T100000Z
 DTEND:20260926T113000Z
 SUMMARY:MKS Ochota Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225906/mks-ochota
- -warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225906/mks-ochota-warsza
+ wa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225907@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260926T123000Z
 DTSTART:20260926T123000Z
 DTEND:20260926T140000Z
 SUMMARY:Akademia Koszykówki Komorów - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225907/akademia-k
- oszykowki-komorow-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225907/akademia-koszykow
+ ki-komorow-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225910@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260927T100000Z
 DTSTART:20260927T100000Z
 DTEND:20260927T113000Z
 SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225910/muks-piase
- czno-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225910/muks-piaseczno-mk
+ s-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236553@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261017T100000Z
 DTSTART:20261017T100000Z
 DTEND:20261017T113000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236553/uks-gim-92
- -ursynow-warszawa-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236553/uks-gim-92-ursyno
+ w-warszawa-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236559@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261109T161500Z
 DTSTART:20261109T161500Z
 DTEND:20261109T174500Z
 SUMMARY:MKS Ochota Warszawa - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236559/mks-ochota
- -warszawa-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236559/mks-ochota-warsza
+ wa-uks-kabacka-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236564@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261130T161500Z
 DTSTART:20261130T161500Z
 DTEND:20261130T174500Z
 SUMMARY:MKS Ochota Warszawa - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236564/mks-ochota
- -warszawa-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236564/mks-ochota-warsza
+ wa-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236568@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261207T161500Z
 DTSTART:20261207T161500Z
 DTEND:20261207T174500Z
 SUMMARY:MKS Ochota Warszawa - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236568/mks-ochota
- -warszawa-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236568/mks-ochota-warsza
+ wa-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236561@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261213T113000Z
 DTSTART:20261213T113000Z
 DTEND:20261213T130000Z
 SUMMARY:GLKS Orzeł Nadarzyn - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236561/glks-orzel
- -nadarzyn-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236561/glks-orzel-nadarz
+ yn-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236574@wozkosz
@@ -81,8 +81,12 @@ DTSTAMP:20270110T121500Z
 DTSTART:20270110T121500Z
 DTEND:20270110T134500Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236574/uks-kaback
- a-akademia-koszykowki-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+gi
+ mnastyczna+SP+16%2C+ul.+Wilczy+D%C3%B3%C5%82+4%2C+02-798+Warszawa
+Szczeg
+ óły: https://wozkosz.pl/mecz/236574/uks-kabacka-akademia-koszykowki-mks
+ -ochota-warszawa
+LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236576@wozkosz
@@ -90,8 +94,13 @@ DTSTAMP:20270118T161500Z
 DTSTART:20270118T161500Z
 DTEND:20270118T174500Z
 SUMMARY:MKS Ochota Warszawa - GLKS Orzeł Nadarzyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236576/mks-ochota
- -warszawa-glks-orzel-nadarzyn
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236576/mks-ochota-warszawa-g
+ lks-orzel-nadarzyn
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236579@wozkosz
@@ -99,7 +108,10 @@ DTSTAMP:20270124T100000Z
 DTSTART:20270124T100000Z
 DTEND:20270124T113000Z
 SUMMARY:MKS Grójec - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236579/mks-grojec
- -mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/236579/mks-grojec-mks-ochota-warszawa
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 END:VCALENDAR

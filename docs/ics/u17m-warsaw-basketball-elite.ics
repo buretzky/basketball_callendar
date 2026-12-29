@@ -9,8 +9,8 @@ DTSTAMP:20260911T173000Z
 DTSTART:20260911T173000Z
 DTEND:20260911T190000Z
 SUMMARY:Profbud Legia Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225519/profbud-le
- gia-warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225519/profbud-legia-war
+ szawa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225520@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T080000Z
 DTSTART:20260912T080000Z
 DTEND:20260912T093000Z
 SUMMARY:Warsaw Basketball Elite - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225520/warsaw-bas
- ketball-elite-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225520/warsaw-basketball
+ -elite-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225522@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260913T090000Z
 DTSTART:20260913T090000Z
 DTEND:20260913T103000Z
 SUMMARY:Warsaw Basketball Elite - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225522/warsaw-bas
- ketball-elite-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225522/warsaw-basketball
+ -elite-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233105@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20260927T080000Z
 DTSTART:20260927T080000Z
 DTEND:20260927T093000Z
 SUMMARY:Warsaw Basketball Elite - WKS MOSiR Sochaczew
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233105/warsaw-bas
- ketball-elite-wks-mosir-sochaczew
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233105/warsaw-basketball
+ -elite-wks-mosir-sochaczew
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233109@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261003T103000Z
 DTSTART:20261003T103000Z
 DTEND:20261003T120000Z
 SUMMARY:Akademia Koszykówki Ożarów II - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233109/akademia-k
- oszykowki-ozarow-ii-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233109/akademia-koszykow
+ ki-ozarow-ii-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233115@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261025T120000Z
 DTSTART:20261025T120000Z
 DTEND:20261025T133000Z
 SUMMARY:Warsaw Basketball Elite - Wisła Płock Basketball
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233115/warsaw-bas
- ketball-elite-wisla-plock-basketball
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233115/warsaw-basketball
+ -elite-wisla-plock-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233117@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261108T151500Z
 DTSTART:20261108T151500Z
 DTEND:20261108T164500Z
 SUMMARY:GDS Wilki Radzymin - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233117/gds-wilki-
- radzymin-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233117/gds-wilki-radzymi
+ n-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233120@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261115T184500Z
 DTSTART:20261115T184500Z
 DTEND:20261115T201500Z
 SUMMARY:WKS MOSiR Sochaczew - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233120/wks-mosir-
- sochaczew-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233120/wks-mosir-sochacz
+ ew-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233124@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261122T120000Z
 DTSTART:20261122T120000Z
 DTEND:20261122T133000Z
 SUMMARY:Warsaw Basketball Elite - Akademia Koszykówki Ożarów II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233124/warsaw-bas
- ketball-elite-akademia-koszykowki-ozarow-ii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233124/warsaw-basketball
+ -elite-akademia-koszykowki-ozarow-ii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233130@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261213T120000Z
 DTSTART:20261213T120000Z
 DTEND:20261213T133000Z
 SUMMARY:Wisła Płock Basketball - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233130/wisla-ploc
- k-basketball-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233130/wisla-plock-baske
+ tball-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233132@wozkosz
@@ -99,7 +99,7 @@ DTSTAMP:20261220T120000Z
 DTSTART:20261220T120000Z
 DTEND:20261220T133000Z
 SUMMARY:Warsaw Basketball Elite - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233132/warsaw-bas
- ketball-elite-gds-wilki-radzymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233132/warsaw-basketball
+ -elite-gds-wilki-radzymin
 END:VEVENT
 END:VCALENDAR

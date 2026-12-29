@@ -10,8 +10,8 @@ DTSTART:20261001T163000Z
 DTEND:20261001T180000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - GIM92 - AZS UW M
  BA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232958/carglass-a
- kademia-koszykowki-hydrotruck-radom-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232958/carglass-akademia
+ -koszykowki-hydrotruck-radom-gim92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232959@wozkosz
@@ -19,8 +19,8 @@ DTSTAMP:20261003T094500Z
 DTSTART:20261003T094500Z
 DTEND:20261003T111500Z
 SUMMARY:RKS Skra Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232959/rks-skra-w
- arszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232959/rks-skra-warszawa
+ -gim92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232968@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261011T080000Z
 DTSTART:20261011T080000Z
 DTEND:20261011T093000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - Profbud Legia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232968/gim92-azs-
- uw-mba-warszawa-profbud-legia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232968/gim92-azs-uw-mba-
+ warszawa-profbud-legia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232970@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261018T103000Z
 DTSTART:20261018T103000Z
 DTEND:20261018T120000Z
 SUMMARY:PGE Znicz Basket Pruszków - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232970/pge-znicz-
- basket-pruszkow-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232970/pge-znicz-basket-
+ pruszkow-gim92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232981@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261108T133000Z
 DTSTART:20261108T133000Z
 DTEND:20261108T150000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232981/akademia-m
- lodych-dzikow-warszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232981/akademia-mlodych-
+ dzikow-warszawa-gim92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232986@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - KS Legion Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232986/gim92-azs-
- uw-mba-warszawa-ks-legion-legionowo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232986/gim92-azs-uw-mba-
+ warszawa-ks-legion-legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232977@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261123T180000Z
 DTSTART:20261123T180000Z
 DTEND:20261123T193000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232977/gim92-azs-
- uw-mba-warszawa-kks-polonia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232977/gim92-azs-uw-mba-
+ warszawa-kks-polonia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232995@wozkosz
@@ -73,8 +73,8 @@ DTSTAMP:20261129T090000Z
 DTSTART:20261129T090000Z
 DTEND:20261129T103000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232995/gim92-azs-
- uw-mba-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232995/gim92-azs-uw-mba-
+ warszawa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233003@wozkosz
@@ -83,8 +83,8 @@ DTSTART:20261206T090000Z
 DTEND:20261206T103000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - CarGlass Akademia Koszykówki Hydro
  Truck Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233003/gim92-azs-
- uw-mba-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233003/gim92-azs-uw-mba-
+ warszawa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233004@wozkosz
@@ -92,8 +92,8 @@ DTSTAMP:20261213T090000Z
 DTSTART:20261213T090000Z
 DTEND:20261213T103000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233004/gim92-azs-
- uw-mba-warszawa-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233004/gim92-azs-uw-mba-
+ warszawa-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233013@wozkosz
@@ -101,8 +101,8 @@ DTSTAMP:20261220T090000Z
 DTSTART:20261220T090000Z
 DTEND:20261220T103000Z
 SUMMARY:Profbud Legia Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233013/profbud-le
- gia-warszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233013/profbud-legia-war
+ szawa-gim92-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232992@wozkosz
@@ -111,8 +111,8 @@ DTSTART:20261222T164500Z
 DTEND:20261222T181500Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - Akademia Koszykówki Komorów - Oż
  arów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232992/gim92-azs-
- uw-mba-warszawa-akademia-koszykowki-komorow-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232992/gim92-azs-uw-mba-
+ warszawa-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233022@wozkosz
@@ -120,8 +120,13 @@ DTSTAMP:20270110T113000Z
 DTSTART:20270110T113000Z
 DTEND:20270110T130000Z
 SUMMARY:KKS Polonia I Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233022/kks-poloni
- a-i-warszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/233022/kks-polonia-i-warszawa-gim92-azs-uw-mba
+ -warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233026@wozkosz
@@ -129,8 +134,12 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233026/gim92-azs-
- uw-mba-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/233026/gim92-azs-uw-mba-warszawa-akademia-mlodych-dzi
+ kow-warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233015@wozkosz
@@ -138,8 +147,12 @@ DTSTAMP:20270121T164500Z
 DTSTART:20270121T164500Z
 DTEND:20270121T181500Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - PGE Znicz Basket Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233015/gim92-azs-
- uw-mba-warszawa-pge-znicz-basket-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/233015/gim92-azs-uw-mba-warszawa-pge-znicz-basket-pru
+ szkow
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233031@wozkosz
@@ -147,8 +160,13 @@ DTSTAMP:20270125T180000Z
 DTSTART:20270125T180000Z
 DTEND:20270125T193000Z
 SUMMARY:KS Legion Legionowo - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233031/ks-legion-
- legionowo-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+nr+1%2C+ul.+Zakopia%C5%84ska+4+%28wjazd+od+Gdy%
+ C5%84skiej%29%2C+05-120+Legionowo
+Szczegóły: https://wozkosz.pl/mecz/23
+ 3031/ks-legion-legionowo-gim92-azs-uw-mba-warszawa
+LOCATION:Zespół Szkół nr 1\, ul. Zakopiańska 4 (wjazd od Gdyńskiej)
+ \, 05-120 Legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233037@wozkosz
@@ -157,8 +175,12 @@ DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:Akademia Koszykówki Komorów - Ożarów - GIM92 - AZS UW MBA War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233037/akademia-k
- oszykowki-komorow-ozarow-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/233037/akademia-koszykowki-komorow-ozarow-gim92-azs-u
+ w-mba-warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233040@wozkosz
@@ -166,7 +188,12 @@ DTSTAMP:20270228T090000Z
 DTSTART:20270228T090000Z
 DTEND:20270228T103000Z
 SUMMARY:Polonia Warszawa - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233040/polonia-wa
- rszawa-gim92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/233040/polonia-warszawa-gim92-azs-uw-mba-warsz
+ awa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

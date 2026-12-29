@@ -9,8 +9,8 @@ DTSTAMP:20261129T120000Z
 DTSTART:20261129T120000Z
 DTEND:20261129T133000Z
 SUMMARY:AZS UW-MBA Warszawa - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239048/azs-uw-mba
- -warszawa-gds-wilki-radzymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239048/azs-uw-mba-warsza
+ wa-gds-wilki-radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239056@wozkosz
@@ -18,8 +18,13 @@ DTSTAMP:20270109T100000Z
 DTSTART:20270109T100000Z
 DTEND:20270109T113000Z
 SUMMARY:GDS Wilki Radzymin - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239056/gds-wilki-
- radzymin-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/239056/gds-w
+ ilki-radzymin-polonia-warszawa
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239049@wozkosz
@@ -27,8 +32,13 @@ DTSTAMP:20270110T131500Z
 DTSTART:20270110T131500Z
 DTEND:20270110T144500Z
 SUMMARY:GDS Wilki Radzymin - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239049/gds-wilki-
- radzymin-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+ROKiS%2C+al.+Jana+Paw%C5%82a+II+20%2C+05-250+Radzymin
+Szczeg
+ óły: https://wozkosz.pl/mecz/239049/gds-wilki-radzymin-uks-probasket-mo
+ sir-minsk-mazowiecki
+LOCATION:Hala Sportowa przy ROKiS\, al. Jana Pawła II 20\, 05-250 Radzym
+ in
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239058@wozkosz
@@ -36,8 +46,11 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:uks LA BASKET Warszawa - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239058/uks-la-bas
- ket-warszawa-gds-wilki-radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239058/uks-la-basket-warszawa-gds-wilki-radzymin
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239063@wozkosz
@@ -45,8 +58,13 @@ DTSTAMP:20270220T100000Z
 DTSTART:20270220T100000Z
 DTEND:20270220T113000Z
 SUMMARY:GDS Wilki Radzymin - A2R Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239063/gds-wilki-
- radzymin-a2r-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/239063/gds-w
+ ilki-radzymin-a2r-warszawa
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239067@wozkosz
@@ -54,8 +72,13 @@ DTSTAMP:20270306T100000Z
 DTSTART:20270306T100000Z
 DTEND:20270306T113000Z
 SUMMARY:GOSiR Dębe Wielkie - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239067/gosir-debe
- -wielkie-gds-wilki-radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+w+D%C4%99bem+Wielkim%2C+ul.+Warszawska+78B+05-311+D%C4%99be+Wielki
+ e%2C+05-311+D%C4%99be+Wielkie
+Szczegóły: https://wozkosz.pl/mecz/239067
+ /gosir-debe-wielkie-gds-wilki-radzymin
+LOCATION:Hala Sportowa w Dębem Wielkim\, ul. Warszawska 78B 05-311 Dębe
+  Wielkie\, 05-311 Dębe Wielkie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239070@wozkosz
@@ -63,7 +86,12 @@ DTSTAMP:20270313T100000Z
 DTSTART:20270313T100000Z
 DTEND:20270313T113000Z
 SUMMARY:GDS Wilki Radzymin - Sokół Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239070/gds-wilki-
- radzymin-sokol-ostrow-mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/239070/gds-w
+ ilki-radzymin-sokol-ostrow-mazowiecka
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
 END:VEVENT
 END:VCALENDAR

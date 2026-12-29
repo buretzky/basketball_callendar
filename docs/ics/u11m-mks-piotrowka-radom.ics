@@ -9,8 +9,8 @@ DTSTAMP:20261129T120000Z
 DTSTART:20261129T120000Z
 DTEND:20261129T133000Z
 SUMMARY:MKS Piotrówka Radom - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238935/mks-piotro
- wka-radom-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238935/mks-piotrowka-rad
+ om-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238928@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261202T163000Z
 DTSTART:20261202T163000Z
 DTEND:20261202T180000Z
 SUMMARY:MKS Piotrówka Radom - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238928/mks-piotro
- wka-radom-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238928/mks-piotrowka-rad
+ om-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238944@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261213T100000Z
 DTSTART:20261213T100000Z
 DTEND:20261213T113000Z
 SUMMARY:MKS Piotrówka Radom - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238944/mks-piotro
- wka-radom-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238944/mks-piotrowka-rad
+ om-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238939@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261214T163000Z
 DTSTART:20261214T163000Z
 DTEND:20261214T180000Z
 SUMMARY:MKS Piotrówka Radom - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238939/mks-piotro
- wka-radom-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238939/mks-piotrowka-rad
+ om-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238950@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261220T160000Z
 DTSTART:20261220T160000Z
 DTEND:20261220T173000Z
 SUMMARY:Wawerriors Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238950/wawerriors
- -warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238950/wawerriors-warsza
+ wa-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238953@wozkosz
@@ -54,8 +54,11 @@ DTSTAMP:20270109T120000Z
 DTSTART:20270109T120000Z
 DTEND:20270109T133000Z
 SUMMARY:MKS Piotrówka Radom - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238953/mks-piotro
- wka-radom-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/238953/mks-piotrowka-radom-ak-legii-warszawa-sj
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238961@wozkosz
@@ -63,8 +66,11 @@ DTSTAMP:20270116T144500Z
 DTSTART:20270116T144500Z
 DTEND:20270116T161500Z
 SUMMARY:Lajkers - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238961/lajkers-mk
- s-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/238961/lajkers-mks-piotrowka-radom
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238971@wozkosz
@@ -72,8 +78,11 @@ DTSTAMP:20270221T120000Z
 DTSTART:20270221T120000Z
 DTEND:20270221T133000Z
 SUMMARY:MKS Piotrówka Radom - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238971/mks-piotro
- wka-radom-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/238971/mks-piotrowka-radom-akademia-mlodych-dzikow-warszawa
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238973@wozkosz
@@ -81,8 +90,11 @@ DTSTAMP:20270228T120000Z
 DTSTART:20270228T120000Z
 DTEND:20270228T133000Z
 SUMMARY:MKS Pruszków - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238973/mks-pruszk
- ow-mks-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/238973/mks-pruszkow-mks-piotrowka-radom
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238980@wozkosz
@@ -90,8 +102,13 @@ DTSTAMP:20270313T230000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238980/muks-baske
- t-warszawa-mks-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/238980/muks-basket-warszawa-
+ mks-piotrowka-radom
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238984@wozkosz
@@ -99,8 +116,8 @@ DTSTAMP:20270321T120000Z
 DTSTART:20270321T120000Z
 DTEND:20270321T133000Z
 SUMMARY:UKS Białołęka Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238984/uks-bialol
- eka-warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238984/uks-bialoleka-war
+ szawa-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238989@wozkosz
@@ -109,8 +126,8 @@ DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MKS Piotrówka R
  adom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238989/warsaw-bas
- ketball-select-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238989/warsaw-basketball
+ -select-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238995@wozkosz
@@ -118,8 +135,8 @@ DTSTAMP:20270411T110000Z
 DTSTART:20270411T110000Z
 DTEND:20270411T123000Z
 SUMMARY:MKS Piotrówka Radom - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238995/mks-piotro
- wka-radom-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238995/mks-piotrowka-rad
+ om-wawerriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238998@wozkosz
@@ -127,8 +144,8 @@ DTSTAMP:20270418T120000Z
 DTSTART:20270418T120000Z
 DTEND:20270418T133000Z
 SUMMARY:AK Legii Warszawa SJ - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238998/ak-legii-w
- arszawa-sj-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238998/ak-legii-warszawa
+ -sj-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239006@wozkosz
@@ -136,8 +153,8 @@ DTSTAMP:20270425T110000Z
 DTSTART:20270425T110000Z
 DTEND:20270425T123000Z
 SUMMARY:MKS Piotrówka Radom - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239006/mks-piotro
- wka-radom-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239006/mks-piotrowka-rad
+ om-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239016@wozkosz
@@ -146,7 +163,7 @@ DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - MKS Pi
  otrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239016/akademia-m
- lodych-dzikow-warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239016/akademia-mlodych-
+ dzikow-warszawa-mks-piotrowka-radom
 END:VEVENT
 END:VCALENDAR

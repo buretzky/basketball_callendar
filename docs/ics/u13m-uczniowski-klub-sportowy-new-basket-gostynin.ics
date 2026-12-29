@@ -10,8 +10,8 @@ DTSTART:20261003T080000Z
 DTEND:20261003T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - Uczniowski Klub Sportowy New Bask
  et Gostynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233225/akademia-k
- oszykowki-ozarow-uczniowski-klub-sportowy-new-basket-gostynin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233225/akademia-koszykow
+ ki-ozarow-uczniowski-klub-sportowy-new-basket-gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233228@wozkosz
@@ -20,8 +20,8 @@ DTSTART:20261011T090000Z
 DTEND:20261011T103000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - uks LA BASKET Wars
  zawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233228/uczniowski
- -klub-sportowy-new-basket-gostynin-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233228/uczniowski-klub-s
+ portowy-new-basket-gostynin-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233232@wozkosz
@@ -29,8 +29,8 @@ DTSTAMP:20261024T110000Z
 DTSTART:20261024T110000Z
 DTEND:20261024T123000Z
 SUMMARY:SKS Basket Siedlce - Uczniowski Klub Sportowy New Basket Gostynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233232/sks-basket
- -siedlce-uczniowski-klub-sportowy-new-basket-gostynin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233232/sks-basket-siedlc
+ e-uczniowski-klub-sportowy-new-basket-gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233233@wozkosz
@@ -39,9 +39,8 @@ DTSTART:20261106T170000Z
 DTEND:20261106T183000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - Uczniowski Klub Spor
  towy New Basket Gostynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233233/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-uczniowski-klub-sportowy-new-basket-gostyn
- in
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233233/miejski-klub-kosz
+ ykowki-w-gorze-kalwarii-uczniowski-klub-sportowy-new-basket-gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233238@wozkosz
@@ -49,8 +48,8 @@ DTSTAMP:20261125T150000Z
 DTSTART:20261125T150000Z
 DTEND:20261125T163000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233238/uczniowski
- -klub-sportowy-new-basket-gostynin-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233238/uczniowski-klub-s
+ portowy-new-basket-gostynin-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233240@wozkosz
@@ -59,8 +58,8 @@ DTSTART:20261129T100000Z
 DTEND:20261129T113000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - Akademia Koszyków
  ki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233240/uczniowski
- -klub-sportowy-new-basket-gostynin-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233240/uczniowski-klub-s
+ portowy-new-basket-gostynin-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233243@wozkosz
@@ -69,8 +68,8 @@ DTSTART:20261213T103000Z
 DTEND:20261213T120000Z
 SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy New Basket Gost
  ynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233243/uks-la-bas
- ket-warszawa-uczniowski-klub-sportowy-new-basket-gostynin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233243/uks-la-basket-war
+ szawa-uczniowski-klub-sportowy-new-basket-gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233247@wozkosz
@@ -78,8 +77,12 @@ DTSTAMP:20270110T100000Z
 DTSTART:20270110T100000Z
 DTEND:20270110T113000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233247/uczniowski
- -klub-sportowy-new-basket-gostynin-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+MO
+ SiR+Gostynin%2C+ul.+Kutnowska+7A%2C+09-500+Gostynin
+Szczegóły: https://
+ wozkosz.pl/mecz/233247/uczniowski-klub-sportowy-new-basket-gostynin-sks-b
+ asket-siedlce
+LOCATION:Hala MOSiR Gostynin\, ul. Kutnowska 7A\, 09-500 Gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233248@wozkosz
@@ -88,9 +91,12 @@ DTSTART:20270117T100000Z
 DTEND:20270117T113000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - Miejski Klub Koszy
  kówki w Górze Kalwarii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233248/uczniowski
- -klub-sportowy-new-basket-gostynin-miejski-klub-koszykowki-w-gorze-kalwar
- ii
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+MO
+ SiR+Gostynin%2C+ul.+Kutnowska+7A%2C+09-500+Gostynin
+Szczegóły: https://
+ wozkosz.pl/mecz/233248/uczniowski-klub-sportowy-new-basket-gostynin-miejs
+ ki-klub-koszykowki-w-gorze-kalwarii
+LOCATION:Hala MOSiR Gostynin\, ul. Kutnowska 7A\, 09-500 Gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233253@wozkosz
@@ -98,7 +104,12 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:Polonia Warszawa - Uczniowski Klub Sportowy New Basket Gostynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233253/polonia-wa
- rszawa-uczniowski-klub-sportowy-new-basket-gostynin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/233253/polonia-warszawa-uczniowski-klub-sporto
+ wy-new-basket-gostynin
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

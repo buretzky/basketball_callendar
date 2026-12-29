@@ -9,8 +9,8 @@ DTSTAMP:20260918T140000Z
 DTSTART:20260918T140000Z
 DTEND:20260918T153000Z
 SUMMARY:Akademia Koszykówki Komorów - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225930/akademia-k
- oszykowki-komorow-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225930/akademia-koszykow
+ ki-komorow-kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225932@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260919T080000Z
 DTSTART:20260919T080000Z
 DTEND:20260919T093000Z
 SUMMARY:Akademia Koszykówki Komorów - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225932/akademia-k
- oszykowki-komorow-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225932/akademia-koszykow
+ ki-komorow-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225934@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260920T154500Z
 DTSTART:20260920T154500Z
 DTEND:20260920T171500Z
 SUMMARY:Akademia Koszykówki Komorów - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225934/akademia-k
- oszykowki-komorow-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225934/akademia-koszykow
+ ki-komorow-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235873@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261011T100000Z
 DTSTART:20261011T100000Z
 DTEND:20261011T113000Z
 SUMMARY:Warsaw Basketball Elite - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235873/warsaw-bas
- ketball-elite-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235873/warsaw-basketball
+ -elite-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235880@wozkosz
@@ -46,8 +46,8 @@ DTSTART:20261018T170000Z
 DTEND:20261018T183000Z
 SUMMARY:Akademia Koszykówki Komorów - Akademia Młodych Dzików Warszaw
  a
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235880/akademia-k
- oszykowki-komorow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235880/akademia-koszykow
+ ki-komorow-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235889@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261108T170000Z
 DTSTART:20261108T170000Z
 DTEND:20261108T183000Z
 SUMMARY:Akademia Koszykówki Komorów - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235889/akademia-k
- oszykowki-komorow-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235889/akademia-koszykow
+ ki-komorow-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235884@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261112T154500Z
 DTSTART:20261112T154500Z
 DTEND:20261112T171500Z
 SUMMARY:UKS Białołęka Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235884/uks-bialol
- eka-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235884/uks-bialoleka-war
+ szawa-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235895@wozkosz
@@ -73,8 +73,8 @@ DTSTAMP:20261114T150000Z
 DTSTART:20261114T150000Z
 DTEND:20261114T163000Z
 SUMMARY:MKS Grójec - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235895/mks-grojec
- -akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235895/mks-grojec-akadem
+ ia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235898@wozkosz
@@ -82,8 +82,8 @@ DTSTAMP:20261122T180000Z
 DTSTART:20261122T180000Z
 DTEND:20261122T193000Z
 SUMMARY:Akademia Koszykówki Komorów - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235898/akademia-k
- oszykowki-komorow-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235898/akademia-koszykow
+ ki-komorow-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235906@wozkosz
@@ -91,8 +91,8 @@ DTSTAMP:20261202T180000Z
 DTSTART:20261202T180000Z
 DTEND:20261202T193000Z
 SUMMARY:Trybański Basketball Academy - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235906/trybanski-
- basketball-academy-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235906/trybanski-basketb
+ all-academy-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235916@wozkosz
@@ -100,8 +100,8 @@ DTSTAMP:20261222T151500Z
 DTSTART:20261222T151500Z
 DTEND:20261222T164500Z
 SUMMARY:Akademia Koszykówki Komorów - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235916/akademia-k
- oszykowki-komorow-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235916/akademia-koszykow
+ ki-komorow-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235907@wozkosz
@@ -109,8 +109,12 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:Akademia Koszykówki Komorów - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235907/akademia-k
- oszykowki-komorow-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235907/akademia-koszykowki-komorow-kks-redcity
+ -zyrardow
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235918@wozkosz
@@ -118,8 +122,12 @@ DTSTAMP:20270110T170000Z
 DTSTART:20270110T170000Z
 DTEND:20270110T183000Z
 SUMMARY:Akademia Koszykówki Komorów - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235918/akademia-k
- oszykowki-komorow-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235918/akademia-koszykowki-komorow-warsaw-bask
+ etball-elite
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235925@wozkosz
@@ -128,8 +136,12 @@ DTSTART:20270117T130000Z
 DTEND:20270117T143000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Komoró
  w
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235925/akademia-m
- lodych-dzikow-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/235925/akademia-mlodych-dzikow-warszawa-akademia
+ -koszykowki-komorow
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235929@wozkosz
@@ -137,8 +149,12 @@ DTSTAMP:20270124T180000Z
 DTSTART:20270124T180000Z
 DTEND:20270124T193000Z
 SUMMARY:Akademia Koszykówki Komorów - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235929/akademia-k
- oszykowki-komorow-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235929/akademia-koszykowki-komorow-uks-bialole
+ ka-warszawa
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235934@wozkosz
@@ -146,8 +162,13 @@ DTSTAMP:20270220T140000Z
 DTSTART:20270220T140000Z
 DTEND:20270220T153000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235934/ak-legii-w
- arszawa-sj-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235934/ak-legii-warszawa-sj-aka
+ demia-koszykowki-komorow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235940@wozkosz
@@ -155,8 +176,11 @@ DTSTAMP:20270228T180000Z
 DTSTART:20270228T180000Z
 DTEND:20270228T193000Z
 SUMMARY:Akademia Koszykówki Komorów - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235940/akademia-k
- oszykowki-komorow-mks-grojec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235940/akademia-koszykowki-komorow-mks-grojec
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235943@wozkosz
@@ -164,8 +188,13 @@ DTSTAMP:20270307T143000Z
 DTSTART:20270307T143000Z
 DTEND:20270307T160000Z
 SUMMARY:AZS UW-MBA Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235943/azs-uw-mba
- -warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/235943/azs-uw-mba-warszawa-akadem
+ ia-koszykowki-komorow
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235951@wozkosz
@@ -173,8 +202,8 @@ DTSTAMP:20270411T170000Z
 DTSTART:20270411T170000Z
 DTEND:20270411T183000Z
 SUMMARY:Akademia Koszykówki Komorów - Trybański Basketball Academy
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235951/akademia-k
- oszykowki-komorow-trybanski-basketball-academy
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235951/akademia-koszykow
+ ki-komorow-trybanski-basketball-academy
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235952@wozkosz
@@ -182,8 +211,8 @@ DTSTAMP:20270418T170000Z
 DTSTART:20270418T170000Z
 DTEND:20270418T183000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235952/kks-redcit
- y-zyrardow-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235952/kks-redcity-zyrar
+ dow-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235961@wozkosz
@@ -191,7 +220,7 @@ DTSTAMP:20270425T100000Z
 DTSTART:20270425T100000Z
 DTEND:20270425T113000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235961/muks-baske
- t-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235961/muks-basket-warsz
+ awa-akademia-koszykowki-komorow
 END:VEVENT
 END:VCALENDAR

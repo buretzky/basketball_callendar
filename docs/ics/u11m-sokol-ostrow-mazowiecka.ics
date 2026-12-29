@@ -9,8 +9,8 @@ DTSTAMP:20261128T170000Z
 DTSTART:20261128T170000Z
 DTEND:20261128T183000Z
 SUMMARY:Sokół Ostrów Mazowiecka - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239047/sokol-ostr
- ow-mazowiecka-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239047/sokol-ostrow-mazo
+ wiecka-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239051@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261205T110000Z
 DTSTART:20261205T110000Z
 DTEND:20261205T123000Z
 SUMMARY:uks LA BASKET Warszawa - Sokół Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239051/uks-la-bas
- ket-warszawa-sokol-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239051/uks-la-basket-war
+ szawa-sokol-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239054@wozkosz
@@ -27,8 +27,13 @@ DTSTAMP:20270109T130000Z
 DTSTART:20270109T130000Z
 DTEND:20270109T143000Z
 SUMMARY:Sokół Ostrów Mazowiecka - A2R Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239054/sokol-ostr
- ow-mazowiecka-a2r-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-Widowiskowa+im.+Jana+Paw%C5%82a+II%2C+ul.+Tr%C4%99bickiego+10%2C+0
+ 7-300+Ostr%C3%B3w+Mazowiecka
+Szczegóły: https://wozkosz.pl/mecz/239054/
+ sokol-ostrow-mazowiecka-a2r-warszawa
+LOCATION:Hala Sportowo-Widowiskowa im. Jana Pawła II\, ul. Trębickiego 
+ 10\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239060@wozkosz
@@ -36,8 +41,13 @@ DTSTAMP:20270123T100000Z
 DTSTART:20270123T100000Z
 DTEND:20270123T113000Z
 SUMMARY:GOSiR Dębe Wielkie - Sokół Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239060/gosir-debe
- -wielkie-sokol-ostrow-mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+w+D%C4%99bem+Wielkim%2C+ul.+Warszawska+78B+05-311+D%C4%99be+Wielki
+ e%2C+05-311+D%C4%99be+Wielkie
+Szczegóły: https://wozkosz.pl/mecz/239060
+ /gosir-debe-wielkie-sokol-ostrow-mazowiecka
+LOCATION:Hala Sportowa w Dębem Wielkim\, ul. Warszawska 78B 05-311 Dębe
+  Wielkie\, 05-311 Dębe Wielkie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239061@wozkosz
@@ -46,8 +56,13 @@ DTSTART:20270220T100000Z
 DTEND:20270220T113000Z
 SUMMARY:Sokół Ostrów Mazowiecka - UKS Probasket MOSiR Mińsk Mazowieck
  i
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239061/sokol-ostr
- ow-mazowiecka-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-Widowiskowa+im.+Jana+Paw%C5%82a+II%2C+ul.+Tr%C4%99bickiego+10%2C+0
+ 7-300+Ostr%C3%B3w+Mazowiecka
+Szczegóły: https://wozkosz.pl/mecz/239061/
+ sokol-ostrow-mazowiecka-uks-probasket-mosir-minsk-mazowiecki
+LOCATION:Hala Sportowo-Widowiskowa im. Jana Pawła II\, ul. Trębickiego 
+ 10\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239068@wozkosz
@@ -55,8 +70,13 @@ DTSTAMP:20270306T100000Z
 DTSTART:20270306T100000Z
 DTEND:20270306T113000Z
 SUMMARY:Sokół Ostrów Mazowiecka - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239068/sokol-ostr
- ow-mazowiecka-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-Widowiskowa+im.+Jana+Paw%C5%82a+II%2C+ul.+Tr%C4%99bickiego+10%2C+0
+ 7-300+Ostr%C3%B3w+Mazowiecka
+Szczegóły: https://wozkosz.pl/mecz/239068/
+ sokol-ostrow-mazowiecka-azs-uw-mba-warszawa
+LOCATION:Hala Sportowo-Widowiskowa im. Jana Pawła II\, ul. Trębickiego 
+ 10\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239070@wozkosz
@@ -64,7 +84,12 @@ DTSTAMP:20270313T100000Z
 DTSTART:20270313T100000Z
 DTEND:20270313T113000Z
 SUMMARY:GDS Wilki Radzymin - Sokół Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239070/gds-wilki-
- radzymin-sokol-ostrow-mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/239070/gds-w
+ ilki-radzymin-sokol-ostrow-mazowiecka
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
 END:VEVENT
 END:VCALENDAR

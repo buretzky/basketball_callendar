@@ -9,8 +9,8 @@ DTSTAMP:20260910T163000Z
 DTSTART:20260910T163000Z
 DTEND:20260910T180000Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225525/uks-bialol
- eka-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225525/uks-bialoleka-war
+ szawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225526@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T101500Z
 DTSTART:20260912T101500Z
 DTEND:20260912T114500Z
 SUMMARY:MUKS Piaseczno - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225526/muks-piase
- czno-kks-polonia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225526/muks-piaseczno-kk
+ s-polonia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225528@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260913T101500Z
 DTSTART:20260913T101500Z
 DTEND:20260913T114500Z
 SUMMARY:MUKS Piaseczno - PGE Znicz Basket Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225528/muks-piase
- czno-pge-znicz-basket-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225528/muks-piaseczno-pg
+ e-znicz-basket-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233048@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261004T100000Z
 DTSTART:20261004T100000Z
 DTEND:20261004T113000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233048/akademia-m
- lodych-dzikow-warszawa-orange-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233048/akademia-mlodych-
+ dzikow-warszawa-orange-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233046@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261011T130000Z
 DTSTART:20261011T130000Z
 DTEND:20261011T143000Z
 SUMMARY:MUKS Piaseczno - MKS Świt Nowy Dwór Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233046/muks-piase
- czno-mks-swit-nowy-dwor-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233046/muks-piaseczno-mk
+ s-swit-nowy-dwor-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233051@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261017T103000Z
 DTSTART:20261017T103000Z
 DTEND:20261017T120000Z
 SUMMARY:MUKS Piaseczno - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233051/muks-piase
- czno-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233051/muks-piaseczno-sk
+ s-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233055@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261025T143000Z
 DTSTART:20261025T143000Z
 DTEND:20261025T160000Z
 SUMMARY:Wawerriors Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233055/wawerriors
- -warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233055/wawerriors-warsza
+ wa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233063@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261121T140000Z
 DTSTART:20261121T140000Z
 DTEND:20261121T153000Z
 SUMMARY:MUKS Piaseczno - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233063/muks-piase
- czno-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233063/muks-piaseczno-ak
+ ademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233066@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261128T140000Z
 DTSTART:20261128T140000Z
 DTEND:20261128T153000Z
 SUMMARY:SKS Basket Siedlce - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233066/sks-basket
- -siedlce-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233066/sks-basket-siedlc
+ e-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233061@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261205T123000Z
 DTSTART:20261205T123000Z
 DTEND:20261205T140000Z
 SUMMARY:MKS Świt Nowy Dwór Mazowiecki - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233061/mks-swit-n
- owy-dwor-mazowiecki-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233061/mks-swit-nowy-dwo
+ r-mazowiecki-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233070@wozkosz
@@ -99,7 +99,7 @@ DTSTAMP:20261219T171500Z
 DTSTART:20261219T171500Z
 DTEND:20261219T184500Z
 SUMMARY:MUKS Piaseczno - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233070/muks-piase
- czno-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233070/muks-piaseczno-wa
+ werriors-warszawa
 END:VEVENT
 END:VCALENDAR

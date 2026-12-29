@@ -9,8 +9,8 @@ DTSTAMP:20260907T183000Z
 DTSTART:20260907T183000Z
 DTEND:20260907T200000Z
 SUMMARY:PGE Znicz Basket Pruszków - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225957/pge-znicz-
- basket-pruszkow-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225957/pge-znicz-basket-
+ pruszkow-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225955@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260909T160000Z
 DTSTART:20260909T160000Z
 DTEND:20260909T173000Z
 SUMMARY:Polonia Warszawa - ANiMALES
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225955/polonia-wa
- rszawa-animales
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225955/polonia-warszawa-
+ animales
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232522@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261001T173000Z
 DTSTART:20261001T173000Z
 DTEND:20261001T190000Z
 SUMMARY:uks LA BASKET Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232522/uks-la-bas
- ket-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232522/uks-la-basket-war
+ szawa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232525@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261021T160000Z
 DTSTART:20261021T160000Z
 DTEND:20261021T173000Z
 SUMMARY:Polonia Warszawa - Profbud Legia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232525/polonia-wa
- rszawa-profbud-legia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232525/polonia-warszawa-
+ profbud-legia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232528@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261112T193000Z
 DTSTART:20261112T193000Z
 DTEND:20261112T210000Z
 SUMMARY:KKS Polonia III Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232528/kks-poloni
- a-iii-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232528/kks-polonia-iii-w
+ arszawa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232531@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261122T110000Z
 DTSTART:20261122T110000Z
 DTEND:20261122T123000Z
 SUMMARY:Polonia Warszawa - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232531/polonia-wa
- rszawa-kks-polonia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232531/polonia-warszawa-
+ kks-polonia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232534@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261207T180000Z
 DTSTART:20261207T180000Z
 DTEND:20261207T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa II - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232534/uks-gim-92
- -ursynow-warszawa-ii-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232534/uks-gim-92-ursyno
+ w-warszawa-ii-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232537@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261216T183000Z
 DTSTART:20261216T183000Z
 DTEND:20261216T200000Z
 SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232537/polonia-wa
- rszawa-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232537/polonia-warszawa-
+ uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232540@wozkosz
@@ -81,8 +81,13 @@ DTSTAMP:20270111T150000Z
 DTSTART:20270111T150000Z
 DTEND:20270111T163000Z
 SUMMARY:Profbud Legia II Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232540/profbud-le
- gia-ii-warszawa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/232540/profbud-legia-ii-warszawa-poloni
+ a-warszawa
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232543@wozkosz
@@ -90,8 +95,13 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:Polonia Warszawa - KKS Polonia III Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232543/polonia-wa
- rszawa-kks-polonia-iii-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/232543/polonia-warszawa-kks-polonia-iii-warsza
+ wa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232546@wozkosz
@@ -99,8 +109,13 @@ DTSTAMP:20270228T230000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:(godzina nieustalona) KKS Polonia II Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232546/kks-poloni
- a-ii-warszawa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/232546/kks-polonia-ii-warszawa-polonia-warszaw
+ a
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232549@wozkosz
@@ -108,7 +123,12 @@ DTSTAMP:20270310T170000Z
 DTSTART:20270310T170000Z
 DTEND:20270310T183000Z
 SUMMARY:Polonia Warszawa - UKS GIM 92 Ursynów Warszawa II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232549/polonia-wa
- rszawa-uks-gim-92-ursynow-warszawa-ii
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/232549/polonia-warszawa-uks-gim-92-ursynow-war
+ szawa-ii
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

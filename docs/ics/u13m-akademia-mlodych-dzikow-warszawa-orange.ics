@@ -10,8 +10,8 @@ DTSTART:20261004T070000Z
 DTEND:20261004T083000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Młodych Dzików Warszawa Orang
  e
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233254/kks-redcit
- y-zyrardow-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233254/kks-redcity-zyrar
+ dow-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233257@wozkosz
@@ -20,8 +20,8 @@ DTSTART:20261011T100000Z
 DTEND:20261011T113000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Akademia Młodych Dzików Warsz
  awa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233257/uks-olimpi
- jczyk-2008-mszczonow-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233257/uks-olimpijczyk-2
+ 008-mszczonow-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233263@wozkosz
@@ -29,8 +29,8 @@ DTSTAMP:20261108T080000Z
 DTSTART:20261108T080000Z
 DTEND:20261108T093000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233263/akademia-m
- lodych-dzikow-warszawa-orange-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233263/akademia-mlodych-
+ dzikow-warszawa-orange-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233266@wozkosz
@@ -38,8 +38,8 @@ DTSTAMP:20261119T173000Z
 DTSTART:20261119T173000Z
 DTEND:20261119T190000Z
 SUMMARY:MUKS Pivot Piastów - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233266/muks-pivot
- -piastow-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233266/muks-pivot-piasto
+ w-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233269@wozkosz
@@ -48,8 +48,8 @@ DTSTART:20261129T110000Z
 DTEND:20261129T123000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - KKS RedCity Żyrardó
  w
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233269/akademia-m
- lodych-dzikow-warszawa-orange-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233269/akademia-mlodych-
+ dzikow-warszawa-orange-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233272@wozkosz
@@ -58,8 +58,8 @@ DTSTART:20261213T110000Z
 DTEND:20261213T123000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - UKS Olimpijczyk 2008 
  Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233272/akademia-m
- lodych-dzikow-warszawa-orange-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233272/akademia-mlodych-
+ dzikow-warszawa-orange-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233278@wozkosz
@@ -67,8 +67,12 @@ DTSTAMP:20270116T130000Z
 DTSTART:20270116T130000Z
 DTEND:20270116T143000Z
 SUMMARY:Klub Sportowy Raszyn - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233278/klub-sport
- owy-raszyn-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Sportu+Raszyn%2C+ul.+Sportowa+30%2C+05-090+Raszyn
+Szczegóły: https://w
+ ozkosz.pl/mecz/233278/klub-sportowy-raszyn-akademia-mlodych-dzikow-warsza
+ wa-orange
+LOCATION:Centrum Sportu Raszyn\, ul. Sportowa 30\, 05-090 Raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233281@wozkosz
@@ -76,7 +80,11 @@ DTSTAMP:20270124T130000Z
 DTSTART:20270124T130000Z
 DTEND:20270124T143000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233281/akademia-m
- lodych-dzikow-warszawa-orange-muks-pivot-piastow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/233281/akademia-mlodych-dzikow-warszawa-orange-m
+ uks-pivot-piastow
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20260926T103000Z
 DTSTART:20260926T103000Z
 DTEND:20260926T120000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - MKS Ochota II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234201/uks-kaback
- a-akademia-koszykowki-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234201/uks-kabacka-akade
+ mia-koszykowki-mks-ochota-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234202@wozkosz
@@ -19,8 +19,8 @@ DTSTART:20261003T081500Z
 DTEND:20261003T094500Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - MKS Ochota II Warszaw
  a
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234202/akademia-m
- lodych-dzikow-warszawa-orange-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234202/akademia-mlodych-
+ dzikow-warszawa-orange-mks-ochota-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234212@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261011T080000Z
 DTSTART:20261011T080000Z
 DTEND:20261011T093000Z
 SUMMARY:MKS Ochota II Warszawa - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234212/mks-ochota
- -ii-warszawa-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234212/mks-ochota-ii-war
+ szawa-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234207@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261017T113000Z
 DTSTART:20261017T113000Z
 DTEND:20261017T130000Z
 SUMMARY:RKS Skra Warszawa - MKS Ochota II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234207/rks-skra-w
- arszawa-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234207/rks-skra-warszawa
+ -mks-ochota-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234209@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261025T120000Z
 DTSTART:20261025T120000Z
 DTEND:20261025T133000Z
 SUMMARY:SKS Basket Siedlce - MKS Ochota II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234209/sks-basket
- -siedlce-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234209/sks-basket-siedlc
+ e-mks-ochota-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234216@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:MKS Ochota II Warszawa - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234216/mks-ochota
- -ii-warszawa-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234216/mks-ochota-ii-war
+ szawa-uks-kabacka-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234217@wozkosz
@@ -65,8 +65,8 @@ DTSTART:20261122T120000Z
 DTEND:20261122T133000Z
 SUMMARY:MKS Ochota II Warszawa - Akademia Młodych Dzików Warszawa Orang
  e
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234217/mks-ochota
- -ii-warszawa-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234217/mks-ochota-ii-war
+ szawa-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234224@wozkosz
@@ -74,8 +74,8 @@ DTSTAMP:20261212T100000Z
 DTSTART:20261212T100000Z
 DTEND:20261212T113000Z
 SUMMARY:MKS Ochota II Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234224/mks-ochota
- -ii-warszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234224/mks-ochota-ii-war
+ szawa-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234222@wozkosz
@@ -83,8 +83,8 @@ DTSTAMP:20261215T190000Z
 DTSTART:20261215T190000Z
 DTEND:20261215T203000Z
 SUMMARY:MKS Ochota II Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234222/mks-ochota
- -ii-warszawa-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234222/mks-ochota-ii-war
+ szawa-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234227@wozkosz
@@ -92,7 +92,7 @@ DTSTAMP:20261219T184500Z
 DTSTART:20261219T184500Z
 DTEND:20261219T201500Z
 SUMMARY:Legia Basket Schools - MKS Ochota II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234227/legia-bask
- et-schools-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234227/legia-basket-scho
+ ols-mks-ochota-ii-warszawa
 END:VEVENT
 END:VCALENDAR

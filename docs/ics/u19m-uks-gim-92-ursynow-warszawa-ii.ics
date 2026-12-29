@@ -9,8 +9,8 @@ DTSTAMP:20261005T170000Z
 DTSTART:20261005T170000Z
 DTEND:20261005T183000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa II - Profbud Legia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232524/uks-gim-92
- -ursynow-warszawa-ii-profbud-legia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232524/uks-gim-92-ursyno
+ w-warszawa-ii-profbud-legia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232526@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261020T184000Z
 DTSTART:20261020T184000Z
 DTEND:20261020T201000Z
 SUMMARY:KKS Polonia II Warszawa - UKS GIM 92 Ursynów Warszawa II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232526/kks-poloni
- a-ii-warszawa-uks-gim-92-ursynow-warszawa-ii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232526/kks-polonia-ii-wa
+ rszawa-uks-gim-92-ursynow-warszawa-ii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232529@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261109T180000Z
 DTSTART:20261109T180000Z
 DTEND:20261109T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa II - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232529/uks-gim-92
- -ursynow-warszawa-ii-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232529/uks-gim-92-ursyno
+ w-warszawa-ii-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232534@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261207T180000Z
 DTSTART:20261207T180000Z
 DTEND:20261207T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa II - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232534/uks-gim-92
- -ursynow-warszawa-ii-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232534/uks-gim-92-ursyno
+ w-warszawa-ii-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232533@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261210T193000Z
 DTSTART:20261210T193000Z
 DTEND:20261210T210000Z
 SUMMARY:KKS Polonia III Warszawa - UKS GIM 92 Ursynów Warszawa II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232533/kks-poloni
- a-iii-warszawa-uks-gim-92-ursynow-warszawa-ii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232533/kks-polonia-iii-w
+ arszawa-uks-gim-92-ursynow-warszawa-ii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232539@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261221T173000Z
 DTSTART:20261221T173000Z
 DTEND:20261221T190000Z
 SUMMARY:Profbud Legia II Warszawa - UKS GIM 92 Ursynów Warszawa II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232539/profbud-le
- gia-ii-warszawa-uks-gim-92-ursynow-warszawa-ii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232539/profbud-legia-ii-
+ warszawa-uks-gim-92-ursynow-warszawa-ii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232541@wozkosz
@@ -63,8 +63,12 @@ DTSTAMP:20270111T180000Z
 DTSTART:20270111T180000Z
 DTEND:20270111T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa II - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232541/uks-gim-92
- -ursynow-warszawa-ii-kks-polonia-ii-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/232541/uks-gim-92-ursynow-warszawa-ii-kks-polonia-ii-
+ warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232544@wozkosz
@@ -72,8 +76,12 @@ DTSTAMP:20270121T183000Z
 DTSTART:20270121T183000Z
 DTEND:20270121T200000Z
 SUMMARY:uks LA BASKET Warszawa - UKS GIM 92 Ursynów Warszawa II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232544/uks-la-bas
- ket-warszawa-uks-gim-92-ursynow-warszawa-ii
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/232544/uks-la-basket-warszawa-uks-gim-92-
+ ursynow-warszawa-ii
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232548@wozkosz
@@ -81,8 +89,12 @@ DTSTAMP:20270301T180000Z
 DTSTART:20270301T180000Z
 DTEND:20270301T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa II - KKS Polonia III Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232548/uks-gim-92
- -ursynow-warszawa-ii-kks-polonia-iii-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/232548/uks-gim-92-ursynow-warszawa-ii-kks-polonia-iii
+ -warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232549@wozkosz
@@ -90,7 +102,12 @@ DTSTAMP:20270310T170000Z
 DTSTART:20270310T170000Z
 DTEND:20270310T183000Z
 SUMMARY:Polonia Warszawa - UKS GIM 92 Ursynów Warszawa II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232549/polonia-wa
- rszawa-uks-gim-92-ursynow-warszawa-ii
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/232549/polonia-warszawa-uks-gim-92-ursynow-war
+ szawa-ii
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

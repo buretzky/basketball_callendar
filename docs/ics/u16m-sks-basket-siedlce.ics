@@ -9,8 +9,8 @@ DTSTAMP:20260918T144500Z
 DTSTART:20260918T144500Z
 DTEND:20260918T161500Z
 SUMMARY:MKS Pruszków - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225918/mks-pruszk
- ow-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225918/mks-pruszkow-sks-
+ basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225920@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260919T123000Z
 DTSTART:20260919T123000Z
 DTEND:20260919T140000Z
 SUMMARY:SKS Basket Siedlce - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225920/sks-basket
- -siedlce-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225920/sks-basket-siedlc
+ e-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225922@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260920T130000Z
 DTSTART:20260920T130000Z
 DTEND:20260920T143000Z
 SUMMARY:SKS Basket Siedlce - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225922/sks-basket
- -siedlce-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225922/sks-basket-siedlc
+ e-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234987@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261008T163000Z
 DTSTART:20261008T163000Z
 DTEND:20261008T180000Z
 SUMMARY:SKS Basket Siedlce - Sokół-Żubry Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234987/sks-basket
- -siedlce-sokol-zubry-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234987/sks-basket-siedlc
+ e-sokol-zubry-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234991@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261018T080000Z
 DTSTART:20261018T080000Z
 DTEND:20261018T093000Z
 SUMMARY:AZS UW-MBA II Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234991/azs-uw-mba
- -ii-warszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234991/azs-uw-mba-ii-war
+ szawa-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234997@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261029T173000Z
 DTSTART:20261029T173000Z
 DTEND:20261029T190000Z
 SUMMARY:SKS Basket Siedlce - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234997/sks-basket
- -siedlce-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234997/sks-basket-siedlc
+ e-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234992@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261105T173000Z
 DTSTART:20261105T173000Z
 DTEND:20261105T190000Z
 SUMMARY:SKS Basket Siedlce - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234992/sks-basket
- -siedlce-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234992/sks-basket-siedlc
+ e-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234999@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261122T130000Z
 DTSTART:20261122T130000Z
 DTEND:20261122T143000Z
 SUMMARY:Klub Sportowy Raszyn - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234999/klub-sport
- owy-raszyn-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234999/klub-sportowy-ras
+ zyn-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235002@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261204T170000Z
 DTSTART:20261204T170000Z
 DTEND:20261204T183000Z
 SUMMARY:Sokół-Żubry Ostrów Mazowiecka - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235002/sokol-zubr
- y-ostrow-mazowiecka-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235002/sokol-zubry-ostro
+ w-mazowiecka-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235006@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261210T173000Z
 DTSTART:20261210T173000Z
 DTEND:20261210T190000Z
 SUMMARY:SKS Basket Siedlce - AZS UW-MBA II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235006/sks-basket
- -siedlce-azs-uw-mba-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235006/sks-basket-siedlc
+ e-azs-uw-mba-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235007@wozkosz
@@ -99,8 +99,13 @@ DTSTAMP:20270109T090000Z
 DTSTART:20270109T090000Z
 DTEND:20270109T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235007/akademia-k
- oszykowki-ozarow-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/235007/akademia-koszykowki-ozarow-sks-basket-siedlce
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235012@wozkosz
@@ -108,8 +113,13 @@ DTSTAMP:20270113T173000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T190000Z
 SUMMARY:MKS Ochota Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235012/mks-ochota
- -warszawa-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/235012/mks-ochota-warszawa-s
+ ks-basket-siedlce
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235014@wozkosz
@@ -117,7 +127,10 @@ DTSTAMP:20270121T173000Z
 DTSTART:20270121T173000Z
 DTEND:20270121T190000Z
 SUMMARY:SKS Basket Siedlce - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235014/sks-basket
- -siedlce-klub-sportowy-raszyn
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/235014/sks-basket-siedlce-klub-sportowy-raszyn
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
 END:VEVENT
 END:VCALENDAR

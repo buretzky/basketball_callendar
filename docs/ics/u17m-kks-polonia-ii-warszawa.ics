@@ -9,8 +9,8 @@ DTSTAMP:20261011T100000Z
 DTSTART:20261011T100000Z
 DTEND:20261011T113000Z
 SUMMARY:KKS Polonia II Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233075/kks-poloni
- a-ii-warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233075/kks-polonia-ii-wa
+ rszawa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233079@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261024T122500Z
 DTSTART:20261024T122500Z
 DTEND:20261024T135500Z
 SUMMARY:UKS Białołęka Warszawa - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233079/uks-bialol
- eka-warszawa-kks-polonia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233079/uks-bialoleka-war
+ szawa-kks-polonia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233085@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261025T083000Z
 DTSTART:20261025T083000Z
 DTEND:20261025T100000Z
 SUMMARY:KKS Polonia II Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233085/kks-poloni
- a-ii-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233085/kks-polonia-ii-wa
+ rszawa-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233087@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261107T140000Z
 DTSTART:20261107T140000Z
 DTEND:20261107T153000Z
 SUMMARY:SPEED sport Basketball Academy - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233087/speed-spor
- t-basketball-academy-kks-polonia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233087/speed-sport-baske
+ tball-academy-kks-polonia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233090@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261115T140000Z
 DTSTART:20261115T140000Z
 DTEND:20261115T153000Z
 SUMMARY:Warsaw Basketball Select - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233090/warsaw-bas
- ketball-select-kks-polonia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233090/warsaw-basketball
+ -select-kks-polonia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233094@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261203T193000Z
 DTSTART:20261203T193000Z
 DTEND:20261203T210000Z
 SUMMARY:KKS Polonia II Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233094/kks-poloni
- a-ii-warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233094/kks-polonia-ii-wa
+ rszawa-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233100@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261213T120000Z
 DTSTART:20261213T120000Z
 DTEND:20261213T133000Z
 SUMMARY:KKS RedCity Żyrardów - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233100/kks-redcit
- y-zyrardow-kks-polonia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233100/kks-redcity-zyrar
+ dow-kks-polonia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233102@wozkosz
@@ -72,7 +72,7 @@ DTSTAMP:20261219T150000Z
 DTSTART:20261219T150000Z
 DTEND:20261219T163000Z
 SUMMARY:KKS Polonia II Warszawa - SPEED sport Basketball Academy
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233102/kks-poloni
- a-ii-warszawa-speed-sport-basketball-academy
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233102/kks-polonia-ii-wa
+ rszawa-speed-sport-basketball-academy
 END:VEVENT
 END:VCALENDAR

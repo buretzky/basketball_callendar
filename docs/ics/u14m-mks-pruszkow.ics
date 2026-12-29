@@ -9,8 +9,8 @@ DTSTAMP:20260919T084500Z
 DTSTART:20260919T084500Z
 DTEND:20260919T101500Z
 SUMMARY:MKS Pruszków - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225927/mks-pruszk
- ow-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225927/mks-pruszkow-kks-
+ redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225928@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260920T140000Z
 DTSTART:20260920T140000Z
 DTEND:20260920T153000Z
 SUMMARY:Trybański Basketball Academy - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225928/trybanski-
- basketball-academy-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225928/trybanski-basketb
+ all-academy-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235967@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261015T150000Z
 DTSTART:20261015T150000Z
 DTEND:20261015T163000Z
 SUMMARY:MKS Pruszków - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235967/mks-pruszk
- ow-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235967/mks-pruszkow-mks-
+ ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235969@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261021T170000Z
 DTSTART:20261021T170000Z
 DTEND:20261021T183000Z
 SUMMARY:MUKS Piaseczno - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235969/muks-piase
- czno-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235969/muks-piaseczno-mk
+ s-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235972@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261105T160000Z
 DTSTART:20261105T160000Z
 DTEND:20261105T173000Z
 SUMMARY:MKS Pruszków - Rysie Sochaczew
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235972/mks-pruszk
- ow-rysie-sochaczew
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235972/mks-pruszkow-rysi
+ e-sochaczew
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235976@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261112T180000Z
 DTSTART:20261112T180000Z
 DTEND:20261112T193000Z
 SUMMARY:Wisła Płock Basketball - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235976/wisla-ploc
- k-basketball-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235976/wisla-plock-baske
+ tball-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235984@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261125T180000Z
 DTSTART:20261125T180000Z
 DTEND:20261125T193000Z
 SUMMARY:MKS Pruszków - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235984/mks-pruszk
- ow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235984/mks-pruszkow-muks
+ -piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235982@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261127T174500Z
 DTSTART:20261127T174500Z
 DTEND:20261127T191500Z
 SUMMARY:MKS Ochota Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235982/mks-ochota
- -warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235982/mks-ochota-warsza
+ wa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235987@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261212T143000Z
 DTSTART:20261212T143000Z
 DTEND:20261212T160000Z
 SUMMARY:Rysie Sochaczew - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235987/rysie-soch
- aczew-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235987/rysie-sochaczew-m
+ ks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235991@wozkosz
@@ -90,7 +90,7 @@ DTSTAMP:20261219T151500Z
 DTSTART:20261219T151500Z
 DTEND:20261219T164500Z
 SUMMARY:MKS Pruszków - Wisła Płock Basketball
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235991/mks-pruszk
- ow-wisla-plock-basketball
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235991/mks-pruszkow-wisl
+ a-plock-basketball
 END:VEVENT
 END:VCALENDAR

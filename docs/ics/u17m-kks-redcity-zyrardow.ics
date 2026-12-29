@@ -9,8 +9,8 @@ DTSTAMP:20261004T130000Z
 DTSTART:20261004T130000Z
 DTEND:20261004T143000Z
 SUMMARY:Warsaw Basketball Select - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233078/warsaw-bas
- ketball-select-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233078/warsaw-basketball
+ -select-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233076@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T160000Z
 DTSTART:20261011T160000Z
 DTEND:20261011T173000Z
 SUMMARY:KKS RedCity Żyrardów - SPEED sport Basketball Academy
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233076/kks-redcit
- y-zyrardow-speed-sport-basketball-academy
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233076/kks-redcity-zyrar
+ dow-speed-sport-basketball-academy
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233081@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261018T110000Z
 DTSTART:20261018T110000Z
 DTEND:20261018T123000Z
 SUMMARY:KKS RedCity Żyrardów - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233081/kks-redcit
- y-zyrardow-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233081/kks-redcity-zyrar
+ dow-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233085@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261025T083000Z
 DTSTART:20261025T083000Z
 DTEND:20261025T100000Z
 SUMMARY:KKS Polonia II Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233085/kks-poloni
- a-ii-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233085/kks-polonia-ii-wa
+ rszawa-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233093@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261122T173000Z
 DTSTART:20261122T173000Z
 DTEND:20261122T190000Z
 SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233093/kks-redcit
- y-zyrardow-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233093/kks-redcity-zyrar
+ dow-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233091@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261128T140000Z
 DTSTART:20261128T140000Z
 DTEND:20261128T153000Z
 SUMMARY:SPEED sport Basketball Academy - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233091/speed-spor
- t-basketball-academy-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233091/speed-sport-baske
+ tball-academy-kks-redcity-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233100@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261213T120000Z
 DTSTART:20261213T120000Z
 DTEND:20261213T133000Z
 SUMMARY:KKS RedCity Żyrardów - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233100/kks-redcit
- y-zyrardow-kks-polonia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233100/kks-redcity-zyrar
+ dow-kks-polonia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233096@wozkosz
@@ -72,7 +72,7 @@ DTSTAMP:20261223T100000Z
 DTSTART:20261223T100000Z
 DTEND:20261223T113000Z
 SUMMARY:UKS Białołęka Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233096/uks-bialol
- eka-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233096/uks-bialoleka-war
+ szawa-kks-redcity-zyrardow
 END:VEVENT
 END:VCALENDAR

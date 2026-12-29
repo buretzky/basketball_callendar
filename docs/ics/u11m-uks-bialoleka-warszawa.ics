@@ -9,8 +9,8 @@ DTSTAMP:20261121T133000Z
 DTSTART:20261121T133000Z
 DTEND:20261121T150000Z
 SUMMARY:UKS Białołęka Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238930/uks-bialol
- eka-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238930/uks-bialoleka-war
+ szawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238934@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261128T144500Z
 DTSTART:20261128T144500Z
 DTEND:20261128T161500Z
 SUMMARY:Lajkers - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238934/lajkers-uk
- s-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238934/lajkers-uks-bialo
+ leka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238945@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261212T133000Z
 DTSTART:20261212T133000Z
 DTEND:20261212T150000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238945/akademia-m
- lodych-dzikow-warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238945/akademia-mlodych-
+ dzikow-warszawa-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238939@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261214T163000Z
 DTSTART:20261214T163000Z
 DTEND:20261214T180000Z
 SUMMARY:MKS Piotrówka Radom - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238939/mks-piotro
- wka-radom-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238939/mks-piotrowka-rad
+ om-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238948@wozkosz
@@ -45,8 +45,11 @@ DTSTAMP:20270109T133000Z
 DTSTART:20270109T133000Z
 DTEND:20270109T150000Z
 SUMMARY:UKS Białołęka Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238948/uks-bialol
- eka-warszawa-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+406%
+ 2C+%C5%9Awiderska+93%2C+03-128+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/238948/uks-bialoleka-warszawa-mks-pruszkow
+LOCATION:SP 406\, Świderska 93\, 03-128 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238956@wozkosz
@@ -54,8 +57,13 @@ DTSTAMP:20270110T090000Z
 DTSTART:20270110T090000Z
 DTEND:20270110T103000Z
 SUMMARY:MUKS Basket Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238956/muks-baske
- t-warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/238956/muks-basket-warszawa-
+ uks-bialoleka-warszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238966@wozkosz
@@ -63,8 +71,11 @@ DTSTAMP:20270124T133000Z
 DTSTART:20270124T133000Z
 DTEND:20270124T150000Z
 SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238966/uks-bialol
- eka-warszawa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+406%
+ 2C+%C5%9Awiderska+93%2C+03-128+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/238966/uks-bialoleka-warszawa-warsaw-basketball-select
+LOCATION:SP 406\, Świderska 93\, 03-128 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238968@wozkosz
@@ -72,8 +83,11 @@ DTSTAMP:20270221T160000Z
 DTSTART:20270221T160000Z
 DTEND:20270221T173000Z
 SUMMARY:Wawerriors Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238968/wawerriors
- -warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/238968/wawerriors-warszawa-uks-bialoleka-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238975@wozkosz
@@ -81,8 +95,13 @@ DTSTAMP:20270228T130000Z
 DTSTART:20270228T130000Z
 DTEND:20270228T143000Z
 SUMMARY:AK Legii Warszawa SJ - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238975/ak-legii-w
- arszawa-sj-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/238975/ak-legii-warszawa-sj-uks
+ -bialoleka-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238979@wozkosz
@@ -90,8 +109,11 @@ DTSTAMP:20270313T230000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238979/uks-bialol
- eka-warszawa-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+406%
+ 2C+%C5%9Awiderska+93%2C+03-128+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/238979/uks-bialoleka-warszawa-lajkers
+LOCATION:SP 406\, Świderska 93\, 03-128 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238984@wozkosz
@@ -99,8 +121,8 @@ DTSTAMP:20270321T120000Z
 DTSTART:20270321T120000Z
 DTEND:20270321T133000Z
 SUMMARY:UKS Białołęka Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238984/uks-bialol
- eka-warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238984/uks-bialoleka-war
+ szawa-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238990@wozkosz
@@ -109,8 +131,8 @@ DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - Akademia Młody
  ch Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238990/uks-bialol
- eka-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238990/uks-bialoleka-war
+ szawa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238993@wozkosz
@@ -118,8 +140,8 @@ DTSTAMP:20270413T160000Z
 DTSTART:20270413T160000Z
 DTEND:20270413T173000Z
 SUMMARY:MKS Pruszków - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/238993/mks-pruszk
- ow-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238993/mks-pruszkow-uks-
+ bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239001@wozkosz
@@ -128,8 +150,8 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - MUKS Basket War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239001/uks-bialol
- eka-warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239001/uks-bialoleka-war
+ szawa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239011@wozkosz
@@ -138,8 +160,8 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - UKS Białołęka
   Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239011/warsaw-bas
- ketball-select-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239011/warsaw-basketball
+ -select-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239013@wozkosz
@@ -148,7 +170,7 @@ DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - Wawerriors Wars
  zawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239013/uks-bialol
- eka-warszawa-wawerriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239013/uks-bialoleka-war
+ szawa-wawerriors-warszawa
 END:VEVENT
 END:VCALENDAR

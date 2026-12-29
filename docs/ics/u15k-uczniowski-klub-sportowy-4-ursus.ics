@@ -9,8 +9,8 @@ DTSTAMP:20261007T163000Z
 DTSTART:20261007T163000Z
 DTEND:20261007T180000Z
 SUMMARY:UKS MKK Siedlce - Uczniowski Klub Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233571/uks-mkk-si
- edlce-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233571/uks-mkk-siedlce-u
+ czniowski-klub-sportowy-4-ursus
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233576@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261024T100000Z
 DTSTART:20261024T100000Z
 DTEND:20261024T113000Z
 SUMMARY:Warsaw Basketball Elite - Uczniowski Klub Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233576/warsaw-bas
- ketball-elite-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233576/warsaw-basketball
+ -elite-uczniowski-klub-sportowy-4-ursus
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233580@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261107T113000Z
 DTSTART:20261107T113000Z
 DTEND:20261107T130000Z
 SUMMARY:UKS Huragan II Wołomin - Uczniowski Klub Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233580/uks-huraga
- n-ii-wolomin-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233580/uks-huragan-ii-wo
+ lomin-uczniowski-klub-sportowy-4-ursus
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233586@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261128T143000Z
 DTSTART:20261128T143000Z
 DTEND:20261128T160000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Ursus - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233586/uczniowski
- -klub-sportowy-4-ursus-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233586/uczniowski-klub-s
+ portowy-4-ursus-uks-mkk-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233591@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261212T170000Z
 DTSTART:20261212T170000Z
 DTEND:20261212T183000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Ursus - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233591/uczniowski
- -klub-sportowy-4-ursus-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233591/uczniowski-klub-s
+ portowy-4-ursus-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233595@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261219T090000Z
 DTSTART:20261219T090000Z
 DTEND:20261219T103000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Ursus - UKS Huragan II Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233595/uczniowski
- -klub-sportowy-4-ursus-uks-huragan-ii-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233595/uczniowski-klub-s
+ portowy-4-ursus-uks-huragan-ii-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240412@wozkosz
@@ -64,8 +64,12 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Ursus - Warsaw B
  asketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240412/uczniowski
- -klub-sportowy-4-ursus-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szkolna%2C+Zakrzewska+24%2C+00-737+Warszawa
+Szczegóły: https://w
+ ozkosz.pl/mecz/240412/uczniowski-klub-sportowy-4-ursus-warsaw-basketball-
+ select
+LOCATION:Hala Sportowa Szkolna\, Zakrzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240407@wozkosz
@@ -73,8 +77,11 @@ DTSTAMP:20270112T180000Z
 DTSTART:20270112T180000Z
 DTEND:20270112T193000Z
 SUMMARY:MUKS Piaseczno - Uczniowski Klub Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240407/muks-piase
- czno-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 240407/muks-piaseczno-uczniowski-klub-sportowy-4-ursus
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240414@wozkosz
@@ -83,8 +90,13 @@ DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - Uc
  zniowski Klub Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240414/mpkk-sokol
- ow-s-a-sokolow-podlaski-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/240414/mpkk-sokolow-s-a-sokolow-
+ podlaski-uczniowski-klub-sportowy-4-ursus
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240417@wozkosz
@@ -93,8 +105,12 @@ DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Ursus - UKS Hura
  gan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240417/uczniowski
- -klub-sportowy-4-ursus-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szkolna%2C+Zakrzewska+24%2C+00-737+Warszawa
+Szczegóły: https://w
+ ozkosz.pl/mecz/240417/uczniowski-klub-sportowy-4-ursus-uks-huragan-wolomi
+ n
+LOCATION:Hala Sportowa Szkolna\, Zakrzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240419@wozkosz
@@ -102,8 +118,11 @@ DTSTAMP:20270128T180000Z
 DTSTART:20270128T180000Z
 DTEND:20270128T193000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Ursus - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240419/uczniowski
- -klub-sportowy-4-ursus-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 240419/uczniowski-klub-sportowy-4-ursus-muks-piaseczno
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240424@wozkosz
@@ -112,8 +131,13 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Uczniowski Klub 
  Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240424/warsaw-bas
- ketball-select-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240424/warsaw-basketball-select-uczniows
+ ki-klub-sportowy-4-ursus
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240426@wozkosz
@@ -122,8 +146,12 @@ DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Ursus - MPKK Sok
  ołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240426/uczniowski
- -klub-sportowy-4-ursus-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szkolna%2C+Zakrzewska+24%2C+00-737+Warszawa
+Szczegóły: https://w
+ ozkosz.pl/mecz/240426/uczniowski-klub-sportowy-4-ursus-mpkk-sokolow-s-a-s
+ okolow-podlaski
+LOCATION:Hala Sportowa Szkolna\, Zakrzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240429@wozkosz
@@ -131,7 +159,10 @@ DTSTAMP:20270306T140000Z
 DTSTART:20270306T140000Z
 DTEND:20270306T153000Z
 SUMMARY:UKS Huragan Wołomin - Uczniowski Klub Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240429/uks-huraga
- n-wolomin-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240429/uks-huragan-wolomin-uczniowski-klub-sportowy-4-ursus
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 END:VCALENDAR

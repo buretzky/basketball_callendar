@@ -9,8 +9,8 @@ DTSTAMP:20261018T080000Z
 DTSTART:20261018T080000Z
 DTEND:20261018T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236583/akademia-k
- oszykowki-ozarow-gds-wilki-radzymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236583/akademia-koszykow
+ ki-ozarow-gds-wilki-radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236589@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261108T101500Z
 DTSTART:20261108T101500Z
 DTEND:20261108T114500Z
 SUMMARY:GDS Wilki Radzymin - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236589/gds-wilki-
- radzymin-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236589/gds-wilki-radzymi
+ n-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236591@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261121T110000Z
 DTSTART:20261121T110000Z
 DTEND:20261121T123000Z
 SUMMARY:AZS UW-MBA Warszawa - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236591/azs-uw-mba
- -warszawa-gds-wilki-radzymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236591/azs-uw-mba-warsza
+ wa-gds-wilki-radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236594@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261128T160000Z
 DTSTART:20261128T160000Z
 DTEND:20261128T173000Z
 SUMMARY:GDS Wilki Radzymin - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236594/gds-wilki-
- radzymin-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236594/gds-wilki-radzymi
+ n-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236598@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261212T113000Z
 DTSTART:20261212T113000Z
 DTEND:20261212T130000Z
 SUMMARY:GDS Wilki Radzymin - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236598/gds-wilki-
- radzymin-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236598/gds-wilki-radzymi
+ n-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236604@wozkosz
@@ -54,8 +54,13 @@ DTSTAMP:20270107T163000Z
 DTSTART:20270107T163000Z
 DTEND:20270107T180000Z
 SUMMARY:Klub Sportowy Greens Słupno - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236604/klub-sport
- owy-greens-slupno-gds-wilki-radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 604/klub-sportowy-greens-slupno-gds-wilki-radzymin
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236606@wozkosz
@@ -63,8 +68,13 @@ DTSTAMP:20270116T121500Z
 DTSTART:20270116T121500Z
 DTEND:20270116T134500Z
 SUMMARY:GDS Wilki Radzymin - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236606/gds-wilki-
- radzymin-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/236606/gds-w
+ ilki-radzymin-azs-uw-mba-warszawa
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236609@wozkosz
@@ -72,7 +82,12 @@ DTSTAMP:20270124T153000Z
 DTSTART:20270124T153000Z
 DTEND:20270124T170000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236609/akademia-k
- oszykowki-warriors-warszawa-gds-wilki-radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/236609/akademia-koszykowki-warriors-warszawa-gd
+ s-wilki-radzymin
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

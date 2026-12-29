@@ -9,8 +9,8 @@ DTSTAMP:20261004T080000Z
 DTSTART:20261004T080000Z
 DTEND:20261004T093000Z
 SUMMARY:MUKS Basket Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233136/muks-baske
- t-warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233136/muks-basket-warsz
+ awa-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233142@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261010T083000Z
 DTSTART:20261010T083000Z
 DTEND:20261010T100000Z
 SUMMARY:UKS Jedynka Marki - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233142/uks-jedynk
- a-marki-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233142/uks-jedynka-marki
+ -muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233145@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261015T170000Z
 DTSTART:20261015T170000Z
 DTEND:20261015T183000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233145/muks-baske
- t-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233145/muks-basket-warsz
+ awa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233153@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261028T184500Z
 DTSTART:20261028T184500Z
 DTEND:20261028T201500Z
 SUMMARY:AK Legii Warszawa SJ - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233153/ak-legii-w
- arszawa-sj-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233153/ak-legii-warszawa
+ -sj-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233154@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261108T090000Z
 DTSTART:20261108T090000Z
 DTEND:20261108T103000Z
 SUMMARY:MUKS Basket Warszawa - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233154/muks-baske
- t-warszawa-mks-piotrowka-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233154/muks-basket-warsz
+ awa-mks-piotrowka-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233163@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:MUKS Basket Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233163/muks-baske
- t-warszawa-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233163/muks-basket-warsz
+ awa-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233165@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261123T174500Z
 DTSTART:20261123T174500Z
 DTEND:20261123T191500Z
 SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233165/muks-baske
- t-warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233165/muks-basket-warsz
+ awa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233172@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T090000Z
 DTSTART:20261129T090000Z
 DTEND:20261129T103000Z
 SUMMARY:MUKS Basket Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233172/muks-baske
- t-warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233172/muks-basket-warsz
+ awa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233181@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261217T154500Z
 DTSTART:20261217T154500Z
 DTEND:20261217T171500Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233181/uks-bialol
- eka-warszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233181/uks-bialoleka-war
+ szawa-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233187@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261221T180000Z
 DTSTART:20261221T180000Z
 DTEND:20261221T193000Z
 SUMMARY:MUKS Basket Warszawa - UKS Jedynka Marki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233187/muks-baske
- t-warszawa-uks-jedynka-marki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233187/muks-basket-warsz
+ awa-uks-jedynka-marki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233176@wozkosz
@@ -99,8 +99,12 @@ DTSTAMP:20270104T151000Z
 DTSTART:20270104T151000Z
 DTEND:20270104T164000Z
 SUMMARY:Akademia Koszykówki Komorów - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233176/akademia-k
- oszykowki-komorow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/233176/akademia-koszykowki-komorow-muks-basket
+ -warszawa
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233190@wozkosz
@@ -108,8 +112,12 @@ DTSTAMP:20270110T090000Z
 DTSTART:20270110T090000Z
 DTEND:20270110T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233190/akademia-m
- lodych-dzikow-warszawa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/233190/akademia-mlodych-dzikow-warszawa-muks-bas
+ ket-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233198@wozkosz
@@ -117,8 +125,13 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233198/muks-baske
- t-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/233198/muks-basket-warszawa-
+ ak-legii-warszawa-sj
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233199@wozkosz
@@ -126,8 +139,11 @@ DTSTAMP:20270123T100000Z
 DTSTART:20270123T100000Z
 DTEND:20270123T113000Z
 SUMMARY:MKS Piotrówka Radom - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233199/mks-piotro
- wka-radom-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/233199/mks-piotrowka-radom-muks-basket-warszawa
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233208@wozkosz
@@ -135,8 +151,13 @@ DTSTAMP:20270221T123000Z
 DTSTART:20270221T123000Z
 DTEND:20270221T140000Z
 SUMMARY:AZS UW-MBA Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233208/azs-uw-mba
- -warszawa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/233208/azs-uw-mba-warszawa-muks-b
+ asket-warszawa
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233210@wozkosz
@@ -144,8 +165,13 @@ DTSTAMP:20270228T090000Z
 DTSTART:20270228T090000Z
 DTEND:20270228T103000Z
 SUMMARY:Warsaw Basketball Select - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233210/warsaw-bas
- ketball-select-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/233210/warsaw-basketball-sel
+ ect-muks-basket-warszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233217@wozkosz
@@ -153,8 +179,11 @@ DTSTAMP:20270306T093000Z
 DTSTART:20270306T093000Z
 DTEND:20270306T110000Z
 SUMMARY:MKS Pruszków - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233217/mks-pruszk
- ow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/233217/mks-pruszkow-muks-basket-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233221@wozkosz
@@ -162,7 +191,7 @@ DTSTAMP:20270321T090000Z
 DTSTART:20270321T090000Z
 DTEND:20270321T103000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233221/muks-baske
- t-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233221/muks-basket-warsz
+ awa-akademia-koszykowki-komorow
 END:VEVENT
 END:VCALENDAR

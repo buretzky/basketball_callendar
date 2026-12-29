@@ -9,8 +9,8 @@ DTSTAMP:20261003T103000Z
 DTSTART:20261003T103000Z
 DTEND:20261003T120000Z
 SUMMARY:UKS PWiK Huragan Wołomin - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233598/uks-pwik-h
- uragan-wolomin-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233598/uks-pwik-huragan-
+ wolomin-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233600@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261015T163000Z
 DTSTART:20261015T163000Z
 DTEND:20261015T180000Z
 SUMMARY:SKK Polonia Warszawa U16 - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233600/skk-poloni
- a-warszawa-u16-uks-pwik-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233600/skk-polonia-warsz
+ awa-u16-uks-pwik-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233607@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261028T163000Z
 DTSTART:20261028T163000Z
 DTEND:20261028T180000Z
 SUMMARY:UKS PWiK Huragan Wołomin - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233607/uks-pwik-h
- uragan-wolomin-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233607/uks-pwik-huragan-
+ wolomin-uczniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233608@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261108T140000Z
 DTSTART:20261108T140000Z
 DTEND:20261108T153000Z
 SUMMARY:UKS PWiK Huragan Wołomin - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233608/uks-pwik-h
- uragan-wolomin-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233608/uks-pwik-huragan-
+ wolomin-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233603@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261114T090000Z
 DTSTART:20261114T090000Z
 DTEND:20261114T103000Z
 SUMMARY:UKS PWiK Huragan Wołomin - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233603/uks-pwik-h
- uragan-wolomin-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233603/uks-pwik-huragan-
+ wolomin-uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233613@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:MKS Pruszków - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233613/mks-pruszk
- ow-uks-pwik-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233613/mks-pruszkow-uks-
+ pwik-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233615@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261122T140000Z
 DTSTART:20261122T140000Z
 DTEND:20261122T153000Z
 SUMMARY:UKS PWiK Huragan Wołomin - SKK Polonia Warszawa U16
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233615/uks-pwik-h
- uragan-wolomin-skk-polonia-warszawa-u16
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233615/uks-pwik-huragan-
+ wolomin-skk-polonia-warszawa-u16
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233618@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261201T160000Z
 DTSTART:20261201T160000Z
 DTEND:20261201T173000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233618/uks-olimpi
- jczyk-2008-mszczonow-uks-pwik-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233618/uks-olimpijczyk-2
+ 008-mszczonow-uks-pwik-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233622@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261212T113000Z
 DTSTART:20261212T113000Z
 DTEND:20261212T130000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233622/uczniowski
- -klub-sportowy-4-lomza-uks-pwik-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233622/uczniowski-klub-s
+ portowy-4-lomza-uks-pwik-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233623@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261220T080000Z
 DTSTART:20261220T080000Z
 DTEND:20261220T093000Z
 SUMMARY:uks LA BASKET Warszawa - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233623/uks-la-bas
- ket-warszawa-uks-pwik-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233623/uks-la-basket-war
+ szawa-uks-pwik-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240550@wozkosz
@@ -99,8 +99,11 @@ DTSTAMP:20270110T140000Z
 DTSTART:20270110T140000Z
 DTEND:20270110T153000Z
 SUMMARY:UKS PWiK Huragan Wołomin - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240550/uks-pwik-h
- uragan-wolomin-ks-trojka-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240550/uks-pwik-huragan-wolomin-ks-trojka-zyrardow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240553@wozkosz
@@ -109,8 +112,13 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - UKS PWiK Huragan 
  Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240553/warsaw-bas
- ketball-elite-uks-pwik-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240553/warsaw-basketball-elite-uks-pwik-
+ huragan-wolomin
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240556@wozkosz
@@ -118,8 +126,11 @@ DTSTAMP:20270124T140000Z
 DTSTART:20270124T140000Z
 DTEND:20270124T153000Z
 SUMMARY:UKS PWiK Huragan Wołomin - SKK Polonia Warszawa 2010
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240556/uks-pwik-h
- uragan-wolomin-skk-polonia-warszawa-2010
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240556/uks-pwik-huragan-wolomin-skk-polonia-warszawa-2010
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240559@wozkosz
@@ -127,8 +138,11 @@ DTSTAMP:20270221T120000Z
 DTSTART:20270221T120000Z
 DTEND:20270221T133000Z
 SUMMARY:KS Trójka Żyrardów - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240559/ks-trojka-
- zyrardow-uks-pwik-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/240559/ks-trojka-zyrardow-uks-pwik-huragan-wolomin
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240562@wozkosz
@@ -136,8 +150,11 @@ DTSTAMP:20270228T140000Z
 DTSTART:20270228T140000Z
 DTEND:20270228T153000Z
 SUMMARY:UKS PWiK Huragan Wołomin - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240562/uks-pwik-h
- uragan-wolomin-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/240562/uks-pwik-huragan-wolomin-warsaw-basketball-elite
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240565@wozkosz
@@ -145,7 +162,10 @@ DTSTAMP:20270306T090000Z
 DTSTART:20270306T090000Z
 DTEND:20270306T103000Z
 SUMMARY:SKK Polonia Warszawa 2010 - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240565/skk-poloni
- a-warszawa-2010-uks-pwik-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
+Szczegóły: https://wozko
+ sz.pl/mecz/240565/skk-polonia-warszawa-2010-uks-pwik-huragan-wolomin
+LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 END:VCALENDAR

@@ -10,8 +10,8 @@ DTSTART:20261010T143000Z
 DTEND:20261010T160000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS LA BASKET/4 Ursus Wa
  rszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232412/akademia-k
- oszykowki-warriors-warszawa-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232412/akademia-koszykow
+ ki-warriors-warszawa-uks-la-basket-4-ursus-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232415@wozkosz
@@ -19,8 +19,8 @@ DTSTAMP:20261029T173000Z
 DTSTART:20261029T173000Z
 DTEND:20261029T190000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232415/uks-la-bas
- ket-4-ursus-warszawa-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232415/uks-la-basket-4-u
+ rsus-warszawa-uks-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232421@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261125T163000Z
 DTSTART:20261125T163000Z
 DTEND:20261125T180000Z
 SUMMARY:UKS Huragan Wołomin - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232421/uks-huraga
- n-wolomin-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232421/uks-huragan-wolom
+ in-uks-la-basket-4-ursus-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232422@wozkosz
@@ -38,8 +38,8 @@ DTSTART:20261128T160000Z
 DTEND:20261128T173000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS LA BASKET/4 Ursus Wa
  rszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232422/mpkk-sokol
- ow-s-a-sokolow-podlaski-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232422/mpkk-sokolow-s-a-
+ sokolow-podlaski-uks-la-basket-4-ursus-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232429@wozkosz
@@ -47,8 +47,8 @@ DTSTAMP:20261213T083000Z
 DTSTART:20261213T083000Z
 DTEND:20261213T100000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232429/uks-la-bas
- ket-4-ursus-warszawa-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232429/uks-la-basket-4-u
+ rsus-warszawa-uks-mkk-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232431@wozkosz
@@ -56,8 +56,13 @@ DTSTAMP:20270110T130000Z
 DTSTART:20270110T130000Z
 DTEND:20270110T143000Z
 SUMMARY:AK Legii Warszawa SJ - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232431/ak-legii-w
- arszawa-sj-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/232431/ak-legii-warszawa-sj-uks
+ -la-basket-4-ursus-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232436@wozkosz
@@ -65,8 +70,12 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232436/uks-la-bas
- ket-4-ursus-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/232436/uks-la-basket-4-ursus-warszawa-aka
+ demia-koszykowki-ozarow
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232440@wozkosz
@@ -75,8 +84,12 @@ DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - Akademia Koszykówki Warriors Wa
  rszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232440/uks-la-bas
- ket-4-ursus-warszawa-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/232440/uks-la-basket-4-ursus-warszawa-aka
+ demia-koszykowki-warriors-warszawa
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232443@wozkosz
@@ -84,8 +97,12 @@ DTSTAMP:20270226T160000Z
 DTSTART:20270226T160000Z
 DTEND:20270226T173000Z
 SUMMARY:UKS 4 Łomża - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232443/uks-4-lomz
- a-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/232443/uks-4-lomza-uks-la-basket-
+ 4-ursus-warszawa
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232449@wozkosz
@@ -93,8 +110,8 @@ DTSTAMP:20270314T090000Z
 DTSTART:20270314T090000Z
 DTEND:20270314T103000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232449/uks-la-bas
- ket-4-ursus-warszawa-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232449/uks-la-basket-4-u
+ rsus-warszawa-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232450@wozkosz
@@ -103,8 +120,8 @@ DTSTART:20270404T080000Z
 DTEND:20270404T093000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - MPKK Sokołów S.A. Sokołów Po
  dlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232450/uks-la-bas
- ket-4-ursus-warszawa-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232450/uks-la-basket-4-u
+ rsus-warszawa-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232459@wozkosz
@@ -112,8 +129,8 @@ DTSTAMP:20270411T080000Z
 DTSTART:20270411T080000Z
 DTEND:20270411T093000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232459/uks-la-bas
- ket-4-ursus-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232459/uks-la-basket-4-u
+ rsus-warszawa-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232457@wozkosz
@@ -121,8 +138,8 @@ DTSTAMP:20270418T080000Z
 DTSTART:20270418T080000Z
 DTEND:20270418T093000Z
 SUMMARY:UKS MKK Siedlce - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232457/uks-mkk-si
- edlce-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232457/uks-mkk-siedlce-u
+ ks-la-basket-4-ursus-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232464@wozkosz
@@ -130,7 +147,7 @@ DTSTAMP:20270515T083000Z
 DTSTART:20270515T083000Z
 DTEND:20270515T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232464/akademia-k
- oszykowki-ozarow-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232464/akademia-koszykow
+ ki-ozarow-uks-la-basket-4-ursus-warszawa
 END:VEVENT
 END:VCALENDAR

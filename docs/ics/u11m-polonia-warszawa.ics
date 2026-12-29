@@ -9,8 +9,8 @@ DTSTAMP:20261128T170000Z
 DTSTART:20261128T170000Z
 DTEND:20261128T183000Z
 SUMMARY:Sokół Ostrów Mazowiecka - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239047/sokol-ostr
- ow-mazowiecka-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239047/sokol-ostrow-mazo
+ wiecka-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239056@wozkosz
@@ -18,8 +18,13 @@ DTSTAMP:20270109T100000Z
 DTSTART:20270109T100000Z
 DTEND:20270109T113000Z
 SUMMARY:GDS Wilki Radzymin - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239056/gds-wilki-
- radzymin-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/239056/gds-w
+ ilki-radzymin-polonia-warszawa
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239050@wozkosz
@@ -27,8 +32,12 @@ DTSTAMP:20270117T110000Z
 DTSTART:20270117T110000Z
 DTEND:20270117T123000Z
 SUMMARY:Polonia Warszawa - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239050/polonia-wa
- rszawa-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/239050/polonia-warszawa-azs-uw-mba-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239057@wozkosz
@@ -36,8 +45,13 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239057/uks-probas
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/239057/uks-probas
  ket-mosir-minsk-mazowiecki-polonia-warszawa
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239064@wozkosz
@@ -45,8 +59,12 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239064/polonia-wa
- rszawa-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/239064/polonia-warszawa-uks-la-basket-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239066@wozkosz
@@ -54,8 +72,11 @@ DTSTAMP:20270306T103000Z
 DTSTART:20270306T103000Z
 DTEND:20270306T120000Z
 SUMMARY:A2R Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239066/a2r-warsza
- wa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+396%2C+Ul.+Anny+German+5+A%2C+01-794+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/239066/a2r-warszawa-polonia-warszawa
+LOCATION:Hala Sportowa SP 396\, Ul. Anny German 5 A\, 01-794 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239071@wozkosz
@@ -63,7 +84,11 @@ DTSTAMP:20270314T110000Z
 DTSTART:20270314T110000Z
 DTEND:20270314T123000Z
 SUMMARY:Polonia Warszawa - GOSiR Dębe Wielkie
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239071/polonia-wa
- rszawa-gosir-debe-wielkie
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/239071/polonia-warszawa-gosir-debe-wielkie
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

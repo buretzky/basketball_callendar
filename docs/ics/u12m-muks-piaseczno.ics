@@ -9,8 +9,8 @@ DTSTAMP:20260926T080000Z
 DTSTART:20260926T080000Z
 DTEND:20260926T093000Z
 SUMMARY:MUKS Piaseczno - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225905/muks-piase
- czno-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225905/muks-piaseczno-ak
+ ademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225908@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260926T143000Z
 DTSTART:20260926T143000Z
 DTEND:20260926T160000Z
 SUMMARY:MKS Pruszków - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225908/mks-pruszk
- ow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225908/mks-pruszkow-muks
+ -piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225910@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260927T100000Z
 DTSTART:20260927T100000Z
 DTEND:20260927T113000Z
 SUMMARY:MUKS Piaseczno - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225910/muks-piase
- czno-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225910/muks-piaseczno-mk
+ s-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236612@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261016T150000Z
 DTSTART:20261016T150000Z
 DTEND:20261016T163000Z
 SUMMARY:MUKS Piaseczno - Team Tigers Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236612/muks-piase
- czno-team-tigers-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236612/muks-piaseczno-te
+ am-tigers-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236616@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261024T080000Z
 DTSTART:20261024T080000Z
 DTEND:20261024T093000Z
 SUMMARY:uks LA BASKET Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236616/uks-la-bas
- ket-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236616/uks-la-basket-war
+ szawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236622@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261120T163000Z
 DTSTART:20261120T163000Z
 DTEND:20261120T180000Z
 SUMMARY:MUKS Piaseczno - Uczniowski Klub Sportowy JEDYNKA Przasnysz
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236622/muks-piase
- czno-uczniowski-klub-sportowy-jedynka-przasnysz
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236622/muks-piaseczno-uc
+ zniowski-klub-sportowy-jedynka-przasnysz
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236624@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261128T090000Z
 DTSTART:20261128T090000Z
 DTEND:20261128T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236624/uks-probas
- ket-mosir-minsk-mazowiecki-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236624/uks-probasket-mos
+ ir-minsk-mazowiecki-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236627@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T160000Z
 DTSTART:20261129T160000Z
 DTEND:20261129T173000Z
 SUMMARY:Team Tigers Radom - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236627/team-tiger
- s-radom-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236627/team-tigers-radom
+ -muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236631@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261218T160000Z
 DTSTART:20261218T160000Z
 DTEND:20261218T173000Z
 SUMMARY:MUKS Piaseczno - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236631/muks-piase
- czno-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236631/muks-piaseczno-uk
+ s-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236637@wozkosz
@@ -90,8 +90,13 @@ DTSTAMP:20270116T150000Z
 DTSTART:20270116T150000Z
 DTEND:20270116T163000Z
 SUMMARY:Uczniowski Klub Sportowy JEDYNKA Przasnysz - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236637/uczniowski
- -klub-sportowy-jedynka-przasnysz-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=HALA+SP
+ ORTOWA+PRZY+SP+NR1+W+PRZASNYSZU%2C+UL.+%C5%BBWIRKI+I+WIGURY+4%2C+06-300+P
+ RZASNYSZ
+Szczegóły: https://wozkosz.pl/mecz/236637/uczniowski-klub-spor
+ towy-jedynka-przasnysz-muks-piaseczno
+LOCATION:HALA SPORTOWA PRZY SP NR1 W PRZASNYSZU\, UL. ŻWIRKI I WIGURY 4\
+ , 06-300 PRZASNYSZ
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236639@wozkosz
@@ -99,7 +104,10 @@ DTSTAMP:20270122T160000Z
 DTSTART:20270122T160000Z
 DTEND:20270122T173000Z
 SUMMARY:MUKS Piaseczno - UKS Probasket MOSiR Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236639/muks-piase
- czno-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/236639/muks-piaseczno-uks-probasket-mosir-minsk-mazowiecki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 END:VCALENDAR

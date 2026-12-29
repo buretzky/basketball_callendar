@@ -9,8 +9,8 @@ DTSTAMP:20260926T103000Z
 DTSTART:20260926T103000Z
 DTEND:20260926T120000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - MKS Ochota II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234201/uks-kaback
- a-akademia-koszykowki-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234201/uks-kabacka-akade
+ mia-koszykowki-mks-ochota-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234203@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261003T113000Z
 DTSTART:20261003T113000Z
 DTEND:20261003T130000Z
 SUMMARY:RKS Skra Warszawa - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234203/rks-skra-w
- arszawa-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234203/rks-skra-warszawa
+ -uks-kabacka-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234206@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261017T103000Z
 DTSTART:20261017T103000Z
 DTEND:20261017T120000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234206/uks-kaback
- a-akademia-koszykowki-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234206/uks-kabacka-akade
+ mia-koszykowki-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234210@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261024T170000Z
 DTSTART:20261024T170000Z
 DTEND:20261024T183000Z
 SUMMARY:Legia Basket Schools - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234210/legia-bask
- et-schools-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234210/legia-basket-scho
+ ols-uks-kabacka-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234211@wozkosz
@@ -46,8 +46,8 @@ DTSTART:20261107T113000Z
 DTEND:20261107T130000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - Akademia Młodych Dzików Wars
  zawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234211/uks-kaback
- a-akademia-koszykowki-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234211/uks-kabacka-akade
+ mia-koszykowki-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234216@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:MKS Ochota II Warszawa - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234216/mks-ochota
- -ii-warszawa-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234216/mks-ochota-ii-war
+ szawa-uks-kabacka-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234218@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261121T113000Z
 DTSTART:20261121T113000Z
 DTEND:20261121T130000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234218/uks-kaback
- a-akademia-koszykowki-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234218/uks-kabacka-akade
+ mia-koszykowki-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234221@wozkosz
@@ -73,8 +73,8 @@ DTSTAMP:20261206T120000Z
 DTSTART:20261206T120000Z
 DTEND:20261206T133000Z
 SUMMARY:SKS Basket Siedlce - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234221/sks-basket
- -siedlce-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234221/sks-basket-siedlc
+ e-uks-kabacka-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234225@wozkosz
@@ -82,8 +82,8 @@ DTSTAMP:20261212T120000Z
 DTSTART:20261212T120000Z
 DTEND:20261212T133000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234225/uks-kaback
- a-akademia-koszykowki-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234225/uks-kabacka-akade
+ mia-koszykowki-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234226@wozkosz
@@ -92,7 +92,7 @@ DTSTART:20261219T091500Z
 DTEND:20261219T104500Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - UKS Kabacka Akademia 
  Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234226/akademia-m
- lodych-dzikow-warszawa-orange-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234226/akademia-mlodych-
+ dzikow-warszawa-orange-uks-kabacka-akademia-koszykowki
 END:VEVENT
 END:VCALENDAR

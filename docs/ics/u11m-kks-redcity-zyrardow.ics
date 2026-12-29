@@ -9,8 +9,8 @@ DTSTAMP:20261126T153000Z
 DTSTART:20261126T153000Z
 DTEND:20261126T170000Z
 SUMMARY:KKS RedCity Żyrardów - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239017/kks-redcit
- y-zyrardow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239017/kks-redcity-zyrar
+ dow-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239026@wozkosz
@@ -18,8 +18,13 @@ DTSTAMP:20270110T140000Z
 DTSTART:20270110T140000Z
 DTEND:20270110T153000Z
 SUMMARY:Team Tigers Radom - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239026/team-tiger
- s-radom-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Publicz
+ na+Szko%C5%82a+Podstawowa+nr+17%2C+ul.+Czarnoleska+10%2C+26-600+Radom
+Szc
+ zegóły: https://wozkosz.pl/mecz/239026/team-tigers-radom-kks-redcity-zy
+ rardow
+LOCATION:Publiczna Szkoła Podstawowa nr 17\, ul. Czarnoleska 10\, 26-600
+  Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239024@wozkosz
@@ -27,8 +32,11 @@ DTSTAMP:20270114T153000Z
 DTSTART:20270114T153000Z
 DTEND:20270114T170000Z
 SUMMARY:KKS RedCity Żyrardów - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239024/kks-redcit
- y-zyrardow-mks-grojec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239024/kks-redcity-zyrardow-mks-grojec
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239031@wozkosz
@@ -36,8 +44,11 @@ DTSTAMP:20270121T153000Z
 DTSTART:20270121T153000Z
 DTEND:20270121T170000Z
 SUMMARY:KKS RedCity Żyrardów - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239031/kks-redcit
- y-zyrardow-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239031/kks-redcity-zyrardow-uks-gim-92-ursynow-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239035@wozkosz
@@ -45,8 +56,13 @@ DTSTAMP:20270220T090000Z
 DTSTART:20270220T090000Z
 DTEND:20270220T103000Z
 SUMMARY:MKS Ochota Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239035/mks-ochota
- -warszawa-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/239035/mks-ochota-warszawa-k
+ ks-redcity-zyrardow
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239038@wozkosz
@@ -54,8 +70,11 @@ DTSTAMP:20270304T153000Z
 DTSTART:20270304T153000Z
 DTEND:20270304T170000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239038/kks-redcit
- y-zyrardow-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239038/kks-redcity-zyrardow-akademia-koszykowki-ozarow
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239044@wozkosz
@@ -63,7 +82,12 @@ DTSTAMP:20270311T170000Z
 DTSTART:20270311T170000Z
 DTEND:20270311T183000Z
 SUMMARY:GKK Grodzisk Mazowiecki - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239044/gkk-grodzi
- sk-mazowiecki-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/239044/gkk-grodzisk-mazowiecki-kks-redcity
+ -zyrardow
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 END:VCALENDAR

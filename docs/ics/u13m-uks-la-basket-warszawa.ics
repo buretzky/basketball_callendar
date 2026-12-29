@@ -9,8 +9,8 @@ DTSTAMP:20261004T110000Z
 DTSTART:20261004T110000Z
 DTEND:20261004T123000Z
 SUMMARY:uks LA BASKET Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233226/uks-la-bas
- ket-warszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233226/uks-la-basket-war
+ szawa-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233228@wozkosz
@@ -19,8 +19,8 @@ DTSTART:20261011T090000Z
 DTEND:20261011T103000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - uks LA BASKET Wars
  zawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233228/uczniowski
- -klub-sportowy-new-basket-gostynin-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233228/uczniowski-klub-s
+ portowy-new-basket-gostynin-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233235@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261107T133000Z
 DTSTART:20261107T133000Z
 DTEND:20261107T150000Z
 SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233235/akademia-k
- oszykowki-ozarow-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233235/akademia-koszykow
+ ki-ozarow-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233231@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261115T080000Z
 DTSTART:20261115T080000Z
 DTEND:20261115T093000Z
 SUMMARY:uks LA BASKET Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233231/uks-la-bas
- ket-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233231/uks-la-basket-war
+ szawa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233236@wozkosz
@@ -47,8 +47,8 @@ DTSTART:20261122T120000Z
 DTEND:20261122T133000Z
 SUMMARY:uks LA BASKET Warszawa - Miejski Klub Koszykówki w Górze Kalwar
  ii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233236/uks-la-bas
- ket-warszawa-miejski-klub-koszykowki-w-gorze-kalwarii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233236/uks-la-basket-war
+ szawa-miejski-klub-koszykowki-w-gorze-kalwarii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233241@wozkosz
@@ -56,8 +56,8 @@ DTSTAMP:20261201T160000Z
 DTSTART:20261201T160000Z
 DTEND:20261201T173000Z
 SUMMARY:SKS Basket Siedlce - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233241/sks-basket
- -siedlce-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233241/sks-basket-siedlc
+ e-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233243@wozkosz
@@ -66,8 +66,8 @@ DTSTART:20261213T103000Z
 DTEND:20261213T120000Z
 SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy New Basket Gost
  ynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233243/uks-la-bas
- ket-warszawa-uczniowski-klub-sportowy-new-basket-gostynin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233243/uks-la-basket-war
+ szawa-uczniowski-klub-sportowy-new-basket-gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233246@wozkosz
@@ -75,8 +75,12 @@ DTSTAMP:20270109T130000Z
 DTSTART:20270109T130000Z
 DTEND:20270109T143000Z
 SUMMARY:Polonia Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233246/polonia-wa
- rszawa-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/233246/polonia-warszawa-uks-la-basket-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233250@wozkosz
@@ -84,8 +88,13 @@ DTSTAMP:20270117T120000Z
 DTSTART:20270117T120000Z
 DTEND:20270117T133000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233250/uks-la-bas
- ket-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/233250/uks-la-basket-warsz
+ awa-akademia-koszykowki-ozarow
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233251@wozkosz
@@ -94,7 +103,12 @@ DTSTART:20270122T170000Z
 DTEND:20270122T183000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - uks LA BASKET Warsza
  wa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233251/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowo-widowiskowa%2C+ul.+Bia%C5%82ka+7%2C+05-530+G%C3%B3ra+Kalwaria
+Szcz
+ egóły: https://wozkosz.pl/mecz/233251/miejski-klub-koszykowki-w-gorze-k
+ alwarii-uks-la-basket-warszawa
+LOCATION:Hala Sportowo-widowiskowa\, ul. Białka 7\, 05-530 Góra Kalwari
+ a
 END:VEVENT
 END:VCALENDAR

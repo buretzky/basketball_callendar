@@ -9,8 +9,8 @@ DTSTAMP:20261122T163000Z
 DTSTART:20261122T163000Z
 DTEND:20261122T180000Z
 SUMMARY:UKS 4 Łomża - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239075/uks-4-lomz
- a-orly-basketu
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239075/uks-4-lomza-orly-
+ basketu
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239089@wozkosz
@@ -18,8 +18,11 @@ DTSTAMP:20270110T163000Z
 DTSTART:20270110T163000Z
 DTEND:20270110T180000Z
 SUMMARY:Orły Basketu - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239089/orly-baske
- tu-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239089/orly-basketu-uks-huragan-wolomin
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239086@wozkosz
@@ -27,8 +30,11 @@ DTSTAMP:20270117T093000Z
 DTSTART:20270117T093000Z
 DTEND:20270117T110000Z
 SUMMARY:Lajkers - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239086/lajkers-or
- ly-basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/239086/lajkers-orly-basketu
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239080@wozkosz
@@ -36,8 +42,12 @@ DTSTAMP:20270117T163000Z
 DTSTART:20270117T163000Z
 DTEND:20270117T180000Z
 SUMMARY:Orły Basketu - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239080/orly-baske
- tu-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239080/orly-basketu-mpkk-sokolow-s-a-sokolow-pod
+ laski
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239097@wozkosz
@@ -45,8 +55,11 @@ DTSTAMP:20270124T160000Z
 DTSTART:20270124T160000Z
 DTEND:20270124T173000Z
 SUMMARY:Wawerians Warszawa - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239097/wawerians-
- warszawa-orly-basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/239097/wawerians-warszawa-orly-basketu
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239107@wozkosz
@@ -54,8 +67,11 @@ DTSTAMP:20270226T133000Z
 DTSTART:20270226T133000Z
 DTEND:20270226T150000Z
 SUMMARY:Orły Basketu - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239107/orly-baske
- tu-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239107/orly-basketu-uks-la-basket-warszawa
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239109@wozkosz
@@ -63,8 +79,11 @@ DTSTAMP:20270307T150000Z
 DTSTART:20270307T150000Z
 DTEND:20270307T163000Z
 SUMMARY:AK Kusy Łomianki - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239109/ak-kusy-lo
- mianki-orly-basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/239109/ak-kusy-lomianki-orly-basketu
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239116@wozkosz
@@ -72,7 +91,7 @@ DTSTAMP:20270320T230000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:(godzina nieustalona) Orły Basketu - Ks Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239116/orly-baske
- tu-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239116/orly-basketu-ks-t
+ rojka-zyrardow
 END:VEVENT
 END:VCALENDAR

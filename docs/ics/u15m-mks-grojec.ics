@@ -9,8 +9,8 @@ DTSTAMP:20261010T080000Z
 DTSTART:20261010T080000Z
 DTEND:20261010T093000Z
 SUMMARY:MKS Grójec - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234144/mks-grojec
- -kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234144/mks-grojec-kks-po
+ lonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234149@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261025T120000Z
 DTSTART:20261025T120000Z
 DTEND:20261025T133000Z
 SUMMARY:MKS Grójec - Sokół Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234149/mks-grojec
- -sokol-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234149/mks-grojec-sokol-
+ ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234146@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261029T170000Z
 DTSTART:20261029T170000Z
 DTEND:20261029T183000Z
 SUMMARY:Lajkers - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234146/lajkers-mk
- s-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234146/lajkers-mks-groje
+ c
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234159@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261129T133000Z
 DTSTART:20261129T133000Z
 DTEND:20261129T150000Z
 SUMMARY:KKS Polonia Warszawa - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234159/kks-poloni
- a-warszawa-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234159/kks-polonia-warsz
+ awa-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234161@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261201T170000Z
 DTSTART:20261201T170000Z
 DTEND:20261201T183000Z
 SUMMARY:MKS Grójec - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234161/mks-grojec
- -lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234161/mks-grojec-lajker
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234164@wozkosz
@@ -54,7 +54,7 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:Sokół Ostrów Mazowiecka - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234164/sokol-ostr
- ow-mazowiecka-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234164/sokol-ostrow-mazo
+ wiecka-mks-grojec
 END:VEVENT
 END:VCALENDAR

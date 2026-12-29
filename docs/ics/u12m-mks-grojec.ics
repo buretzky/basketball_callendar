@@ -9,8 +9,8 @@ DTSTAMP:20260926T070000Z
 DTSTART:20260926T070000Z
 DTEND:20260926T083000Z
 SUMMARY:MKS Grójec - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225911/mks-grojec
- -lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225911/mks-grojec-lajker
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225914@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260926T140000Z
 DTSTART:20260926T140000Z
 DTEND:20260926T153000Z
 SUMMARY:MKS Piotrówka Radom - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225914/mks-piotro
- wka-radom-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225914/mks-piotrowka-rad
+ om-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225916@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260927T100000Z
 DTSTART:20260927T100000Z
 DTEND:20260927T113000Z
 SUMMARY:MKS Grójec - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225916/mks-grojec
- -uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225916/mks-grojec-uks-gi
+ m-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236552@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261018T090000Z
 DTSTART:20261018T090000Z
 DTEND:20261018T103000Z
 SUMMARY:MKS Grójec - UKS Kabacka Akademia Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236552/mks-grojec
- -uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236552/mks-grojec-uks-ka
+ backa-akademia-koszykowki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236556@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261025T113000Z
 DTSTART:20261025T113000Z
 DTEND:20261025T130000Z
 SUMMARY:GLKS Orzeł Nadarzyn - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236556/glks-orzel
- -nadarzyn-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236556/glks-orzel-nadarz
+ yn-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236562@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261121T150000Z
 DTSTART:20261121T150000Z
 DTEND:20261121T163000Z
 SUMMARY:MKS Grójec - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236562/mks-grojec
- -uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236562/mks-grojec-uks-gi
+ m-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236564@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261130T161500Z
 DTSTART:20261130T161500Z
 DTEND:20261130T174500Z
 SUMMARY:MKS Ochota Warszawa - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236564/mks-ochota
- -warszawa-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236564/mks-ochota-warsza
+ wa-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236567@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261205T113000Z
 DTSTART:20261205T113000Z
 DTEND:20261205T130000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236567/uks-kaback
- a-akademia-koszykowki-mks-grojec
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236567/uks-kabacka-akade
+ mia-koszykowki-mks-grojec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236571@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261220T100000Z
 DTSTART:20261220T100000Z
 DTEND:20261220T113000Z
 SUMMARY:MKS Grójec - GLKS Orzeł Nadarzyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236571/mks-grojec
- -glks-orzel-nadarzyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236571/mks-grojec-glks-o
+ rzel-nadarzyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236577@wozkosz
@@ -90,8 +90,11 @@ DTSTAMP:20270116T111500Z
 DTSTART:20270116T111500Z
 DTEND:20270116T124500Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - MKS Grójec
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236577/uks-gim-92
- -ursynow-warszawa-mks-grojec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/236577/uks-gim-92-ursynow-warszawa-mks-grojec
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236579@wozkosz
@@ -99,7 +102,10 @@ DTSTAMP:20270124T100000Z
 DTSTART:20270124T100000Z
 DTEND:20270124T113000Z
 SUMMARY:MKS Grójec - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236579/mks-grojec
- -mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/236579/mks-grojec-mks-ochota-warszawa
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 END:VCALENDAR

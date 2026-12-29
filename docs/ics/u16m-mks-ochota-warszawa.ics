@@ -9,8 +9,8 @@ DTSTAMP:20261007T163000Z
 DTSTART:20261007T163000Z
 DTEND:20261007T180000Z
 SUMMARY:MKS Ochota Warszawa - Klub Sportowy Raszyn
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234988/mks-ochota
- -warszawa-klub-sportowy-raszyn
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234988/mks-ochota-warsza
+ wa-klub-sportowy-raszyn
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234990@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261016T170000Z
 DTSTART:20261016T170000Z
 DTEND:20261016T183000Z
 SUMMARY:Sokół-Żubry Ostrów Mazowiecka - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234990/sokol-zubr
- y-ostrow-mazowiecka-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234990/sokol-zubry-ostro
+ w-mazowiecka-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234997@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261029T173000Z
 DTSTART:20261029T173000Z
 DTEND:20261029T190000Z
 SUMMARY:SKS Basket Siedlce - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234997/sks-basket
- -siedlce-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234997/sks-basket-siedlc
+ e-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234993@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261104T173000Z
 DTSTART:20261104T173000Z
 DTEND:20261104T190000Z
 SUMMARY:MKS Ochota Warszawa - AZS UW-MBA II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234993/mks-ochota
- -warszawa-azs-uw-mba-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234993/mks-ochota-warsza
+ wa-azs-uw-mba-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234998@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261118T173000Z
 DTSTART:20261118T173000Z
 DTEND:20261118T190000Z
 SUMMARY:MKS Ochota Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234998/mks-ochota
- -warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234998/mks-ochota-warsza
+ wa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235003@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261203T180000Z
 DTSTART:20261203T180000Z
 DTEND:20261203T193000Z
 SUMMARY:Klub Sportowy Raszyn - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235003/klub-sport
- owy-raszyn-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235003/klub-sportowy-ras
+ zyn-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235005@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261209T173000Z
 DTSTART:20261209T173000Z
 DTEND:20261209T190000Z
 SUMMARY:MKS Ochota Warszawa - Sokół-Żubry Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235005/mks-ochota
- -warszawa-sokol-zubry-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235005/mks-ochota-warsza
+ wa-sokol-zubry-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235008@wozkosz
@@ -72,8 +72,12 @@ DTSTAMP:20270110T090000Z
 DTSTART:20270110T090000Z
 DTEND:20270110T103000Z
 SUMMARY:AZS UW-MBA II Warszawa - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235008/azs-uw-mba
- -ii-warszawa-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Wydzia%
+ C5%82+Zarz%C4%85dzania+UW%2C+ul.+Szturmowa+3%2C+02-678+Warszawa
+Szczegó
+ ły: https://wozkosz.pl/mecz/235008/azs-uw-mba-ii-warszawa-mks-ochota-war
+ szawa
+LOCATION:Wydział Zarządzania UW\, ul. Szturmowa 3\, 02-678 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235012@wozkosz
@@ -81,8 +85,13 @@ DTSTAMP:20270113T173000Z
 DTSTART:20270113T173000Z
 DTEND:20270113T190000Z
 SUMMARY:MKS Ochota Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235012/mks-ochota
- -warszawa-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/235012/mks-ochota-warszawa-s
+ ks-basket-siedlce
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235013@wozkosz
@@ -90,7 +99,12 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235013/akademia-k
- oszykowki-ozarow-mks-ochota-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/235013/akademia-koszykowki-ozarow-mks-ochota-warszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 END:VCALENDAR

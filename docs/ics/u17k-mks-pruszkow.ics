@@ -9,8 +9,8 @@ DTSTAMP:20261003T103000Z
 DTSTART:20261003T103000Z
 DTEND:20261003T120000Z
 SUMMARY:UKS PWiK Huragan Wołomin - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233598/uks-pwik-h
- uragan-wolomin-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233598/uks-pwik-huragan-
+ wolomin-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233599@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T073000Z
 DTSTART:20261011T073000Z
 DTEND:20261011T090000Z
 SUMMARY:uks LA BASKET Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233599/uks-la-bas
- ket-warszawa-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233599/uks-la-basket-war
+ szawa-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233604@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261018T080000Z
 DTSTART:20261018T080000Z
 DTEND:20261018T093000Z
 SUMMARY:MKS Pruszków - SKK Polonia Warszawa U16
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233604/mks-pruszk
- ow-skk-polonia-warszawa-u16
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233604/mks-pruszkow-skk-
+ polonia-warszawa-u16
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233606@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261027T160000Z
 DTSTART:20261027T160000Z
 DTEND:20261027T173000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233606/uks-olimpi
- jczyk-2008-mszczonow-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233606/uks-olimpijczyk-2
+ 008-mszczonow-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233609@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261108T113000Z
 DTSTART:20261108T113000Z
 DTEND:20261108T130000Z
 SUMMARY:MKS Pruszków - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233609/mks-pruszk
- ow-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233609/mks-pruszkow-uczn
+ iowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233613@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:MKS Pruszków - UKS PWiK Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233613/mks-pruszk
- ow-uks-pwik-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233613/mks-pruszkow-uks-
+ pwik-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233614@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261122T090000Z
 DTSTART:20261122T090000Z
 DTEND:20261122T103000Z
 SUMMARY:MKS Pruszków - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233614/mks-pruszk
- ow-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233614/mks-pruszkow-uks-
+ la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233619@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261128T111500Z
 DTSTART:20261128T111500Z
 DTEND:20261128T124500Z
 SUMMARY:SKK Polonia Warszawa U16 - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233619/skk-poloni
- a-warszawa-u16-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233619/skk-polonia-warsz
+ awa-u16-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233621@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261204T170000Z
 DTSTART:20261204T170000Z
 DTEND:20261204T183000Z
 SUMMARY:MKS Pruszków - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233621/mks-pruszk
- ow-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233621/mks-pruszkow-uks-
+ olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233624@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261222T163000Z
 DTSTART:20261222T163000Z
 DTEND:20261222T180000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233624/uczniowski
- -klub-sportowy-4-lomza-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233624/uczniowski-klub-s
+ portowy-4-lomza-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240551@wozkosz
@@ -99,8 +99,13 @@ DTSTAMP:20270110T090000Z
 DTSTART:20270110T090000Z
 DTEND:20270110T103000Z
 SUMMARY:MKS Pruszków - SKK Polonia Warszawa 2010
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240551/mks-pruszk
- ow-skk-polonia-warszawa-2010
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/240551/mks-pruszkow-skk-polonia-wa
+ rszawa-2010
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240554@wozkosz
@@ -108,8 +113,11 @@ DTSTAMP:20270117T120000Z
 DTSTART:20270117T120000Z
 DTEND:20270117T133000Z
 SUMMARY:KS Trójka Żyrardów - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240554/ks-trojka-
- zyrardow-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/240554/ks-trojka-zyrardow-mks-pruszkow
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240557@wozkosz
@@ -117,8 +125,13 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:MKS Pruszków - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240557/mks-pruszk
- ow-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/240557/mks-pruszkow-warsaw-basketb
+ all-elite
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240560@wozkosz
@@ -126,8 +139,11 @@ DTSTAMP:20270220T090000Z
 DTSTART:20270220T090000Z
 DTEND:20270220T103000Z
 SUMMARY:SKK Polonia Warszawa 2010 - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240560/skk-poloni
- a-warszawa-2010-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
+Szczegóły: https://wozko
+ sz.pl/mecz/240560/skk-polonia-warszawa-2010-mks-pruszkow
+LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240563@wozkosz
@@ -135,8 +151,13 @@ DTSTAMP:20270228T090000Z
 DTSTART:20270228T090000Z
 DTEND:20270228T103000Z
 SUMMARY:MKS Pruszków - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240563/mks-pruszk
- ow-ks-trojka-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/240563/mks-pruszkow-ks-trojka-zyra
+ rdow
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240566@wozkosz
@@ -144,7 +165,12 @@ DTSTAMP:20270305T230000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240566/warsaw-bas
- ketball-elite-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240566/warsaw-basketball-elite-mks-prusz
+ kow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

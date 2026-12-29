@@ -9,8 +9,8 @@ DTSTAMP:20261009T150000Z
 DTSTART:20261009T150000Z
 DTEND:20261009T163000Z
 SUMMARY:UKS 4 Łomża - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232413/uks-4-lomz
- a-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232413/uks-4-lomza-uks-h
+ uragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232415@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261029T173000Z
 DTSTART:20261029T173000Z
 DTEND:20261029T190000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232415/uks-la-bas
- ket-4-ursus-warszawa-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232415/uks-la-basket-4-u
+ rsus-warszawa-uks-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232420@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261113T160000Z
 DTSTART:20261113T160000Z
 DTEND:20261113T173000Z
 SUMMARY:UKS 4 Łomża - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232420/uks-4-lomz
- a-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232420/uks-4-lomza-uks-m
+ kk-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232424@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261129T153000Z
 DTSTART:20261129T153000Z
 DTEND:20261129T170000Z
 SUMMARY:AK Legii Warszawa SJ - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232424/ak-legii-w
- arszawa-sj-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232424/ak-legii-warszawa
+ -sj-uks-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232427@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261211T160000Z
 DTSTART:20261211T160000Z
 DTEND:20261211T173000Z
 SUMMARY:UKS 4 Łomża - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232427/uks-4-lomz
- a-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232427/uks-4-lomza-akade
+ mia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232433@wozkosz
@@ -54,8 +54,13 @@ DTSTAMP:20270109T103000Z
 DTSTART:20270109T103000Z
 DTEND:20270109T120000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232433/akademia-k
- oszykowki-warriors-warszawa-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/232433/akademia-koszykowki-warriors-warszawa-uk
+ s-4-lomza
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232434@wozkosz
@@ -63,8 +68,12 @@ DTSTAMP:20270122T160000Z
 DTSTART:20270122T160000Z
 DTEND:20270122T173000Z
 SUMMARY:UKS 4 Łomża - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232434/uks-4-lomz
- a-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/232434/uks-4-lomza-mpkk-sokolow-s
+ -a-sokolow-podlaski
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232443@wozkosz
@@ -72,8 +81,12 @@ DTSTAMP:20270226T160000Z
 DTSTART:20270226T160000Z
 DTEND:20270226T173000Z
 SUMMARY:UKS 4 Łomża - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232443/uks-4-lomz
- a-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/232443/uks-4-lomza-uks-la-basket-
+ 4-ursus-warszawa
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232441@wozkosz
@@ -81,8 +94,11 @@ DTSTAMP:20270303T163000Z
 DTSTART:20270303T163000Z
 DTEND:20270303T180000Z
 SUMMARY:UKS Huragan Wołomin - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232441/uks-huraga
- n-wolomin-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/232441/uks-huragan-wolomin-uks-4-lomza
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232448@wozkosz
@@ -90,8 +106,8 @@ DTSTAMP:20270314T100000Z
 DTSTART:20270314T100000Z
 DTEND:20270314T113000Z
 SUMMARY:UKS MKK Siedlce - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232448/uks-mkk-si
- edlce-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232448/uks-mkk-siedlce-u
+ ks-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232452@wozkosz
@@ -99,8 +115,8 @@ DTSTAMP:20270402T150000Z
 DTSTART:20270402T150000Z
 DTEND:20270402T163000Z
 SUMMARY:UKS 4 Łomża - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232452/uks-4-lomz
- a-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232452/uks-4-lomza-ak-le
+ gii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232455@wozkosz
@@ -108,8 +124,8 @@ DTSTAMP:20270417T083000Z
 DTSTART:20270417T083000Z
 DTEND:20270417T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232455/akademia-k
- oszykowki-ozarow-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232455/akademia-koszykow
+ ki-ozarow-uks-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232461@wozkosz
@@ -117,8 +133,8 @@ DTSTAMP:20270507T150000Z
 DTSTART:20270507T150000Z
 DTEND:20270507T163000Z
 SUMMARY:UKS 4 Łomża - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232461/uks-4-lomz
- a-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232461/uks-4-lomza-akade
+ mia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232462@wozkosz
@@ -126,7 +142,7 @@ DTSTAMP:20270515T103000Z
 DTSTART:20270515T103000Z
 DTEND:20270515T120000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232462/mpkk-sokol
- ow-s-a-sokolow-podlaski-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232462/mpkk-sokolow-s-a-
+ sokolow-podlaski-uks-4-lomza
 END:VEVENT
 END:VCALENDAR

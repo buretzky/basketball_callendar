@@ -9,8 +9,8 @@ DTSTAMP:20261018T140000Z
 DTSTART:20261018T140000Z
 DTEND:20261018T153000Z
 SUMMARY:AK KUSY Łomianki - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236108/ak-kusy-lo
- mianki-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236108/ak-kusy-lomianki-
+ akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236113@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261107T113000Z
 DTSTART:20261107T113000Z
 DTEND:20261107T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236113/akademia-k
- oszykowki-ozarow-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236113/akademia-koszykow
+ ki-ozarow-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236118@wozkosz
@@ -28,8 +28,8 @@ DTSTART:20261122T104500Z
 DTEND:20261122T121500Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Akademia Koszykówki Oż
  arów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236118/akademia-k
- oszykowki-warriors-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236118/akademia-koszykow
+ ki-warriors-warszawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236128@wozkosz
@@ -38,8 +38,8 @@ DTSTART:20261206T083000Z
 DTEND:20261206T100000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Ożaró
  w
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236128/akademia-m
- lodych-dzikow-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236128/akademia-mlodych-
+ dzikow-warszawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236123@wozkosz
@@ -47,8 +47,8 @@ DTSTAMP:20261213T133000Z
 DTSTART:20261213T133000Z
 DTEND:20261213T150000Z
 SUMMARY:Akademia Koszykówki Ożarów - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236123/akademia-k
- oszykowki-ozarow-sp-65-warszawa-zoliborz
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236123/akademia-koszykow
+ ki-ozarow-sp-65-warszawa-zoliborz
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236133@wozkosz
@@ -56,8 +56,8 @@ DTSTAMP:20261220T113000Z
 DTSTART:20261220T113000Z
 DTEND:20261220T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236133/akademia-k
- oszykowki-ozarow-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236133/akademia-koszykow
+ ki-ozarow-uks-mkk-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236138@wozkosz
@@ -65,8 +65,14 @@ DTSTAMP:20270109T113000Z
 DTSTART:20270109T113000Z
 DTEND:20270109T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Sportu Trójka Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236138/akademia-k
- oszykowki-ozarow-akademia-sportu-trojka-legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236138/akademia-koszykowki-ozarow-akademia-sportu-trojka-legiono
+ wo
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236143@wozkosz
@@ -74,8 +80,13 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236143/akademia-k
- oszykowki-ozarow-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236143/akademia-koszykowki-ozarow-uks-la-basket-warszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236148@wozkosz
@@ -83,8 +94,13 @@ DTSTAMP:20270127T153000Z
 DTSTART:20270127T153000Z
 DTEND:20270127T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236148/gkk-grodzi
- sk-mazowiecki-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236148/gkk-grodzisk-mazowiecki-akademia-ko
+ szykowki-ozarow
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236153@wozkosz
@@ -92,8 +108,13 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - AK KUSY Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236153/akademia-k
- oszykowki-ozarow-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236153/akademia-koszykowki-ozarow-ak-kusy-lomianki
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236158@wozkosz
@@ -101,8 +122,13 @@ DTSTAMP:20270225T163000Z
 DTSTART:20270225T163000Z
 DTEND:20270225T180000Z
 SUMMARY:Klub Sportowy Greens Słupno - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236158/klub-sport
- owy-greens-slupno-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 158/klub-sportowy-greens-slupno-akademia-koszykowki-ozarow
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236163@wozkosz
@@ -111,8 +137,8 @@ DTSTART:20270314T090000Z
 DTEND:20270314T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Koszykówki Warriors War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236163/akademia-k
- oszykowki-ozarow-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236163/akademia-koszykow
+ ki-ozarow-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236168@wozkosz
@@ -121,8 +147,8 @@ DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Koszyk
  ówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236168/sp-65-wars
- zawa-zoliborz-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236168/sp-65-warszawa-zo
+ liborz-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236173@wozkosz
@@ -131,8 +157,8 @@ DTSTART:20270411T080000Z
 DTEND:20270411T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Młodych Dzików Warszaw
  a
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236173/akademia-k
- oszykowki-ozarow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236173/akademia-koszykow
+ ki-ozarow-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236178@wozkosz
@@ -140,8 +166,8 @@ DTSTAMP:20270422T141000Z
 DTSTART:20270422T141000Z
 DTEND:20270422T154000Z
 SUMMARY:UKS MKK Siedlce - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236178/uks-mkk-si
- edlce-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236178/uks-mkk-siedlce-a
+ kademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236183@wozkosz
@@ -149,8 +175,8 @@ DTSTAMP:20270509T080000Z
 DTSTART:20270509T080000Z
 DTEND:20270509T093000Z
 SUMMARY:Akademia Sportu Trójka Legionowo - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236183/akademia-s
- portu-trojka-legionowo-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236183/akademia-sportu-t
+ rojka-legionowo-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236188@wozkosz
@@ -158,8 +184,8 @@ DTSTAMP:20270515T080000Z
 DTSTART:20270515T080000Z
 DTEND:20270515T093000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236188/uks-la-bas
- ket-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236188/uks-la-basket-war
+ szawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236193@wozkosz
@@ -167,7 +193,7 @@ DTSTAMP:20270523T080000Z
 DTSTART:20270523T080000Z
 DTEND:20270523T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236193/akademia-k
- oszykowki-ozarow-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236193/akademia-koszykow
+ ki-ozarow-gkk-grodzisk-mazowiecki
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20261017T083000Z
 DTSTART:20261017T083000Z
 DTEND:20261017T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232411/akademia-k
- oszykowki-ozarow-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232411/akademia-koszykow
+ ki-ozarow-uks-mkk-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232417@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261108T140000Z
 DTSTART:20261108T140000Z
 DTEND:20261108T153000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232417/ak-legii-w
- arszawa-sj-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232417/ak-legii-warszawa
+ -sj-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232418@wozkosz
@@ -28,8 +28,8 @@ DTSTART:20261114T090000Z
 DTEND:20261114T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - MPKK Sokołów S.A. Sokołów Pod
  laski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232418/akademia-k
- oszykowki-ozarow-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232418/akademia-koszykow
+ ki-ozarow-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232427@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261211T160000Z
 DTSTART:20261211T160000Z
 DTEND:20261211T173000Z
 SUMMARY:UKS 4 Łomża - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232427/uks-4-lomz
- a-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232427/uks-4-lomza-akade
+ mia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232425@wozkosz
@@ -47,8 +47,8 @@ DTSTART:20261217T163000Z
 DTEND:20261217T180000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Akademia Koszykówki Oż
  arów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232425/akademia-k
- oszykowki-warriors-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232425/akademia-koszykow
+ ki-warriors-warszawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232432@wozkosz
@@ -56,8 +56,13 @@ DTSTAMP:20270109T093000Z
 DTSTART:20270109T093000Z
 DTEND:20270109T110000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232432/akademia-k
- oszykowki-ozarow-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+nr+1+im.+Janusza+Kusoci%C5%84skiego%2C+Szkolna+2%2C+05-85
+ 0+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/232432
+ /akademia-koszykowki-ozarow-uks-huragan-wolomin
+LOCATION:Szkoła Podstawowa nr 1 im. Janusza Kusocińskiego\, Szkolna 2\,
+  05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232436@wozkosz
@@ -65,8 +70,12 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232436/uks-la-bas
- ket-4-ursus-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/232436/uks-la-basket-4-ursus-warszawa-aka
+ demia-koszykowki-ozarow
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232439@wozkosz
@@ -74,8 +83,11 @@ DTSTAMP:20270221T090000Z
 DTSTART:20270221T090000Z
 DTEND:20270221T103000Z
 SUMMARY:UKS MKK Siedlce - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232439/uks-mkk-si
- edlce-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/232439/uks-mkk-siedlce-akademia-koszykowki-ozarow
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232445@wozkosz
@@ -83,8 +95,13 @@ DTSTAMP:20270227T093000Z
 DTSTART:20270227T093000Z
 DTEND:20270227T110000Z
 SUMMARY:Akademia Koszykówki Ożarów - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232445/akademia-k
- oszykowki-ozarow-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+nr+1+im.+Janusza+Kusoci%C5%84skiego%2C+Szkolna+2%2C+05-85
+ 0+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/232445
+ /akademia-koszykowki-ozarow-ak-legii-warszawa-sj
+LOCATION:Szkoła Podstawowa nr 1 im. Janusza Kusocińskiego\, Szkolna 2\,
+  05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232446@wozkosz
@@ -93,8 +110,13 @@ DTSTART:20270313T113000Z
 DTEND:20270313T130000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Akademia Koszykówki Oż
  arów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232446/mpkk-sokol
- ow-s-a-sokolow-podlaski-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/232446/mpkk-sokolow-s-a-sokolow-
+ podlaski-akademia-koszykowki-ozarow
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232453@wozkosz
@@ -103,8 +125,8 @@ DTSTART:20270403T163000Z
 DTEND:20270403T180000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Koszykówki Warriors War
  szawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232453/akademia-k
- oszykowki-ozarow-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232453/akademia-koszykow
+ ki-ozarow-akademia-koszykowki-warriors-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232455@wozkosz
@@ -112,8 +134,8 @@ DTSTAMP:20270417T083000Z
 DTSTART:20270417T083000Z
 DTEND:20270417T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232455/akademia-k
- oszykowki-ozarow-uks-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232455/akademia-koszykow
+ ki-ozarow-uks-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232460@wozkosz
@@ -121,8 +143,8 @@ DTSTAMP:20270512T153000Z
 DTSTART:20270512T153000Z
 DTEND:20270512T170000Z
 SUMMARY:UKS Huragan Wołomin - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232460/uks-huraga
- n-wolomin-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232460/uks-huragan-wolom
+ in-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232464@wozkosz
@@ -130,7 +152,7 @@ DTSTAMP:20270515T083000Z
 DTSTART:20270515T083000Z
 DTEND:20270515T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232464/akademia-k
- oszykowki-ozarow-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232464/akademia-koszykow
+ ki-ozarow-uks-la-basket-4-ursus-warszawa
 END:VEVENT
 END:VCALENDAR

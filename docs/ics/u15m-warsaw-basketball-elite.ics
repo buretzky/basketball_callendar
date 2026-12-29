@@ -9,8 +9,8 @@ DTSTAMP:20260927T103000Z
 DTSTART:20260927T103000Z
 DTEND:20260927T120000Z
 SUMMARY:Warsaw Basketball Elite - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234050/warsaw-bas
- ketball-elite-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234050/warsaw-basketball
+ -elite-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234059@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T140000Z
 DTSTART:20261011T140000Z
 DTEND:20261011T153000Z
 SUMMARY:Warsaw Basketball Elite - MKS Ochota Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234059/warsaw-bas
- ketball-elite-mks-ochota-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234059/warsaw-basketball
+ -elite-mks-ochota-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234068@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261024T163000Z
 DTSTART:20261024T163000Z
 DTEND:20261024T180000Z
 SUMMARY:Warsaw Basketball Elite - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234068/warsaw-bas
- ketball-elite-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234068/warsaw-basketball
+ -elite-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234070@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261025T120000Z
 DTSTART:20261025T120000Z
 DTEND:20261025T133000Z
 SUMMARY:Wawerriors Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234070/wawerriors
- -warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234070/wawerriors-warsza
+ wa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234058@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261031T093000Z
 DTSTART:20261031T093000Z
 DTEND:20261031T110000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234058/akademia-m
- lodych-dzikow-warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234058/akademia-mlodych-
+ dzikow-warszawa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234077@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261108T151500Z
 DTSTART:20261108T151500Z
 DTEND:20261108T164500Z
 SUMMARY:Warsaw Basketball Elite - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234077/warsaw-bas
- ketball-elite-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234077/warsaw-basketball
+ -elite-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234081@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261114T113000Z
 DTSTART:20261114T113000Z
 DTEND:20261114T130000Z
 SUMMARY:MKS Pruszków - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234081/mks-pruszk
- ow-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234081/mks-pruszkow-wars
+ aw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234086@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261122T151500Z
 DTSTART:20261122T151500Z
 DTEND:20261122T164500Z
 SUMMARY:Warsaw Basketball Elite - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234086/warsaw-bas
- ketball-elite-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234086/warsaw-basketball
+ -elite-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234092@wozkosz
@@ -82,8 +82,8 @@ DTSTART:20261205T160000Z
 DTEND:20261205T173000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Warsaw Basketbal
  l Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234092/carglass-a
- kademia-koszykowki-hydrotruck-radom-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234092/carglass-akademia
+ -koszykowki-hydrotruck-radom-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234095@wozkosz
@@ -91,8 +91,8 @@ DTSTAMP:20261212T104500Z
 DTSTART:20261212T104500Z
 DTEND:20261212T121500Z
 SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234095/muks-baske
- t-warszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234095/muks-basket-warsz
+ awa-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234103@wozkosz
@@ -100,8 +100,8 @@ DTSTAMP:20261219T160000Z
 DTSTART:20261219T160000Z
 DTEND:20261219T173000Z
 SUMMARY:Warsaw Basketball Elite - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234103/warsaw-bas
- ketball-elite-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234103/warsaw-basketball
+ -elite-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234104@wozkosz
@@ -109,8 +109,13 @@ DTSTAMP:20270103T090000Z
 DTSTART:20270103T090000Z
 DTEND:20270103T103000Z
 SUMMARY:MKS Ochota Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234104/mks-ochota
- -warszawa-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/234104/mks-ochota-warszawa-w
+ arsaw-basketball-elite
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234113@wozkosz
@@ -118,8 +123,13 @@ DTSTAMP:20270110T180000Z
 DTSTART:20270110T180000Z
 DTEND:20270110T193000Z
 SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234113/ak-legii-w
- arszawa-sj-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/234113/ak-legii-warszawa-sj-war
+ saw-basketball-elite
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234115@wozkosz
@@ -127,8 +137,13 @@ DTSTAMP:20270117T100000Z
 DTSTART:20270117T100000Z
 DTEND:20270117T113000Z
 SUMMARY:Warsaw Basketball Elite - Wawerriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234115/warsaw-bas
- ketball-elite-wawerriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/234115/warsaw-basketball-elite-wawerrior
+ s-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234122@wozkosz
@@ -136,8 +151,13 @@ DTSTAMP:20270124T120000Z
 DTSTART:20270124T120000Z
 DTEND:20270124T133000Z
 SUMMARY:uks LA BASKET Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234122/uks-la-bas
- ket-warszawa-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/234122/uks-la-basket-warsz
+ awa-warsaw-basketball-elite
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234126@wozkosz
@@ -145,8 +165,13 @@ DTSTAMP:20270220T230000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234126/warsaw-bas
- ketball-elite-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/234126/warsaw-basketball-elite-mks-prusz
+ kow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234131@wozkosz
@@ -154,8 +179,12 @@ DTSTAMP:20270228T180000Z
 DTSTART:20270228T180000Z
 DTEND:20270228T193000Z
 SUMMARY:Akademia Koszykówki Komorów - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234131/akademia-k
- oszykowki-komorow-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/234131/akademia-koszykowki-komorow-warsaw-bask
+ etball-elite
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234137@wozkosz
@@ -164,7 +193,12 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - CarGlass Akademia
   Koszykówki HydroTruck Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234137/warsaw-bas
- ketball-elite-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/234137/warsaw-basketball-elite-carglass-
+ akademia-koszykowki-hydrotruck-radom
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

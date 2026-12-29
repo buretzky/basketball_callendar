@@ -9,8 +9,8 @@ DTSTAMP:20260910T163000Z
 DTSTART:20260910T163000Z
 DTEND:20260910T180000Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225525/uks-bialol
- eka-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225525/uks-bialoleka-war
+ szawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225527@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260912T080000Z
 DTSTART:20260912T080000Z
 DTEND:20260912T093000Z
 SUMMARY:PGE Znicz Basket Pruszków - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225527/pge-znicz-
- basket-pruszkow-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225527/pge-znicz-basket-
+ pruszkow-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225529@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260913T080000Z
 DTSTART:20260913T080000Z
 DTEND:20260913T093000Z
 SUMMARY:UKS Białołęka Warszawa - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225529/uks-bialol
- eka-warszawa-kks-polonia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225529/uks-bialoleka-war
+ szawa-kks-polonia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233081@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261018T110000Z
 DTSTART:20261018T110000Z
 DTEND:20261018T123000Z
 SUMMARY:KKS RedCity Żyrardów - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233081/kks-redcit
- y-zyrardow-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233081/kks-redcity-zyrar
+ dow-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233079@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261024T122500Z
 DTSTART:20261024T122500Z
 DTEND:20261024T135500Z
 SUMMARY:UKS Białołęka Warszawa - KKS Polonia II Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233079/uks-bialol
- eka-warszawa-kks-polonia-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233079/uks-bialoleka-war
+ szawa-kks-polonia-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233084@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261025T140000Z
 DTSTART:20261025T140000Z
 DTEND:20261025T153000Z
 SUMMARY:SPEED sport Basketball Academy - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233084/speed-spor
- t-basketball-academy-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233084/speed-sport-baske
+ tball-academy-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233088@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261108T113000Z
 DTSTART:20261108T113000Z
 DTEND:20261108T130000Z
 SUMMARY:Warsaw Basketball Select - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233088/warsaw-bas
- ketball-select-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233088/warsaw-basketball
+ -select-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233094@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261203T193000Z
 DTSTART:20261203T193000Z
 DTEND:20261203T210000Z
 SUMMARY:KKS Polonia II Warszawa - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233094/kks-poloni
- a-ii-warszawa-uks-bialoleka-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233094/kks-polonia-ii-wa
+ rszawa-uks-bialoleka-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233099@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261213T112000Z
 DTSTART:20261213T112000Z
 DTEND:20261213T125000Z
 SUMMARY:UKS Białołęka Warszawa - SPEED sport Basketball Academy
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233099/uks-bialol
- eka-warszawa-speed-sport-basketball-academy
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233099/uks-bialoleka-war
+ szawa-speed-sport-basketball-academy
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233103@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261220T173000Z
 DTSTART:20261220T173000Z
 DTEND:20261220T190000Z
 SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233103/uks-bialol
- eka-warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233103/uks-bialoleka-war
+ szawa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233096@wozkosz
@@ -99,7 +99,7 @@ DTSTAMP:20261223T100000Z
 DTSTART:20261223T100000Z
 DTEND:20261223T113000Z
 SUMMARY:UKS Białołęka Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233096/uks-bialol
- eka-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233096/uks-bialoleka-war
+ szawa-kks-redcity-zyrardow
 END:VEVENT
 END:VCALENDAR

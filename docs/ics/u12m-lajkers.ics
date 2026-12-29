@@ -9,8 +9,8 @@ DTSTAMP:20260926T070000Z
 DTSTART:20260926T070000Z
 DTEND:20260926T083000Z
 SUMMARY:MKS Grójec - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225911/mks-grojec
- -lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225911/mks-grojec-lajker
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225913@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260926T120000Z
 DTSTART:20260926T120000Z
 DTEND:20260926T133000Z
 SUMMARY:Lajkers - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225913/lajkers-uk
- s-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225913/lajkers-uks-gim-9
+ 2-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225915@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260927T080000Z
 DTSTART:20260927T080000Z
 DTEND:20260927T093000Z
 SUMMARY:MKS Piotrówka Radom - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225915/mks-piotro
- wka-radom-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225915/mks-piotrowka-rad
+ om-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236464@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261015T143000Z
 DTSTART:20261015T143000Z
 DTEND:20261015T160000Z
 SUMMARY:KKS RedCity Żyrardów - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236464/kks-redcit
- y-zyrardow-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236464/kks-redcity-zyrar
+ dow-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236467@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261022T153000Z
 DTSTART:20261022T153000Z
 DTEND:20261022T170000Z
 SUMMARY:Lajkers - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236467/lajkers-wa
- rsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236467/lajkers-warsaw-ba
+ sketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236475@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236475/akademia-m
- lodych-dzikow-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236475/akademia-mlodych-
+ dzikow-warszawa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236476@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261121T100000Z
 DTSTART:20261121T100000Z
 DTEND:20261121T113000Z
 SUMMARY:MKS Piotrówka Radom - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236476/mks-piotro
- wka-radom-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236476/mks-piotrowka-rad
+ om-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236485@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261122T093000Z
 DTSTART:20261122T093000Z
 DTEND:20261122T110000Z
 SUMMARY:Lajkers - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236485/lajkers-ak
- ademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236485/lajkers-akademia-
+ koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236494@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261210T180000Z
 DTSTART:20261210T180000Z
 DTEND:20261210T193000Z
 SUMMARY:MUKS Basket Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236494/muks-baske
- t-warszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236494/muks-basket-warsz
+ awa-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236487@wozkosz
@@ -90,8 +90,11 @@ DTSTAMP:20270109T163000Z
 DTSTART:20270109T163000Z
 DTEND:20270109T180000Z
 SUMMARY:Lajkers - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236487/lajkers-mk
- s-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/236487/lajkers-mks-pruszkow
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236498@wozkosz
@@ -99,8 +102,13 @@ DTSTAMP:20270110T153000Z
 DTSTART:20270110T153000Z
 DTEND:20270110T170000Z
 SUMMARY:AK Legii Warszawa SJ - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236498/ak-legii-w
- arszawa-sj-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/236498/ak-legii-warszawa-sj-laj
+ kers
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236503@wozkosz
@@ -108,8 +116,11 @@ DTSTAMP:20270117T113000Z
 DTSTART:20270117T113000Z
 DTEND:20270117T130000Z
 SUMMARY:Lajkers - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236503/lajkers-po
- lonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/236503/lajkers-polonia-warszawa
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236509@wozkosz
@@ -117,8 +128,11 @@ DTSTAMP:20270124T093000Z
 DTSTART:20270124T093000Z
 DTEND:20270124T110000Z
 SUMMARY:Lajkers - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236509/lajkers-kk
- s-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/236509/lajkers-kks-redcity-zyrardow
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236512@wozkosz
@@ -126,8 +140,12 @@ DTSTAMP:20270219T230000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236512/warsaw-bas
- ketball-select-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236512/warsaw-basketball-select-lajkers
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236520@wozkosz
@@ -135,8 +153,11 @@ DTSTAMP:20270228T093000Z
 DTSTART:20270228T093000Z
 DTEND:20270228T110000Z
 SUMMARY:Lajkers - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236520/lajkers-ak
- ademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/236520/lajkers-akademia-mlodych-dzikow-warszawa
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236521@wozkosz
@@ -144,8 +165,11 @@ DTSTAMP:20270309T093000Z
 DTSTART:20270309T093000Z
 DTEND:20270309T110000Z
 SUMMARY:Lajkers - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236521/lajkers-mk
- s-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zamieni
+ e+Centrum+Sportu%2C+ul.Waniliowa+7%2C+05-500+Zamienie
+Szczegóły: https:
+ //wozkosz.pl/mecz/236521/lajkers-mks-piotrowka-radom
+LOCATION:Zamienie Centrum Sportu\, ul.Waniliowa 7\, 05-500 Zamienie
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236530@wozkosz
@@ -153,8 +177,8 @@ DTSTAMP:20270320T083000Z
 DTSTART:20270320T083000Z
 DTEND:20270320T100000Z
 SUMMARY:Akademia Koszykówki Komorów - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236530/akademia-k
- oszykowki-komorow-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236530/akademia-koszykow
+ ki-komorow-lajkers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236532@wozkosz
@@ -162,8 +186,8 @@ DTSTAMP:20270404T083000Z
 DTSTART:20270404T083000Z
 DTEND:20270404T100000Z
 SUMMARY:MKS Pruszków - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236532/mks-pruszk
- ow-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236532/mks-pruszkow-lajk
+ ers
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236539@wozkosz
@@ -171,8 +195,8 @@ DTSTAMP:20270417T100000Z
 DTSTART:20270417T100000Z
 DTEND:20270417T113000Z
 SUMMARY:Lajkers - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236539/lajkers-mu
- ks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236539/lajkers-muks-bask
+ et-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236543@wozkosz
@@ -180,8 +204,8 @@ DTSTAMP:20270509T083000Z
 DTSTART:20270509T083000Z
 DTEND:20270509T100000Z
 SUMMARY:Lajkers - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236543/lajkers-ak
- -legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236543/lajkers-ak-legii-
+ warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236548@wozkosz
@@ -189,7 +213,7 @@ DTSTAMP:20270522T080000Z
 DTSTART:20270522T080000Z
 DTEND:20270522T093000Z
 SUMMARY:Polonia Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236548/polonia-wa
- rszawa-lajkers
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236548/polonia-warszawa-
+ lajkers
 END:VEVENT
 END:VCALENDAR

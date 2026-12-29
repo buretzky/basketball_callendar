@@ -9,8 +9,8 @@ DTSTAMP:20261003T100000Z
 DTSTART:20261003T100000Z
 DTEND:20261003T113000Z
 SUMMARY:uks LA BASKET Warszawa - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233507/uks-la-bas
- ket-warszawa-ak-kusy-lomianki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233507/uks-la-basket-war
+ szawa-ak-kusy-lomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233511@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261008T170000Z
 DTSTART:20261008T170000Z
 DTEND:20261008T183000Z
 SUMMARY:MUKS Piaseczno - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233511/muks-piase
- czno-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233511/muks-piaseczno-uk
+ s-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233517@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261025T090000Z
 DTSTART:20261025T090000Z
 DTEND:20261025T103000Z
 SUMMARY:uks LA BASKET Warszawa - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233517/uks-la-bas
- ket-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233517/uks-la-basket-war
+ szawa-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233519@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261108T100000Z
 DTSTART:20261108T100000Z
 DTEND:20261108T113000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233519/mpkk-sokol
- ow-s-a-sokolow-podlaski-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233519/mpkk-sokolow-s-a-
+ sokolow-podlaski-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233522@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261115T150000Z
 DTSTART:20261115T150000Z
 DTEND:20261115T163000Z
 SUMMARY:AK Kusy Łomianki - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233522/ak-kusy-lo
- mianki-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233522/ak-kusy-lomianki-
+ uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233526@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261128T130000Z
 DTSTART:20261128T130000Z
 DTEND:20261128T143000Z
 SUMMARY:uks LA BASKET Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233526/uks-la-bas
- ket-warszawa-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233526/uks-la-basket-war
+ szawa-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233532@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261211T153000Z
 DTSTART:20261211T153000Z
 DTEND:20261211T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233532/gkk-grodzi
- sk-mazowiecki-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233532/gkk-grodzisk-mazo
+ wiecki-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233534@wozkosz
@@ -72,7 +72,7 @@ DTSTAMP:20261219T110000Z
 DTSTART:20261219T110000Z
 DTEND:20261219T123000Z
 SUMMARY:uks LA BASKET Warszawa - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233534/uks-la-bas
- ket-warszawa-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233534/uks-la-basket-war
+ szawa-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 END:VCALENDAR

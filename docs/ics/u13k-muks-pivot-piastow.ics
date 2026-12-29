@@ -9,8 +9,8 @@ DTSTAMP:20261002T153000Z
 DTSTART:20261002T153000Z
 DTEND:20261002T170000Z
 SUMMARY:MUKS Pivot Piastów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233478/muks-pivot
- -piastow-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233478/muks-pivot-piasto
+ w-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233480@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261010T090000Z
 DTSTART:20261010T090000Z
 DTEND:20261010T103000Z
 SUMMARY:SKS Basket Siedlce - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233480/sks-basket
- -siedlce-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233480/sks-basket-siedlc
+ e-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233483@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261016T153000Z
 DTSTART:20261016T153000Z
 DTEND:20261016T170000Z
 SUMMARY:MUKS Pivot Piastów - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233483/muks-pivot
- -piastow-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233483/muks-pivot-piasto
+ w-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233487@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261024T080000Z
 DTSTART:20261024T080000Z
 DTEND:20261024T093000Z
 SUMMARY:Warsaw Basketball Select - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233487/warsaw-bas
- ketball-select-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233487/warsaw-basketball
+ -select-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233488@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261106T163000Z
 DTSTART:20261106T163000Z
 DTEND:20261106T180000Z
 SUMMARY:MKS Pruszków - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233488/mks-pruszk
- ow-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233488/mks-pruszkow-muks
+ -pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233493@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261115T090000Z
 DTSTART:20261115T090000Z
 DTEND:20261115T103000Z
 SUMMARY:UKS Huragan Wołomin - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233493/uks-huraga
- n-wolomin-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233493/uks-huragan-wolom
+ in-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233495@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261127T163000Z
 DTSTART:20261127T163000Z
 DTEND:20261127T180000Z
 SUMMARY:MUKS Pivot Piastów - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233495/muks-pivot
- -piastow-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233495/muks-pivot-piasto
+ w-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233498@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T100000Z
 DTSTART:20261129T100000Z
 DTEND:20261129T113000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233498/mpkk-sokol
- ow-s-a-sokolow-podlaski-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233498/mpkk-sokolow-s-a-
+ sokolow-podlaski-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233502@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261203T170000Z
 DTSTART:20261203T170000Z
 DTEND:20261203T183000Z
 SUMMARY:MUKS Pivot Piastów - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233502/muks-pivot
- -piastow-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233502/muks-pivot-piasto
+ w-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233503@wozkosz
@@ -90,7 +90,81 @@ DTSTAMP:20261217T160000Z
 DTSTART:20261217T160000Z
 DTEND:20261217T173000Z
 SUMMARY:MKS Pruszków - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233503/mks-pruszk
- ow-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233503/mks-pruszkow-muks
+ -pivot-piastow
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241053@wozkosz
+DTSTAMP:20270110T093000Z
+DTSTART:20270110T093000Z
+DTEND:20270110T110000Z
+SUMMARY:KS Trójka Żyradów - MUKS Pivot Piastów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241053/ks-trojka-zyradow-muks-pivot-piastow
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241057@wozkosz
+DTSTAMP:20270115T163000Z
+DTSTART:20270115T163000Z
+DTEND:20270115T180000Z
+SUMMARY:MUKS Pivot Piastów - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241057/muks-pivot-piastow-muks-piaseczno
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241061@wozkosz
+DTSTAMP:20270123T132500Z
+DTSTART:20270123T132500Z
+DTEND:20270123T145500Z
+SUMMARY:UKS Białołęka Warszawa - MUKS Pivot Piastów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+ul.+%C5%9Awiatowida+56%2C+03-18
+ 5+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241061/uks-bialoleka-wars
+ zawa-muks-pivot-piastow
+LOCATION:Białołęcki Ośrodek Sportu\, ul. Światowida 56\, 03-185 Wars
+ zawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241062@wozkosz
+DTSTAMP:20270219T163000Z
+DTSTART:20270219T163000Z
+DTEND:20270219T180000Z
+SUMMARY:MUKS Pivot Piastów - KS Trójka Żyradów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241062/muks-pivot-piastow-ks-trojka-zyradow
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241066@wozkosz
+DTSTAMP:20270228T130000Z
+DTSTART:20270228T130000Z
+DTEND:20270228T143000Z
+SUMMARY:MUKS Piaseczno - MUKS Pivot Piastów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+Go%C
+ 5%82k%C3%B3w%2C+ul.+G%C5%82%C3%B3wna+50%2C+05-502+Piaseczno
+Szczegóły: 
+ https://wozkosz.pl/mecz/241066/muks-piaseczno-muks-pivot-piastow
+LOCATION:SP Gołków\, ul. Główna 50\, 05-502 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241070@wozkosz
+DTSTAMP:20270305T163000Z
+DTSTART:20270305T163000Z
+DTEND:20270305T180000Z
+SUMMARY:MUKS Pivot Piastów - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241070/muks-pivot-piastow-uks-bialoleka-warszawa
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
 END:VEVENT
 END:VCALENDAR

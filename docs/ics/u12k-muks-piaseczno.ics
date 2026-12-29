@@ -9,8 +9,8 @@ DTSTAMP:20261017T110000Z
 DTSTART:20261017T110000Z
 DTEND:20261017T123000Z
 SUMMARY:UKS Huragan Wołomin - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236054/uks-huraga
- n-wolomin-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236054/uks-huragan-wolom
+ in-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236058@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261105T153000Z
 DTSTART:20261105T153000Z
 DTEND:20261105T170000Z
 SUMMARY:MUKS Pivot Piastów - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236058/muks-pivot
- -piastow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236058/muks-pivot-piasto
+ w-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236061@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261130T160000Z
 DTSTART:20261130T160000Z
 DTEND:20261130T173000Z
 SUMMARY:MUKS Piaseczno - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236061/muks-piase
- czno-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236061/muks-piaseczno-uc
+ zniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236067@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261217T160000Z
 DTSTART:20261217T160000Z
 DTEND:20261217T173000Z
 SUMMARY:KS Trójka Żyrardów - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236067/ks-trojka-
- zyrardow-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236067/ks-trojka-zyrardo
+ w-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236075@wozkosz
@@ -45,8 +45,11 @@ DTSTAMP:20270110T150000Z
 DTSTART:20270110T150000Z
 DTEND:20270110T163000Z
 SUMMARY:MUKS Piaseczno - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236075/muks-piase
- czno-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+Go%C
+ 5%82k%C3%B3w%2C+ul.+G%C5%82%C3%B3wna+50%2C+05-502+Piaseczno
+Szczegóły: 
+ https://wozkosz.pl/mecz/236075/muks-piaseczno-warsaw-basketball-select
+LOCATION:SP Gołków\, ul. Główna 50\, 05-502 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236077@wozkosz
@@ -54,8 +57,13 @@ DTSTAMP:20270124T093000Z
 DTSTART:20270124T093000Z
 DTEND:20270124T110000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236077/mpkk-sokol
- ow-s-a-sokolow-podlaski-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/236077/mpkk-sokolow-s-a-sokolow-
+ podlaski-muks-piaseczno
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236082@wozkosz
@@ -63,8 +71,11 @@ DTSTAMP:20270220T090000Z
 DTSTART:20270220T090000Z
 DTEND:20270220T103000Z
 SUMMARY:MUKS Piaseczno - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236082/muks-piase
- czno-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236082/muks-piaseczno-uks-huragan-wolomin
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236086@wozkosz
@@ -72,8 +83,11 @@ DTSTAMP:20270307T150000Z
 DTSTART:20270307T150000Z
 DTEND:20270307T163000Z
 SUMMARY:MUKS Piaseczno - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236086/muks-piase
- czno-muks-pivot-piastow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+Go%C
+ 5%82k%C3%B3w%2C+ul.+G%C5%82%C3%B3wna+50%2C+05-502+Piaseczno
+Szczegóły: 
+ https://wozkosz.pl/mecz/236086/muks-piaseczno-muks-pivot-piastow
+LOCATION:SP Gołków\, ul. Główna 50\, 05-502 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236089@wozkosz
@@ -81,8 +95,12 @@ DTSTAMP:20270312T090000Z
 DTSTART:20270312T090000Z
 DTEND:20270312T103000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236089/uczniowski
- -klub-sportowy-4-lomza-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/236089/uczniowski-klub-sportowy-4
+ -lomza-muks-piaseczno
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236095@wozkosz
@@ -90,8 +108,8 @@ DTSTAMP:20270411T140000Z
 DTSTART:20270411T140000Z
 DTEND:20270411T153000Z
 SUMMARY:MUKS Piaseczno - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236095/muks-piase
- czno-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236095/muks-piaseczno-ks
+ -trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236103@wozkosz
@@ -99,8 +117,8 @@ DTSTAMP:20270507T220000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236103/warsaw-bas
- ketball-select-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236103/warsaw-basketball
+ -select-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236105@wozkosz
@@ -108,7 +126,7 @@ DTSTAMP:20270523T140000Z
 DTSTART:20270523T140000Z
 DTEND:20270523T153000Z
 SUMMARY:MUKS Piaseczno - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236105/muks-piase
- czno-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236105/muks-piaseczno-mp
+ kk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 END:VCALENDAR

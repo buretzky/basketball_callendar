@@ -9,8 +9,8 @@ DTSTAMP:20260926T133000Z
 DTSTART:20260926T133000Z
 DTEND:20260926T150000Z
 SUMMARY:GDS Wilki Radzymin - Sport Grupa KS Probasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234171/gds-wilki-
- radzymin-sport-grupa-ks-probasket-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234171/gds-wilki-radzymi
+ n-sport-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234172@wozkosz
@@ -19,9 +19,8 @@ DTSTART:20261004T110000Z
 DTEND:20261004T123000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Sport Grupa KS P
  robasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234172/carglass-a
- kademia-koszykowki-hydrotruck-radom-sport-grupa-ks-probasket-minsk-mazowi
- ecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234172/carglass-akademia
+ -koszykowki-hydrotruck-radom-sport-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234177@wozkosz
@@ -29,8 +28,8 @@ DTSTAMP:20261017T150000Z
 DTSTART:20261017T150000Z
 DTEND:20261017T163000Z
 SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - Klub Sportowy SOKUDO
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234177/sport-grup
- a-ks-probasket-minsk-mazowiecki-klub-sportowy-sokudo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234177/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-klub-sportowy-sokudo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234179@wozkosz
@@ -38,8 +37,8 @@ DTSTAMP:20261024T103000Z
 DTSTART:20261024T103000Z
 DTEND:20261024T120000Z
 SUMMARY:MUKS Piaseczno - Sport Grupa KS Probasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234179/muks-piase
- czno-sport-grupa-ks-probasket-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234179/muks-piaseczno-sp
+ ort-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234182@wozkosz
@@ -47,8 +46,8 @@ DTSTAMP:20261107T153000Z
 DTSTART:20261107T153000Z
 DTEND:20261107T170000Z
 SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234182/sport-grup
- a-ks-probasket-minsk-mazowiecki-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234182/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234186@wozkosz
@@ -56,8 +55,8 @@ DTSTAMP:20261114T160000Z
 DTSTART:20261114T160000Z
 DTEND:20261114T173000Z
 SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234186/sport-grup
- a-ks-probasket-minsk-mazowiecki-gds-wilki-radzymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234186/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-gds-wilki-radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234187@wozkosz
@@ -66,9 +65,8 @@ DTSTART:20261121T160000Z
 DTEND:20261121T173000Z
 SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - CarGlass Akademia Ko
  szykówki HydroTruck Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234187/sport-grup
- a-ks-probasket-minsk-mazowiecki-carglass-akademia-koszykowki-hydrotruck-r
- adom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234187/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234192@wozkosz
@@ -76,8 +74,8 @@ DTSTAMP:20261204T180000Z
 DTSTART:20261204T180000Z
 DTEND:20261204T193000Z
 SUMMARY:Klub Sportowy SOKUDO - Sport Grupa KS Probasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234192/klub-sport
- owy-sokudo-sport-grupa-ks-probasket-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234192/klub-sportowy-sok
+ udo-sport-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234194@wozkosz
@@ -85,8 +83,8 @@ DTSTAMP:20261213T160000Z
 DTSTART:20261213T160000Z
 DTEND:20261213T173000Z
 SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234194/sport-grup
- a-ks-probasket-minsk-mazowiecki-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234194/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234197@wozkosz
@@ -94,7 +92,7 @@ DTSTAMP:20261220T163000Z
 DTSTART:20261220T163000Z
 DTEND:20261220T180000Z
 SUMMARY:AZS UW-MBA Warszawa - Sport Grupa KS Probasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234197/azs-uw-mba
- -warszawa-sport-grupa-ks-probasket-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234197/azs-uw-mba-warsza
+ wa-sport-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
 END:VCALENDAR

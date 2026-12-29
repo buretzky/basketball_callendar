@@ -9,8 +9,8 @@ DTSTAMP:20261016T150000Z
 DTSTART:20261016T150000Z
 DTEND:20261016T163000Z
 SUMMARY:MUKS Piaseczno - Team Tigers Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236612/muks-piase
- czno-team-tigers-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236612/muks-piaseczno-te
+ am-tigers-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236615@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261025T103000Z
 DTSTART:20261025T103000Z
 DTEND:20261025T120000Z
 SUMMARY:Uczniowski Klub Sportowy JEDYNKA Przasnysz - Team Tigers Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236615/uczniowski
- -klub-sportowy-jedynka-przasnysz-team-tigers-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236615/uczniowski-klub-s
+ portowy-jedynka-przasnysz-team-tigers-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236619@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261107T090000Z
 DTSTART:20261107T090000Z
 DTEND:20261107T103000Z
 SUMMARY:UKS Probasket MOSiR Mińsk Mazowiecki - Team Tigers Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236619/uks-probas
- ket-mosir-minsk-mazowiecki-team-tigers-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236619/uks-probasket-mos
+ ir-minsk-mazowiecki-team-tigers-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236625@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261120T173000Z
 DTSTART:20261120T173000Z
 DTEND:20261120T190000Z
 SUMMARY:uks LA BASKET Warszawa - Team Tigers Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236625/uks-la-bas
- ket-warszawa-team-tigers-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236625/uks-la-basket-war
+ szawa-team-tigers-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236630@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261128T160000Z
 DTSTART:20261128T160000Z
 DTEND:20261128T173000Z
 SUMMARY:Team Tigers Radom - Uczniowski Klub Sportowy JEDYNKA Przasnysz
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236630/team-tiger
- s-radom-uczniowski-klub-sportowy-jedynka-przasnysz
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236630/team-tigers-radom
+ -uczniowski-klub-sportowy-jedynka-przasnysz
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236627@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261129T160000Z
 DTSTART:20261129T160000Z
 DTEND:20261129T173000Z
 SUMMARY:Team Tigers Radom - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236627/team-tiger
- s-radom-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236627/team-tigers-radom
+ -muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236634@wozkosz
@@ -64,8 +64,13 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:(godzina nieustalona) Team Tigers Radom - UKS Probasket MOSiR Mi
  ńsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236634/team-tiger
- s-radom-uks-probasket-mosir-minsk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Publicz
+ na+Szko%C5%82a+Podstawowa+nr+17%2C+ul.+Czarnoleska+10%2C+26-600+Radom
+Szc
+ zegóły: https://wozkosz.pl/mecz/236634/team-tigers-radom-uks-probasket-
+ mosir-minsk-mazowiecki
+LOCATION:Publiczna Szkoła Podstawowa nr 17\, ul. Czarnoleska 10\, 26-600
+  Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236640@wozkosz
@@ -73,7 +78,10 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:Team Tigers Radom - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236640/team-tiger
- s-radom-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236640/team-tigers-radom-uks-la-basket-warszawa
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 END:VCALENDAR

@@ -9,8 +9,8 @@ DTSTAMP:20260927T153000Z
 DTSTART:20260927T153000Z
 DTEND:20260927T170000Z
 SUMMARY:AZS UW-MBA Warszawa - Klub Sportowy SOKUDO
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234170/azs-uw-mba
- -warszawa-klub-sportowy-sokudo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234170/azs-uw-mba-warsza
+ wa-klub-sportowy-sokudo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234173@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261004T090000Z
 DTSTART:20261004T090000Z
 DTEND:20261004T103000Z
 SUMMARY:Klub Sportowy SOKUDO - GDS Wilki Radzymin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234173/klub-sport
- owy-sokudo-gds-wilki-radzymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234173/klub-sportowy-sok
+ udo-gds-wilki-radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234177@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261017T150000Z
 DTSTART:20261017T150000Z
 DTEND:20261017T163000Z
 SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - Klub Sportowy SOKUDO
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234177/sport-grup
- a-ks-probasket-minsk-mazowiecki-klub-sportowy-sokudo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234177/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-klub-sportowy-sokudo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234178@wozkosz
@@ -37,8 +37,8 @@ DTSTART:20261025T120000Z
 DTEND:20261025T133000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Klub Sportowy SO
  KUDO
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234178/carglass-a
- kademia-koszykowki-hydrotruck-radom-klub-sportowy-sokudo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234178/carglass-akademia
+ -koszykowki-hydrotruck-radom-klub-sportowy-sokudo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234183@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261106T180000Z
 DTSTART:20261106T180000Z
 DTEND:20261106T193000Z
 SUMMARY:Klub Sportowy SOKUDO - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234183/klub-sport
- owy-sokudo-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234183/klub-sportowy-sok
+ udo-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234185@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261113T180000Z
 DTSTART:20261113T180000Z
 DTEND:20261113T193000Z
 SUMMARY:Klub Sportowy SOKUDO - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234185/klub-sport
- owy-sokudo-azs-uw-mba-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234185/klub-sportowy-sok
+ udo-azs-uw-mba-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234188@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261128T133000Z
 DTSTART:20261128T133000Z
 DTEND:20261128T150000Z
 SUMMARY:GDS Wilki Radzymin - Klub Sportowy SOKUDO
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234188/gds-wilki-
- radzymin-klub-sportowy-sokudo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234188/gds-wilki-radzymi
+ n-klub-sportowy-sokudo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234192@wozkosz
@@ -73,8 +73,8 @@ DTSTAMP:20261204T180000Z
 DTSTART:20261204T180000Z
 DTEND:20261204T193000Z
 SUMMARY:Klub Sportowy SOKUDO - Sport Grupa KS Probasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234192/klub-sport
- owy-sokudo-sport-grupa-ks-probasket-minsk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234192/klub-sportowy-sok
+ udo-sport-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234193@wozkosz
@@ -83,8 +83,8 @@ DTSTART:20261211T180000Z
 DTEND:20261211T193000Z
 SUMMARY:Klub Sportowy SOKUDO - CarGlass Akademia Koszykówki HydroTruck R
  adom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234193/klub-sport
- owy-sokudo-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234193/klub-sportowy-sok
+ udo-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234198@wozkosz
@@ -92,7 +92,7 @@ DTSTAMP:20261219T113000Z
 DTSTART:20261219T113000Z
 DTEND:20261219T130000Z
 SUMMARY:MUKS Piaseczno - Klub Sportowy SOKUDO
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234198/muks-piase
- czno-klub-sportowy-sokudo
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234198/muks-piaseczno-kl
+ ub-sportowy-sokudo
 END:VEVENT
 END:VCALENDAR

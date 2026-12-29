@@ -9,8 +9,8 @@ DTSTAMP:20261010T090000Z
 DTSTART:20261010T090000Z
 DTEND:20261010T103000Z
 SUMMARY:SKS Basket Siedlce - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233480/sks-basket
- -siedlce-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233480/sks-basket-siedlc
+ e-muks-pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233477@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T130000Z
 DTSTART:20261011T130000Z
 DTEND:20261011T143000Z
 SUMMARY:Warsaw Basketball Select - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233477/warsaw-bas
- ketball-select-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233477/warsaw-basketball
+ -select-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233484@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261018T080000Z
 DTSTART:20261018T080000Z
 DTEND:20261018T093000Z
 SUMMARY:UKS Huragan Wołomin - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233484/uks-huraga
- n-wolomin-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233484/uks-huragan-wolom
+ in-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233485@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261025T141500Z
 DTSTART:20261025T141500Z
 DTEND:20261025T154500Z
 SUMMARY:MKS Pruszków - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233485/mks-pruszk
- ow-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233485/mks-pruszkow-sks-
+ basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233490@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261107T100000Z
 DTSTART:20261107T100000Z
 DTEND:20261107T113000Z
 SUMMARY:SKS Basket Siedlce - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233490/sks-basket
- -siedlce-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233490/sks-basket-siedlc
+ e-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233492@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261114T100000Z
 DTSTART:20261114T100000Z
 DTEND:20261114T113000Z
 SUMMARY:SKS Basket Siedlce - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233492/sks-basket
- -siedlce-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233492/sks-basket-siedlc
+ e-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233495@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261127T163000Z
 DTSTART:20261127T163000Z
 DTEND:20261127T180000Z
 SUMMARY:MUKS Pivot Piastów - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233495/muks-pivot
- -piastow-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233495/muks-pivot-piasto
+ w-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233499@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261129T140000Z
 DTSTART:20261129T140000Z
 DTEND:20261129T153000Z
 SUMMARY:SKS Basket Siedlce - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233499/sks-basket
- -siedlce-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233499/sks-basket-siedlc
+ e-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233500@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261212T100000Z
 DTSTART:20261212T100000Z
 DTEND:20261212T113000Z
 SUMMARY:SKS Basket Siedlce - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233500/sks-basket
- -siedlce-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233500/sks-basket-siedlc
+ e-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233505@wozkosz
@@ -90,7 +90,7 @@ DTSTAMP:20261219T093000Z
 DTSTART:20261219T093000Z
 DTEND:20261219T110000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233505/mpkk-sokol
- ow-s-a-sokolow-podlaski-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233505/mpkk-sokolow-s-a-
+ sokolow-podlaski-sks-basket-siedlce
 END:VEVENT
 END:VCALENDAR

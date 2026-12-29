@@ -9,8 +9,8 @@ DTSTAMP:20261017T110000Z
 DTSTART:20261017T110000Z
 DTEND:20261017T123000Z
 SUMMARY:UKS Huragan Wołomin - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236054/uks-huraga
- n-wolomin-muks-piaseczno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236054/uks-huragan-wolom
+ in-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236063@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261122T093000Z
 DTSTART:20261122T093000Z
 DTEND:20261122T110000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236063/mpkk-sokol
- ow-s-a-sokolow-podlaski-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236063/mpkk-sokolow-s-a-
+ sokolow-podlaski-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236057@wozkosz
@@ -27,17 +27,8 @@ DTSTAMP:20261128T090000Z
 DTSTART:20261128T090000Z
 DTEND:20261128T103000Z
 SUMMARY:UKS Huragan Wołomin - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236057/uks-huraga
- n-wolomin-warsaw-basketball-select
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-236073@wozkosz
-DTSTAMP:20270108T090000Z
-DTSTART:20270108T090000Z
-DTEND:20270108T103000Z
-SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236073/uczniowski
- -klub-sportowy-4-lomza-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236057/uks-huragan-wolom
+ in-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236071@wozkosz
@@ -45,8 +36,11 @@ DTSTAMP:20270116T090000Z
 DTSTART:20270116T090000Z
 DTEND:20270116T103000Z
 SUMMARY:UKS Huragan Wołomin - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236071/uks-huraga
- n-wolomin-muks-pivot-piastow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236071/uks-huragan-wolomin-muks-pivot-piastow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236078@wozkosz
@@ -54,8 +48,11 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:UKS Huragan Wołomin - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236078/uks-huraga
- n-wolomin-ks-trojka-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236078/uks-huragan-wolomin-ks-trojka-zyrardow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236082@wozkosz
@@ -63,8 +60,24 @@ DTSTAMP:20270220T090000Z
 DTSTART:20270220T090000Z
 DTEND:20270220T103000Z
 SUMMARY:MUKS Piaseczno - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236082/muks-piase
- czno-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236082/muks-piaseczno-uks-huragan-wolomin
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236073@wozkosz
+DTSTAMP:20270227T113000Z
+DTSTART:20270227T113000Z
+DTEND:20270227T130000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Łomża - UKS Huragan Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/236073/uczniowski-klub-sportowy-4
+ -lomza-uks-huragan-wolomin
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236085@wozkosz
@@ -73,8 +86,13 @@ DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - UKS Huragan Woł
  omin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236085/warsaw-bas
- ketball-select-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236085/warsaw-basketball-select-uks-hura
+ gan-wolomin
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236091@wozkosz
@@ -82,8 +100,11 @@ DTSTAMP:20270313T090000Z
 DTSTART:20270313T090000Z
 DTEND:20270313T103000Z
 SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236091/uks-huraga
- n-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236091/uks-huragan-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236099@wozkosz
@@ -91,8 +112,8 @@ DTSTAMP:20270422T143000Z
 DTSTART:20270422T143000Z
 DTEND:20270422T160000Z
 SUMMARY:MUKS Pivot Piastów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236099/muks-pivot
- -piastow-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236099/muks-pivot-piasto
+ w-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236101@wozkosz
@@ -100,8 +121,8 @@ DTSTAMP:20270508T080000Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:UKS Huragan Wołomin - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236101/uks-huraga
- n-wolomin-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236101/uks-huragan-wolom
+ in-uczniowski-klub-sportowy-4-lomza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236106@wozkosz
@@ -109,7 +130,7 @@ DTSTAMP:20270520T150000Z
 DTSTART:20270520T150000Z
 DTEND:20270520T163000Z
 SUMMARY:KS Trójka Żyrardów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236106/ks-trojka-
- zyrardow-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236106/ks-trojka-zyrardo
+ w-uks-huragan-wolomin
 END:VEVENT
 END:VCALENDAR

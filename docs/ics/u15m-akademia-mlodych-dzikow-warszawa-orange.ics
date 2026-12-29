@@ -9,8 +9,8 @@ DTSTAMP:20260927T073000Z
 DTSTART:20260927T073000Z
 DTEND:20260927T090000Z
 SUMMARY:SKS Basket Siedlce - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234199/sks-basket
- -siedlce-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234199/sks-basket-siedlc
+ e-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234202@wozkosz
@@ -19,8 +19,8 @@ DTSTART:20261003T081500Z
 DTEND:20261003T094500Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - MKS Ochota II Warszaw
  a
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234202/akademia-m
- lodych-dzikow-warszawa-orange-mks-ochota-ii-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234202/akademia-mlodych-
+ dzikow-warszawa-orange-mks-ochota-ii-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234208@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261024T103000Z
 DTSTART:20261024T103000Z
 DTEND:20261024T120000Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - RKS Skra Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234208/akademia-m
- lodych-dzikow-warszawa-orange-rks-skra-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234208/akademia-mlodych-
+ dzikow-warszawa-orange-rks-skra-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234211@wozkosz
@@ -38,8 +38,8 @@ DTSTART:20261107T113000Z
 DTEND:20261107T130000Z
 SUMMARY:UKS Kabacka Akademia Koszykówki - Akademia Młodych Dzików Wars
  zawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234211/uks-kaback
- a-akademia-koszykowki-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234211/uks-kabacka-akade
+ mia-koszykowki-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234214@wozkosz
@@ -47,8 +47,8 @@ DTSTAMP:20261114T091500Z
 DTSTART:20261114T091500Z
 DTEND:20261114T104500Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234214/akademia-m
- lodych-dzikow-warszawa-orange-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234214/akademia-mlodych-
+ dzikow-warszawa-orange-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234205@wozkosz
@@ -56,8 +56,8 @@ DTSTAMP:20261115T080000Z
 DTSTART:20261115T080000Z
 DTEND:20261115T093000Z
 SUMMARY:Legia Basket Schools - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234205/legia-bask
- et-schools-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234205/legia-basket-scho
+ ols-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234217@wozkosz
@@ -66,8 +66,8 @@ DTSTART:20261122T120000Z
 DTEND:20261122T133000Z
 SUMMARY:MKS Ochota II Warszawa - Akademia Młodych Dzików Warszawa Orang
  e
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234217/mks-ochota
- -ii-warszawa-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234217/mks-ochota-ii-war
+ szawa-akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234220@wozkosz
@@ -75,8 +75,8 @@ DTSTAMP:20261205T091500Z
 DTSTART:20261205T091500Z
 DTEND:20261205T104500Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234220/akademia-m
- lodych-dzikow-warszawa-orange-legia-basket-schools
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234220/akademia-mlodych-
+ dzikow-warszawa-orange-legia-basket-schools
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234223@wozkosz
@@ -84,8 +84,8 @@ DTSTAMP:20261212T123000Z
 DTSTART:20261212T123000Z
 DTEND:20261212T140000Z
 SUMMARY:RKS Skra Warszawa - Akademia Młodych Dzików Warszawa Orange
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234223/rks-skra-w
- arszawa-akademia-mlodych-dzikow-warszawa-orange
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234223/rks-skra-warszawa
+ -akademia-mlodych-dzikow-warszawa-orange
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234226@wozkosz
@@ -94,7 +94,7 @@ DTSTART:20261219T091500Z
 DTEND:20261219T104500Z
 SUMMARY:Akademia Młodych Dzików Warszawa Orange - UKS Kabacka Akademia 
  Koszykówki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234226/akademia-m
- lodych-dzikow-warszawa-orange-uks-kabacka-akademia-koszykowki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234226/akademia-mlodych-
+ dzikow-warszawa-orange-uks-kabacka-akademia-koszykowki
 END:VEVENT
 END:VCALENDAR

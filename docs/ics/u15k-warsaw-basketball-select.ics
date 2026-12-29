@@ -9,8 +9,8 @@ DTSTAMP:20261003T160000Z
 DTSTART:20261003T160000Z
 DTEND:20261003T173000Z
 SUMMARY:Warsaw Basketball Select - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233537/warsaw-bas
- ketball-select-wawerians-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233537/warsaw-basketball
+ -select-wawerians-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233540@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261010T120000Z
 DTSTART:20261010T120000Z
 DTEND:20261010T133000Z
 SUMMARY:Warsaw Basketball Select - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233540/warsaw-bas
- ketball-select-ak-legii-warszawa-sj
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233540/warsaw-basketball
+ -select-ak-legii-warszawa-sj
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233544@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261020T151500Z
 DTSTART:20261020T151500Z
 DTEND:20261020T164500Z
 SUMMARY:KS Trójka Żyrardów - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233544/ks-trojka-
- zyrardow-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233544/ks-trojka-zyrardo
+ w-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233555@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261128T130000Z
 DTSTART:20261128T130000Z
 DTEND:20261128T143000Z
 SUMMARY:AK Legii Warszawa SJ - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233555/ak-legii-w
- arszawa-sj-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233555/ak-legii-warszawa
+ -sj-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233550@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261129T113000Z
 DTSTART:20261129T113000Z
 DTEND:20261129T130000Z
 SUMMARY:UKS Huragan Wołomin - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233550/uks-huraga
- n-wolomin-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233550/uks-huragan-wolom
+ in-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233559@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261205T080000Z
 DTSTART:20261205T080000Z
 DTEND:20261205T093000Z
 SUMMARY:Warsaw Basketball Select - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233559/warsaw-bas
- ketball-select-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233559/warsaw-basketball
+ -select-ks-trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233552@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261208T183000Z
 DTSTART:20261208T183000Z
 DTEND:20261208T200000Z
 SUMMARY:Wawerians Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233552/wawerians-
- warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233552/wawerians-warszaw
+ a-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233565@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261219T080000Z
 DTSTART:20261219T080000Z
 DTEND:20261219T093000Z
 SUMMARY:Warsaw Basketball Select - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233565/warsaw-bas
- ketball-select-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233565/warsaw-basketball
+ -select-uks-huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240412@wozkosz
@@ -82,8 +82,12 @@ DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Ursus - Warsaw B
  asketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240412/uczniowski
- -klub-sportowy-4-ursus-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szkolna%2C+Zakrzewska+24%2C+00-737+Warszawa
+Szczegóły: https://w
+ ozkosz.pl/mecz/240412/uczniowski-klub-sportowy-4-ursus-warsaw-basketball-
+ select
+LOCATION:Hala Sportowa Szkolna\, Zakrzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240408@wozkosz
@@ -91,8 +95,13 @@ DTSTAMP:20270110T150000Z
 DTSTART:20270110T150000Z
 DTEND:20270110T163000Z
 SUMMARY:Warsaw Basketball Select - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240408/warsaw-bas
- ketball-select-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240408/warsaw-basketball-select-warsaw-b
+ asketball-elite
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240413@wozkosz
@@ -100,8 +109,13 @@ DTSTAMP:20270115T230000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MUKS Piaseczno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240413/warsaw-bas
- ketball-select-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240413/warsaw-basketball-select-muks-pia
+ seczno
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240418@wozkosz
@@ -110,8 +124,13 @@ DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MPKK Sokołów S
  .A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240418/warsaw-bas
- ketball-select-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240418/warsaw-basketball-select-mpkk-sok
+ olow-s-a-sokolow-podlaski
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240420@wozkosz
@@ -120,8 +139,13 @@ DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Warsaw Basketball
   Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240420/warsaw-bas
- ketball-elite-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240420/warsaw-basketball-elite-warsaw-ba
+ sketball-select
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240424@wozkosz
@@ -130,8 +154,13 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Uczniowski Klub 
  Sportowy 4 Ursus
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240424/warsaw-bas
- ketball-select-uczniowski-klub-sportowy-4-ursus
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240424/warsaw-basketball-select-uczniows
+ ki-klub-sportowy-4-ursus
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240425@wozkosz
@@ -139,8 +168,11 @@ DTSTAMP:20270225T180000Z
 DTSTART:20270225T180000Z
 DTEND:20270225T193000Z
 SUMMARY:MUKS Piaseczno - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240425/muks-piase
- czno-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 240425/muks-piaseczno-warsaw-basketball-select
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240430@wozkosz
@@ -149,7 +181,12 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - Wa
  rsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240430/mpkk-sokol
- ow-s-a-sokolow-podlaski-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/240430/mpkk-sokolow-s-a-sokolow-
+ podlaski-warsaw-basketball-select
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 END:VCALENDAR

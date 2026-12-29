@@ -9,8 +9,8 @@ DTSTAMP:20261004T110000Z
 DTSTART:20261004T110000Z
 DTEND:20261004T123000Z
 SUMMARY:uks LA BASKET Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233226/uks-la-bas
- ket-warszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233226/uks-la-basket-war
+ szawa-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233227@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261009T160000Z
 DTSTART:20261009T160000Z
 DTEND:20261009T173000Z
 SUMMARY:Miejski Klub Koszykówki w Górze Kalwarii - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233227/miejski-kl
- ub-koszykowki-w-gorze-kalwarii-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233227/miejski-klub-kosz
+ ykowki-w-gorze-kalwarii-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233232@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261024T110000Z
 DTSTART:20261024T110000Z
 DTEND:20261024T123000Z
 SUMMARY:SKS Basket Siedlce - Uczniowski Klub Sportowy New Basket Gostynin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233232/sks-basket
- -siedlce-uczniowski-klub-sportowy-new-basket-gostynin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233232/sks-basket-siedlc
+ e-uczniowski-klub-sportowy-new-basket-gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233234@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261107T090000Z
 DTSTART:20261107T090000Z
 DTEND:20261107T103000Z
 SUMMARY:Polonia Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233234/polonia-wa
- rszawa-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233234/polonia-warszawa-
+ sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233237@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261121T120000Z
 DTSTART:20261121T120000Z
 DTEND:20261121T133000Z
 SUMMARY:SKS Basket Siedlce - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233237/sks-basket
- -siedlce-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233237/sks-basket-siedlc
+ e-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233241@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261201T160000Z
 DTSTART:20261201T160000Z
 DTEND:20261201T173000Z
 SUMMARY:SKS Basket Siedlce - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233241/sks-basket
- -siedlce-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233241/sks-basket-siedlc
+ e-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233242@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261212T120000Z
 DTSTART:20261212T120000Z
 DTEND:20261212T133000Z
 SUMMARY:SKS Basket Siedlce - Miejski Klub Koszykówki w Górze Kalwarii
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233242/sks-basket
- -siedlce-miejski-klub-koszykowki-w-gorze-kalwarii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233242/sks-basket-siedlc
+ e-miejski-klub-koszykowki-w-gorze-kalwarii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233247@wozkosz
@@ -72,8 +72,12 @@ DTSTAMP:20270110T100000Z
 DTSTART:20270110T100000Z
 DTEND:20270110T113000Z
 SUMMARY:Uczniowski Klub Sportowy New Basket Gostynin - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233247/uczniowski
- -klub-sportowy-new-basket-gostynin-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+MO
+ SiR+Gostynin%2C+ul.+Kutnowska+7A%2C+09-500+Gostynin
+Szczegóły: https://
+ wozkosz.pl/mecz/233247/uczniowski-klub-sportowy-new-basket-gostynin-sks-b
+ asket-siedlce
+LOCATION:Hala MOSiR Gostynin\, ul. Kutnowska 7A\, 09-500 Gostynin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233249@wozkosz
@@ -81,8 +85,11 @@ DTSTAMP:20270116T120000Z
 DTSTART:20270116T120000Z
 DTEND:20270116T133000Z
 SUMMARY:SKS Basket Siedlce - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233249/sks-basket
- -siedlce-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ +12%2C+ul.+Unit%C3%B3w+Podlaskich+16%2C+08-110+Siedlce
+Szczegóły: https
+ ://wozkosz.pl/mecz/233249/sks-basket-siedlce-polonia-warszawa
+LOCATION:Hala SP 12\, ul. Unitów Podlaskich 16\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233252@wozkosz
@@ -90,7 +97,12 @@ DTSTAMP:20270123T113000Z
 DTSTART:20270123T113000Z
 DTEND:20270123T130000Z
 SUMMARY:Akademia Koszykówki Ożarów - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233252/akademia-k
- oszykowki-ozarow-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/233252/akademia-koszykowki-ozarow-sks-basket-siedlce
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 END:VCALENDAR

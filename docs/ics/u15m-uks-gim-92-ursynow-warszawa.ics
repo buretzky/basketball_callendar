@@ -9,8 +9,8 @@ DTSTAMP:20261001T170000Z
 DTSTART:20261001T170000Z
 DTEND:20261001T183000Z
 SUMMARY:Wisła Płock Basketball - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234231/wisla-ploc
- k-basketball-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234231/wisla-plock-baske
+ tball-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234232@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261003T130000Z
 DTSTART:20261003T130000Z
 DTEND:20261003T143000Z
 SUMMARY:Wawerriors Warszawa II - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234232/wawerriors
- -warszawa-ii-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234232/wawerriors-warsza
+ wa-ii-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234237@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261017T080000Z
 DTSTART:20261017T080000Z
 DTEND:20261017T093000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234237/uks-gim-92
- -ursynow-warszawa-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234237/uks-gim-92-ursyno
+ w-warszawa-warsaw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234239@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261024T083000Z
 DTSTART:20261024T083000Z
 DTEND:20261024T100000Z
 SUMMARY:KKS RedCity Żyrardów - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234239/kks-redcit
- y-zyrardow-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234239/kks-redcity-zyrar
+ dow-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234246@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261114T111500Z
 DTSTART:20261114T111500Z
 DTEND:20261114T124500Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - Wisła Płock Basketball
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234246/uks-gim-92
- -ursynow-warszawa-wisla-plock-basketball
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234246/uks-gim-92-ursyno
+ w-warszawa-wisla-plock-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234247@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261121T111500Z
 DTSTART:20261121T111500Z
 DTEND:20261121T124500Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - Wawerriors Warszawa II
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234247/uks-gim-92
- -ursynow-warszawa-wawerriors-warszawa-ii
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234247/uks-gim-92-ursyno
+ w-warszawa-wawerriors-warszawa-ii
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234252@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261206T120000Z
 DTSTART:20261206T120000Z
 DTEND:20261206T133000Z
 SUMMARY:Warsaw Basketball Select - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234252/warsaw-bas
- ketball-select-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234252/warsaw-basketball
+ -select-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234254@wozkosz
@@ -72,7 +72,7 @@ DTSTAMP:20261212T111500Z
 DTSTART:20261212T111500Z
 DTEND:20261212T124500Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/234254/uks-gim-92
- -ursynow-warszawa-kks-redcity-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234254/uks-gim-92-ursyno
+ w-warszawa-kks-redcity-zyrardow
 END:VEVENT
 END:VCALENDAR

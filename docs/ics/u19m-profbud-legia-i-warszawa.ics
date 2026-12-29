@@ -10,8 +10,8 @@ DTSTART:20260928T140000Z
 DTEND:20260928T153000Z
 SUMMARY:Profbud Legia I Warszawa - CarGlass Akademia Koszykówki HydroTru
  ck Radom
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232467/profbud-le
- gia-i-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232467/profbud-legia-i-w
+ arszawa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232473@wozkosz
@@ -19,8 +19,8 @@ DTSTAMP:20261005T150000Z
 DTSTART:20261005T150000Z
 DTEND:20261005T163000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Profbud Legia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232473/akademia-m
- lodych-dzikow-warszawa-profbud-legia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232473/akademia-mlodych-
+ dzikow-warszawa-profbud-legia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232474@wozkosz
@@ -28,8 +28,8 @@ DTSTAMP:20261012T140000Z
 DTSTART:20261012T140000Z
 DTEND:20261012T153000Z
 SUMMARY:Profbud Legia I Warszawa - ANiMALES
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232474/profbud-le
- gia-i-warszawa-animales
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232474/profbud-legia-i-w
+ arszawa-animales
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232481@wozkosz
@@ -37,8 +37,8 @@ DTSTAMP:20261019T150000Z
 DTSTART:20261019T150000Z
 DTEND:20261019T163000Z
 SUMMARY:Profbud Legia I Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232481/profbud-le
- gia-i-warszawa-akademia-koszykowki-komorow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232481/profbud-legia-i-w
+ arszawa-akademia-koszykowki-komorow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232483@wozkosz
@@ -46,8 +46,8 @@ DTSTAMP:20261026T180000Z
 DTSTART:20261026T180000Z
 DTEND:20261026T193000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - Profbud Legia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232483/uks-gim-92
- -ursynow-warszawa-profbud-legia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232483/uks-gim-92-ursyno
+ w-warszawa-profbud-legia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232488@wozkosz
@@ -55,8 +55,8 @@ DTSTAMP:20261109T180000Z
 DTSTART:20261109T180000Z
 DTEND:20261109T193000Z
 SUMMARY:Profbud Legia I Warszawa - KKS Polonia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232488/profbud-le
- gia-i-warszawa-kks-polonia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232488/profbud-legia-i-w
+ arszawa-kks-polonia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232492@wozkosz
@@ -64,8 +64,8 @@ DTSTAMP:20261116T160000Z
 DTSTART:20261116T160000Z
 DTEND:20261116T173000Z
 SUMMARY:PGE Znicz Basket Pruszków - Profbud Legia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232492/pge-znicz-
- basket-pruszkow-profbud-legia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232492/pge-znicz-basket-
+ pruszkow-profbud-legia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232495@wozkosz
@@ -74,8 +74,8 @@ DTSTART:20261123T160000Z
 DTEND:20261123T173000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Profbud Legia I 
  Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232495/carglass-a
- kademia-koszykowki-hydrotruck-radom-profbud-legia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232495/carglass-akademia
+ -koszykowki-hydrotruck-radom-profbud-legia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232501@wozkosz
@@ -83,8 +83,8 @@ DTSTAMP:20261130T160000Z
 DTSTART:20261130T160000Z
 DTEND:20261130T173000Z
 SUMMARY:Profbud Legia I Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232501/profbud-le
- gia-i-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232501/profbud-legia-i-w
+ arszawa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232502@wozkosz
@@ -92,8 +92,8 @@ DTSTAMP:20261206T160000Z
 DTSTART:20261206T160000Z
 DTEND:20261206T173000Z
 SUMMARY:ANiMALES - Profbud Legia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232502/animales-p
- rofbud-legia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232502/animales-profbud-
+ legia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232509@wozkosz
@@ -101,8 +101,8 @@ DTSTAMP:20261216T191500Z
 DTSTART:20261216T191500Z
 DTEND:20261216T204500Z
 SUMMARY:Akademia Koszykówki Komorów - Profbud Legia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232509/akademia-k
- oszykowki-komorow-profbud-legia-i-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232509/akademia-koszykow
+ ki-komorow-profbud-legia-i-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232511@wozkosz
@@ -110,8 +110,8 @@ DTSTAMP:20261221T150000Z
 DTSTART:20261221T150000Z
 DTEND:20261221T163000Z
 SUMMARY:Profbud Legia I Warszawa - UKS GIM 92 Ursynów Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232511/profbud-le
- gia-i-warszawa-uks-gim-92-ursynow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232511/profbud-legia-i-w
+ arszawa-uks-gim-92-ursynow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232516@wozkosz
@@ -119,8 +119,13 @@ DTSTAMP:20270105T173000Z
 DTSTART:20270105T173000Z
 DTEND:20270105T190000Z
 SUMMARY:KKS Polonia I Warszawa - Profbud Legia I Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232516/kks-poloni
- a-i-warszawa-profbud-legia-i-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/232516/kks-polonia-i-warszawa-profbud-legia-i-
+ warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232520@wozkosz
@@ -128,7 +133,12 @@ DTSTAMP:20270111T180000Z
 DTSTART:20270111T180000Z
 DTEND:20270111T193000Z
 SUMMARY:Profbud Legia I Warszawa - PGE Znicz Basket Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/232520/profbud-le
- gia-i-warszawa-pge-znicz-basket-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Wa
+ rszawa+Bemowo%2C+ul.+Obro%C5%84c%C3%B3w+Tobruku+40%2C+01-494+Warszawa
+Szc
+ zegóły: https://wozkosz.pl/mecz/232520/profbud-legia-i-warszawa-pge-zni
+ cz-basket-pruszkow
+LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

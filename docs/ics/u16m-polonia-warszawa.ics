@@ -9,8 +9,8 @@ DTSTAMP:20260918T153000Z
 DTSTART:20260918T153000Z
 DTEND:20260918T170000Z
 SUMMARY:Polonia Warszawa - Sokół-Żubry Ostrów Mazowiecka
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225959/polonia-wa
- rszawa-sokol-zubry-ostrow-mazowiecka
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225959/polonia-warszawa-
+ sokol-zubry-ostrow-mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225961@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20260919T073000Z
 DTSTART:20260919T073000Z
 DTEND:20260919T090000Z
 SUMMARY:Polonia Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225961/polonia-wa
- rszawa-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225961/polonia-warszawa-
+ warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-225963@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20260920T110000Z
 DTSTART:20260920T110000Z
 DTEND:20260920T123000Z
 SUMMARY:Polonia Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/225963/polonia-wa
- rszawa-kks-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/225963/polonia-warszawa-
+ kks-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235017@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261003T100000Z
 DTSTART:20261003T100000Z
 DTEND:20261003T113000Z
 SUMMARY:Polonia Warszawa - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235017/polonia-wa
- rszawa-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235017/polonia-warszawa-
+ uks-olimpijczyk-2008-mszczonow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235023@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261009T150000Z
 DTSTART:20261009T150000Z
 DTEND:20261009T163000Z
 SUMMARY:MUKS Basket Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235023/muks-baske
- t-warszawa-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235023/muks-basket-warsz
+ awa-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235031@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261024T100000Z
 DTSTART:20261024T100000Z
 DTEND:20261024T113000Z
 SUMMARY:Polonia Warszawa - Wisła Płock Basketball
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235031/polonia-wa
- rszawa-wisla-plock-basketball
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235031/polonia-warszawa-
+ wisla-plock-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235033@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261107T150000Z
 DTSTART:20261107T150000Z
 DTEND:20261107T163000Z
 SUMMARY:Legia Basket Schools - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235033/legia-bask
- et-schools-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235033/legia-basket-scho
+ ols-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235038@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261114T083000Z
 DTSTART:20261114T083000Z
 DTEND:20261114T100000Z
 SUMMARY:Polonia Warszawa - UKS La Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235038/polonia-wa
- rszawa-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235038/polonia-warszawa-
+ uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235042@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261122T163000Z
 DTSTART:20261122T163000Z
 DTEND:20261122T180000Z
 SUMMARY:Lajkers - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235042/lajkers-po
- lonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235042/lajkers-polonia-w
+ arszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235045@wozkosz
@@ -90,8 +90,8 @@ DTSTAMP:20261203T180000Z
 DTSTART:20261203T180000Z
 DTEND:20261203T193000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235045/uks-olimpi
- jczyk-2008-mszczonow-polonia-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235045/uks-olimpijczyk-2
+ 008-mszczonow-polonia-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235051@wozkosz
@@ -99,8 +99,8 @@ DTSTAMP:20261205T110000Z
 DTSTART:20261205T110000Z
 DTEND:20261205T123000Z
 SUMMARY:Polonia Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235051/polonia-wa
- rszawa-muks-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235051/polonia-warszawa-
+ muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235061@wozkosz
@@ -108,8 +108,12 @@ DTSTAMP:20270109T110000Z
 DTSTART:20270109T110000Z
 DTEND:20270109T123000Z
 SUMMARY:Polonia Warszawa - Legia Basket Schools
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235061/polonia-wa
- rszawa-legia-basket-schools
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/235061/polonia-warszawa-legia-basket-schools
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235059@wozkosz
@@ -117,8 +121,13 @@ DTSTAMP:20270114T190000Z
 DTSTART:20270114T190000Z
 DTEND:20270114T203000Z
 SUMMARY:Wisła Płock Basketball - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235059/wisla-ploc
- k-basketball-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/235059/wisla-plock-basketb
+ all-polonia-warszawa
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235066@wozkosz
@@ -126,8 +135,12 @@ DTSTAMP:20270116T110000Z
 DTSTART:20270116T110000Z
 DTEND:20270116T123000Z
 SUMMARY:UKS La Basket Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235066/uks-la-bas
- ket-warszawa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/235066/uks-la-basket-warszawa-polonia-war
+ szawa
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235070@wozkosz
@@ -135,7 +148,11 @@ DTSTAMP:20270123T110000Z
 DTSTART:20270123T110000Z
 DTEND:20270123T123000Z
 SUMMARY:Polonia Warszawa - Lajkers
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/235070/polonia-wa
- rszawa-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/235070/polonia-warszawa-lajkers
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

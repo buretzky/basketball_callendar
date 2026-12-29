@@ -9,8 +9,8 @@ DTSTAMP:20261004T110000Z
 DTSTART:20261004T110000Z
 DTEND:20261004T123000Z
 SUMMARY:KS Trójka Żyrardów - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233627/ks-trojka-
- zyrardow-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233627/ks-trojka-zyrardo
+ w-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233630@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261009T143000Z
 DTSTART:20261009T143000Z
 DTEND:20261009T160000Z
 SUMMARY:SKS Basket Siedlce - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233630/sks-basket
- -siedlce-warsaw-basketball-elite
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233630/sks-basket-siedlc
+ e-warsaw-basketball-elite
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233634@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261018T110000Z
 DTSTART:20261018T110000Z
 DTEND:20261018T123000Z
 SUMMARY:Młodzieżowy Klub Sportowy \,\, Batory 18" - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233634/mlodziezow
- y-klub-sportowy-batory-18-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233634/mlodziezowy-klub-
+ sportowy-batory-18-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233640@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261106T153000Z
 DTSTART:20261106T153000Z
 DTEND:20261106T170000Z
 SUMMARY:SKS Basket Siedlce - SKK Polonia Warszawa 2010
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233640/sks-basket
- -siedlce-skk-polonia-warszawa-2010
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233640/sks-basket-siedlc
+ e-skk-polonia-warszawa-2010
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233642@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261113T153000Z
 DTSTART:20261113T153000Z
 DTEND:20261113T170000Z
 SUMMARY:SKS Basket Siedlce - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233642/sks-basket
- -siedlce-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233642/sks-basket-siedlc
+ e-ks-trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233645@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261121T130000Z
 DTSTART:20261121T130000Z
 DTEND:20261121T143000Z
 SUMMARY:Warsaw Basketball Elite - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233645/warsaw-bas
- ketball-elite-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233645/warsaw-basketball
+ -elite-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233649@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261127T153000Z
 DTSTART:20261127T153000Z
 DTEND:20261127T170000Z
 SUMMARY:SKS Basket Siedlce - Młodzieżowy Klub Sportowy \,\, Batory 18"
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233649/sks-basket
- -siedlce-mlodziezowy-klub-sportowy-batory-18
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233649/sks-basket-siedlc
+ e-mlodziezowy-klub-sportowy-batory-18
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233655@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261215T161500Z
 DTSTART:20261215T161500Z
 DTEND:20261215T174500Z
 SUMMARY:SKK Polonia Warszawa 2010 - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233655/skk-poloni
- a-warszawa-2010-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233655/skk-polonia-warsz
+ awa-2010-sks-basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240567@wozkosz
@@ -81,8 +81,12 @@ DTSTAMP:20270110T110000Z
 DTSTART:20270110T110000Z
 DTEND:20270110T123000Z
 SUMMARY:uks LA BASKET Warszawa - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240567/uks-la-bas
- ket-warszawa-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/240567/uks-la-basket-warszawa-sks-basket-
+ siedlce
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240570@wozkosz
@@ -90,8 +94,12 @@ DTSTAMP:20270115T163000Z
 DTSTART:20270115T163000Z
 DTEND:20270115T180000Z
 SUMMARY:SKS Basket Siedlce - UKS Olimpijczyk 2008 Mszczonów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240570/sks-basket
- -siedlce-uks-olimpijczyk-2008-mszczonow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/240570/sks-basket-siedlce-uks-olimpijczyk-2008-ms
+ zczonow
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240571@wozkosz
@@ -99,8 +107,11 @@ DTSTAMP:20270123T111500Z
 DTSTART:20270123T111500Z
 DTEND:20270123T124500Z
 SUMMARY:SKK Polonia Warszawa U16 - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240571/skk-poloni
- a-warszawa-u16-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
+Szczegóły: https://wozko
+ sz.pl/mecz/240571/skk-polonia-warszawa-u16-sks-basket-siedlce
+LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240573@wozkosz
@@ -108,8 +119,11 @@ DTSTAMP:20270219T163000Z
 DTSTART:20270219T163000Z
 DTEND:20270219T180000Z
 SUMMARY:SKS Basket Siedlce - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240573/sks-basket
- -siedlce-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/240573/sks-basket-siedlce-uks-la-basket-warszawa
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240576@wozkosz
@@ -117,8 +131,13 @@ DTSTAMP:20270227T140000Z
 DTSTART:20270227T140000Z
 DTEND:20270227T153000Z
 SUMMARY:UKS Olimpijczyk 2008 Mszczonów - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240576/uks-olimpi
- jczyk-2008-mszczonow-sks-basket-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Urz%C4%85dze%C5%84+Sportowych+i+Rekreacyjnych%2C+ul.+Szkolna+1%
+ 2C+96-320+Mszczon%C3%B3w
+Szczegóły: https://wozkosz.pl/mecz/240576/uks-
+ olimpijczyk-2008-mszczonow-sks-basket-siedlce
+LOCATION:Zespół Urządzeń Sportowych i Rekreacyjnych\, ul. Szkolna 1\,
+  96-320 Mszczonów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240577@wozkosz
@@ -126,7 +145,11 @@ DTSTAMP:20270305T163000Z
 DTSTART:20270305T163000Z
 DTEND:20270305T180000Z
 SUMMARY:SKS Basket Siedlce - SKK Polonia Warszawa U16
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/240577/sks-basket
- -siedlce-skk-polonia-warszawa-u16
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/240577/sks-basket-siedlce-skk-polonia-warszawa-u1
+ 6
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
 END:VEVENT
 END:VCALENDAR

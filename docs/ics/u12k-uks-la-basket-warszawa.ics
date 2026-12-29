@@ -9,8 +9,8 @@ DTSTAMP:20261017T090000Z
 DTSTART:20261017T090000Z
 DTEND:20261017T103000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236109/akademia-k
- oszykowki-warriors-warszawa-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236109/akademia-koszykow
+ ki-warriors-warszawa-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236116@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261107T090000Z
 DTSTART:20261107T090000Z
 DTEND:20261107T103000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236116/uks-la-bas
- ket-warszawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236116/uks-la-basket-war
+ szawa-akademia-mlodych-dzikow-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236120@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261120T153000Z
 DTSTART:20261120T153000Z
 DTEND:20261120T170000Z
 SUMMARY:Akademia Sportu Trójka Legionowo - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236120/akademia-s
- portu-trojka-legionowo-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236120/akademia-sportu-t
+ rojka-legionowo-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236131@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261210T163000Z
 DTSTART:20261210T163000Z
 DTEND:20261210T180000Z
 SUMMARY:Klub Sportowy Greens Słupno - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236131/klub-sport
- owy-greens-slupno-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236131/klub-sportowy-gre
+ ens-slupno-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236125@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
 SUMMARY:uks LA BASKET Warszawa - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236125/uks-la-bas
- ket-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236125/uks-la-basket-war
+ szawa-gkk-grodzisk-mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236134@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261219T090000Z
 DTSTART:20261219T090000Z
 DTEND:20261219T103000Z
 SUMMARY:uks LA BASKET Warszawa - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236134/uks-la-bas
- ket-warszawa-sp-65-warszawa-zoliborz
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236134/uks-la-basket-war
+ szawa-sp-65-warszawa-zoliborz
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236142@wozkosz
@@ -63,8 +63,11 @@ DTSTAMP:20270110T150000Z
 DTSTART:20270110T150000Z
 DTEND:20270110T163000Z
 SUMMARY:UKS MKK Siedlce - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236142/uks-mkk-si
- edlce-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/236142/uks-mkk-siedlce-uks-la-basket-warszawa
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236143@wozkosz
@@ -72,8 +75,13 @@ DTSTAMP:20270117T090000Z
 DTSTART:20270117T090000Z
 DTEND:20270117T103000Z
 SUMMARY:Akademia Koszykówki Ożarów - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236143/akademia-k
- oszykowki-ozarow-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236143/akademia-koszykowki-ozarow-uks-la-basket-warszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236152@wozkosz
@@ -81,8 +89,11 @@ DTSTAMP:20270123T090000Z
 DTSTART:20270123T090000Z
 DTEND:20270123T103000Z
 SUMMARY:uks LA BASKET Warszawa - AK KUSY Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236152/uks-la-bas
- ket-warszawa-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236152/uks-la-basket-warszawa-ak-kusy-lomianki
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236154@wozkosz
@@ -90,8 +101,11 @@ DTSTAMP:20270220T090000Z
 DTSTART:20270220T090000Z
 DTEND:20270220T103000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236154/uks-la-bas
- ket-warszawa-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236154/uks-la-basket-warszawa-akademia-koszykowki-warriors-warszawa
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236161@wozkosz
@@ -99,8 +113,12 @@ DTSTAMP:20270227T093000Z
 DTSTART:20270227T093000Z
 DTEND:20270227T110000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236161/akademia-m
- lodych-dzikow-warszawa-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236161/akademia-mlodych-dzikow-warszawa-uks-la-b
+ asket-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236165@wozkosz
@@ -108,8 +126,11 @@ DTSTAMP:20270313T090000Z
 DTSTART:20270313T090000Z
 DTEND:20270313T103000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Sportu Trójka Legionowo
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236165/uks-la-bas
- ket-warszawa-akademia-sportu-trojka-legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236165/uks-la-basket-warszawa-akademia-sportu-trojka-legionowo
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236170@wozkosz
@@ -117,8 +138,8 @@ DTSTAMP:20270317T153000Z
 DTSTART:20270317T153000Z
 DTEND:20270317T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236170/gkk-grodzi
- sk-mazowiecki-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236170/gkk-grodzisk-mazo
+ wiecki-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236176@wozkosz
@@ -126,8 +147,8 @@ DTSTAMP:20270410T080000Z
 DTSTART:20270410T080000Z
 DTEND:20270410T093000Z
 SUMMARY:uks LA BASKET Warszawa - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236176/uks-la-bas
- ket-warszawa-klub-sportowy-greens-slupno
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236176/uks-la-basket-war
+ szawa-klub-sportowy-greens-slupno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236179@wozkosz
@@ -136,8 +157,8 @@ DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - uks LA BASKET Wa
  rszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236179/sp-65-wars
- zawa-zoliborz-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236179/sp-65-warszawa-zo
+ liborz-uks-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236187@wozkosz
@@ -145,8 +166,8 @@ DTSTAMP:20270508T080000Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:uks LA BASKET Warszawa - UKS MKK Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236187/uks-la-bas
- ket-warszawa-uks-mkk-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236187/uks-la-basket-war
+ szawa-uks-mkk-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236188@wozkosz
@@ -154,8 +175,8 @@ DTSTAMP:20270515T080000Z
 DTSTART:20270515T080000Z
 DTEND:20270515T093000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236188/uks-la-bas
- ket-warszawa-akademia-koszykowki-ozarow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236188/uks-la-basket-war
+ szawa-akademia-koszykowki-ozarow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236197@wozkosz
@@ -163,7 +184,7 @@ DTSTAMP:20270523T140000Z
 DTSTART:20270523T140000Z
 DTEND:20270523T153000Z
 SUMMARY:AK KUSY Łomianki - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/236197/ak-kusy-lo
- mianki-uks-la-basket-warszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236197/ak-kusy-lomianki-
+ uks-la-basket-warszawa
 END:VEVENT
 END:VCALENDAR

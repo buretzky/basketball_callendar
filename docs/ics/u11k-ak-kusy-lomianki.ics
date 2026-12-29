@@ -9,8 +9,8 @@ DTSTAMP:20261206T150000Z
 DTSTART:20261206T150000Z
 DTEND:20261206T163000Z
 SUMMARY:AK Kusy Łomianki - Ks Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239082/ak-kusy-lo
- mianki-ks-trojka-zyrardow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239082/ak-kusy-lomianki-
+ ks-trojka-zyrardow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239091@wozkosz
@@ -18,8 +18,11 @@ DTSTAMP:20270110T150000Z
 DTSTART:20270110T150000Z
 DTEND:20270110T163000Z
 SUMMARY:AK Kusy Łomianki - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239091/ak-kusy-lo
- mianki-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/239091/ak-kusy-lomianki-mpkk-sokolow-s-a-sokolow-podlaski
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239084@wozkosz
@@ -27,8 +30,13 @@ DTSTAMP:20270111T153000Z
 DTSTART:20270111T153000Z
 DTEND:20270111T170000Z
 SUMMARY:UKS 4 Łomża - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239084/uks-4-lomz
- a-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+wi
+ dowiskowo-+sportowa+im.+Olimpijczyk%C3%B3w+Polskich+przy+SP9+w+%C5%81om%C
+ 5%BCy%2C+Ksi%C4%99%C5%BCnej+Anny+18%2C+18-400+%C5%81om%C5%BCa
+Szczegóły
+ : https://wozkosz.pl/mecz/239084/uks-4-lomza-ak-kusy-lomianki
+LOCATION:Hala widowiskowo- sportowa im. Olimpijczyków Polskich przy SP9 
+ w Łomży\, Księżnej Anny 18\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239095@wozkosz
@@ -36,8 +44,11 @@ DTSTAMP:20270124T123000Z
 DTSTART:20270124T123000Z
 DTEND:20270124T140000Z
 SUMMARY:Lajkers - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239095/lajkers-ak
- -kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/239095/lajkers-ak-kusy-lomianki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239100@wozkosz
@@ -45,8 +56,11 @@ DTSTAMP:20270221T150000Z
 DTSTART:20270221T150000Z
 DTEND:20270221T163000Z
 SUMMARY:AK Kusy Łomianki - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239100/ak-kusy-lo
- mianki-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/239100/ak-kusy-lomianki-uks-huragan-wolomin
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239106@wozkosz
@@ -54,8 +68,11 @@ DTSTAMP:20270228T170000Z
 DTSTART:20270228T170000Z
 DTEND:20270228T183000Z
 SUMMARY:Wawerians Warszawa - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239106/wawerians-
- warszawa-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/239106/wawerians-warszawa-ak-kusy-lomianki
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239109@wozkosz
@@ -63,8 +80,11 @@ DTSTAMP:20270307T150000Z
 DTSTART:20270307T150000Z
 DTEND:20270307T163000Z
 SUMMARY:AK Kusy Łomianki - Orły Basketu
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239109/ak-kusy-lo
- mianki-orly-basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/239109/ak-kusy-lomianki-orly-basketu
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239117@wozkosz
@@ -72,7 +92,7 @@ DTSTAMP:20270320T090000Z
 DTSTART:20270320T090000Z
 DTEND:20270320T103000Z
 SUMMARY:uks LA BASKET Warszawa - AK Kusy Łomianki
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239117/uks-la-bas
- ket-warszawa-ak-kusy-lomianki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239117/uks-la-basket-war
+ szawa-ak-kusy-lomianki
 END:VEVENT
 END:VCALENDAR

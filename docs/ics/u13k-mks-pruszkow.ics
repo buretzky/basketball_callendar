@@ -9,8 +9,8 @@ DTSTAMP:20261003T093000Z
 DTSTART:20261003T093000Z
 DTEND:20261003T110000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233476/mpkk-sokol
- ow-s-a-sokolow-podlaski-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233476/mpkk-sokolow-s-a-
+ sokolow-podlaski-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233479@wozkosz
@@ -18,8 +18,8 @@ DTSTAMP:20261011T103000Z
 DTSTART:20261011T103000Z
 DTEND:20261011T120000Z
 SUMMARY:MKS Pruszków - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233479/mks-pruszk
- ow-uks-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233479/mks-pruszkow-uks-
+ huragan-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233482@wozkosz
@@ -27,8 +27,8 @@ DTSTAMP:20261017T100000Z
 DTSTART:20261017T100000Z
 DTEND:20261017T113000Z
 SUMMARY:Warsaw Basketball Select - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233482/warsaw-bas
- ketball-select-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233482/warsaw-basketball
+ -select-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233485@wozkosz
@@ -36,8 +36,8 @@ DTSTAMP:20261025T141500Z
 DTSTART:20261025T141500Z
 DTEND:20261025T154500Z
 SUMMARY:MKS Pruszków - SKS Basket Siedlce
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233485/mks-pruszk
- ow-sks-basket-siedlce
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233485/mks-pruszkow-sks-
+ basket-siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233488@wozkosz
@@ -45,8 +45,8 @@ DTSTAMP:20261106T163000Z
 DTSTART:20261106T163000Z
 DTEND:20261106T180000Z
 SUMMARY:MKS Pruszków - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233488/mks-pruszk
- ow-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233488/mks-pruszkow-muks
+ -pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233491@wozkosz
@@ -54,8 +54,8 @@ DTSTAMP:20261121T141500Z
 DTSTART:20261121T141500Z
 DTEND:20261121T154500Z
 SUMMARY:MKS Pruszków - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233491/mks-pruszk
- ow-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233491/mks-pruszkow-mpkk
+ -sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233497@wozkosz
@@ -63,8 +63,8 @@ DTSTAMP:20261206T153000Z
 DTSTART:20261206T153000Z
 DTEND:20261206T170000Z
 SUMMARY:MKS Pruszków - Warsaw Basketball Select
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233497/mks-pruszk
- ow-warsaw-basketball-select
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233497/mks-pruszkow-wars
+ aw-basketball-select
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233500@wozkosz
@@ -72,8 +72,8 @@ DTSTAMP:20261212T100000Z
 DTSTART:20261212T100000Z
 DTEND:20261212T113000Z
 SUMMARY:SKS Basket Siedlce - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233500/sks-basket
- -siedlce-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233500/sks-basket-siedlc
+ e-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233503@wozkosz
@@ -81,8 +81,8 @@ DTSTAMP:20261217T160000Z
 DTSTART:20261217T160000Z
 DTEND:20261217T173000Z
 SUMMARY:MKS Pruszków - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233503/mks-pruszk
- ow-muks-pivot-piastow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233503/mks-pruszkow-muks
+ -pivot-piastow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233494@wozkosz
@@ -90,7 +90,7 @@ DTSTAMP:20261220T090000Z
 DTSTART:20261220T090000Z
 DTEND:20261220T103000Z
 SUMMARY:UKS Huragan Wołomin - MKS Pruszków
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/233494/uks-huraga
- n-wolomin-mks-pruszkow
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233494/uks-huragan-wolom
+ in-mks-pruszkow
 END:VEVENT
 END:VCALENDAR

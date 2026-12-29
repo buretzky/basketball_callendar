@@ -9,8 +9,8 @@ DTSTAMP:20261122T113000Z
 DTSTART:20261122T113000Z
 DTEND:20261122T130000Z
 SUMMARY:Lajkers - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239077/lajkers-uk
- s-huragan-wolomin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239077/lajkers-uks-hurag
+ an-wolomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239089@wozkosz
@@ -18,8 +18,11 @@ DTSTAMP:20270110T163000Z
 DTSTART:20270110T163000Z
 DTEND:20270110T180000Z
 SUMMARY:Orły Basketu - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239089/orly-baske
- tu-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239089/orly-basketu-uks-huragan-wolomin
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239087@wozkosz
@@ -27,8 +30,11 @@ DTSTAMP:20270116T113000Z
 DTSTART:20270116T113000Z
 DTEND:20270116T130000Z
 SUMMARY:UKS Huragan Wołomin - Wawerians Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239087/uks-huraga
- n-wolomin-wawerians-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/239087/uks-huragan-wolomin-wawerians-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239096@wozkosz
@@ -36,8 +42,11 @@ DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
 DTEND:20270124T103000Z
 SUMMARY:UKS Huragan Wołomin - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239096/uks-huraga
- n-wolomin-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/239096/uks-huragan-wolomin-uks-la-basket-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239100@wozkosz
@@ -45,8 +54,11 @@ DTSTAMP:20270221T150000Z
 DTSTART:20270221T150000Z
 DTEND:20270221T163000Z
 SUMMARY:AK Kusy Łomianki - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239100/ak-kusy-lo
- mianki-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/239100/ak-kusy-lomianki-uks-huragan-wolomin
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239105@wozkosz
@@ -54,8 +66,11 @@ DTSTAMP:20270228T090000Z
 DTSTART:20270228T090000Z
 DTEND:20270228T103000Z
 SUMMARY:UKS Huragan Wołomin - Ks Trójka Żyrardów
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239105/uks-huraga
- n-wolomin-ks-trojka-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/239105/uks-huragan-wolomin-ks-trojka-zyrardow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239111@wozkosz
@@ -63,8 +78,13 @@ DTSTAMP:20270307T093000Z
 DTSTART:20270307T093000Z
 DTEND:20270307T110000Z
 SUMMARY:UKS 4 Łomża - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239111/uks-4-lomz
- a-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+wi
+ dowiskowo-+sportowa+im.+Olimpijczyk%C3%B3w+Polskich+przy+SP9+w+%C5%81om%C
+ 5%BCy%2C+Ksi%C4%99%C5%BCnej+Anny+18%2C+18-400+%C5%81om%C5%BCa
+Szczegóły
+ : https://wozkosz.pl/mecz/239111/uks-4-lomza-uks-huragan-wolomin
+LOCATION:Hala widowiskowo- sportowa im. Olimpijczyków Polskich przy SP9 
+ w Łomży\, Księżnej Anny 18\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239114@wozkosz
@@ -72,7 +92,7 @@ DTSTAMP:20270321T090000Z
 DTSTART:20270321T090000Z
 DTEND:20270321T103000Z
 SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły i hala: https://wozkosz.pl/mecz/239114/uks-huraga
- n-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239114/uks-huragan-wolom
+ in-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 END:VCALENDAR
