@@ -184,7 +184,11 @@ DTSTAMP:20270321T090000Z
 DTSTART:20270321T090000Z
 DTEND:20270321T103000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - UKS Jedynka Marki
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233223/akademia-mlodych-
- dzikow-warszawa-uks-jedynka-marki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/233223/akademia-mlodych-dzikow-warszawa-uks-jedy
+ nka-marki
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

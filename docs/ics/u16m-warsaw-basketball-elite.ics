@@ -188,8 +188,11 @@ DTSTAMP:20270315T160000Z
 DTSTART:20270315T160000Z
 DTEND:20270315T173000Z
 SUMMARY:MKS Pruszków - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234966/mks-pruszkow-wars
- aw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/234966/mks-pruszkow-warsaw-basketball-elite
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234971@wozkosz
@@ -198,8 +201,13 @@ DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Akademia Młodych
   Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234971/warsaw-basketball
- -elite-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/234971/warsaw-basketball-elite-akademia-
+ mlodych-dzikow-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234976@wozkosz
@@ -207,8 +215,13 @@ DTSTAMP:20270417T094500Z
 DTSTART:20270417T094500Z
 DTEND:20270417T111500Z
 SUMMARY:RKS Skra Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234976/rks-skra-warszawa
- -warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/234976/rk
+ s-skra-warszawa-warsaw-basketball-elite
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234981@wozkosz
@@ -217,7 +230,12 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - AK Legii Warszawa
   SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234981/warsaw-basketball
- -elite-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/234981/warsaw-basketball-elite-ak-legii-
+ warszawa-sj
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

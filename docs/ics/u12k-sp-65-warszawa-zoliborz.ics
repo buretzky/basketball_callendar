@@ -146,8 +146,11 @@ DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Koszyk
  ówki Ożarów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236168/sp-65-warszawa-zo
- liborz-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
+Szczegóły: https://wozko
+ sz.pl/mecz/236168/sp-65-warszawa-zoliborz-akademia-koszykowki-ozarow
+LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236177@wozkosz
@@ -155,8 +158,11 @@ DTSTAMP:20270411T141500Z
 DTSTART:20270411T141500Z
 DTEND:20270411T154500Z
 SUMMARY:UKS MKK Siedlce - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236177/uks-mkk-siedlce-s
- p-65-warszawa-zoliborz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/236177/uks-mkk-siedlce-sp-65-warszawa-zoliborz
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236179@wozkosz
@@ -165,8 +171,11 @@ DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - uks LA BASKET Wa
  rszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236179/sp-65-warszawa-zo
- liborz-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
+Szczegóły: https://wozko
+ sz.pl/mecz/236179/sp-65-warszawa-zoliborz-uks-la-basket-warszawa
+LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236186@wozkosz
@@ -174,8 +183,11 @@ DTSTAMP:20270509T140000Z
 DTSTART:20270509T140000Z
 DTEND:20270509T153000Z
 SUMMARY:AK KUSY Łomianki - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236186/ak-kusy-lomianki-
- sp-65-warszawa-zoliborz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/236186/ak-kusy-lomianki-sp-65-warszawa-zoliborz
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236190@wozkosz
@@ -184,8 +196,12 @@ DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - Akademia Koszyk
  ówki Warriors Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236190/sp-65-warszawa-zo
- liborz-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
+Szczegóły: https://wozko
+ sz.pl/mecz/236190/sp-65-warszawa-zoliborz-akademia-koszykowki-warriors-wa
+ rszawa
+LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236195@wozkosz
@@ -193,7 +209,11 @@ DTSTAMP:20270522T083000Z
 DTSTART:20270522T083000Z
 DTEND:20270522T100000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236195/akademia-mlodych-
- dzikow-warszawa-sp-65-warszawa-zoliborz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236195/akademia-mlodych-dzikow-warszawa-sp-65-wa
+ rszawa-zoliborz
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

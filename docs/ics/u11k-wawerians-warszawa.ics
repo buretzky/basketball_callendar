@@ -87,7 +87,10 @@ DTSTAMP:20270321T170000Z
 DTSTART:20270321T170000Z
 DTEND:20270321T183000Z
 SUMMARY:Wawerians Warszawa - UKS 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239115/wawerians-warszaw
- a-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/239115/wawerians-warszawa-uks-4-lomza
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 END:VCALENDAR

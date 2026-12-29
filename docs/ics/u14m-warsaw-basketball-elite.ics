@@ -174,8 +174,13 @@ DTSTAMP:20270410T220000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Grójec
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235949/warsaw-basketball
- -elite-mks-grojec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/235949/warsaw-basketball-elite-mks-groje
+ c
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235954@wozkosz
@@ -183,8 +188,13 @@ DTSTAMP:20270418T133000Z
 DTSTART:20270418T133000Z
 DTEND:20270418T150000Z
 SUMMARY:AZS UW-MBA Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235954/azs-uw-mba-warsza
- wa-warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/235954/azs-uw-mba-warszawa-warsaw
+ -basketball-elite
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235960@wozkosz
@@ -193,7 +203,12 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Trybański Basket
  ball Academy
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235960/warsaw-basketball
- -elite-trybanski-basketball-academy
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/235960/warsaw-basketball-elite-trybanski
+ -basketball-academy
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

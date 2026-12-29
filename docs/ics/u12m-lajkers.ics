@@ -177,8 +177,11 @@ DTSTAMP:20270320T083000Z
 DTSTART:20270320T083000Z
 DTEND:20270320T100000Z
 SUMMARY:Akademia Koszykówki Komorów - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236530/akademia-koszykow
- ki-komorow-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236530/akademia-koszykowki-komorow-lajkers
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236532@wozkosz
@@ -186,8 +189,11 @@ DTSTAMP:20270404T083000Z
 DTSTART:20270404T083000Z
 DTEND:20270404T100000Z
 SUMMARY:MKS Pruszków - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236532/mks-pruszkow-lajk
- ers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/236532/mks-pruszkow-lajkers
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236539@wozkosz
@@ -195,8 +201,13 @@ DTSTAMP:20270417T100000Z
 DTSTART:20270417T100000Z
 DTEND:20270417T113000Z
 SUMMARY:Lajkers - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236539/lajkers-muks-bask
- et-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236539/lajkers-muks-basket-w
+ arszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236543@wozkosz
@@ -204,8 +215,11 @@ DTSTAMP:20270509T083000Z
 DTSTART:20270509T083000Z
 DTEND:20270509T100000Z
 SUMMARY:Lajkers - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236543/lajkers-ak-legii-
- warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/236543/lajkers-ak-legii-warszawa-sj
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236548@wozkosz
@@ -213,7 +227,11 @@ DTSTAMP:20270522T080000Z
 DTSTART:20270522T080000Z
 DTEND:20270522T093000Z
 SUMMARY:Polonia Warszawa - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236548/polonia-warszawa-
- lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/236548/polonia-warszawa-lajkers
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

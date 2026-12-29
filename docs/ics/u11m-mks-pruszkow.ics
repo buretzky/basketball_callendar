@@ -111,8 +111,12 @@ DTSTAMP:20270316T170000Z
 DTSTART:20270316T170000Z
 DTEND:20270316T183000Z
 SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238981/mks-pruszkow-akad
- emia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/238981/mks-pruszkow-akademia-mlodych-dzikow-wa
+ rszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238991@wozkosz
@@ -120,8 +124,13 @@ DTSTAMP:20270403T220000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238991/muks-basket-warsz
- awa-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/238991/muks-basket-warszawa-
+ mks-pruszkow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238993@wozkosz
@@ -129,8 +138,11 @@ DTSTAMP:20270413T160000Z
 DTSTART:20270413T160000Z
 DTEND:20270413T173000Z
 SUMMARY:MKS Pruszków - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238993/mks-pruszkow-uks-
- bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/238993/mks-pruszkow-uks-bialoleka-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239000@wozkosz
@@ -138,8 +150,13 @@ DTSTAMP:20270416T220000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:(godzina nieustalona) MKS Pruszków - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239000/mks-pruszkow-wars
- aw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/239000/mks-pruszkow-warsaw-basketb
+ all-select
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239004@wozkosz
@@ -147,8 +164,11 @@ DTSTAMP:20270427T160000Z
 DTSTART:20270427T160000Z
 DTEND:20270427T173000Z
 SUMMARY:MKS Pruszków - Wawerriors Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239004/mks-pruszkow-wawe
- rriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/239004/mks-pruszkow-wawerriors-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239009@wozkosz
@@ -156,8 +176,13 @@ DTSTAMP:20270509T120000Z
 DTSTART:20270509T120000Z
 DTEND:20270509T133000Z
 SUMMARY:AK Legii Warszawa SJ - MKS Pruszków
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239009/ak-legii-warszawa
- -sj-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/239009/ak-legii-warszawa-sj-mks
+ -pruszkow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239015@wozkosz
@@ -165,7 +190,10 @@ DTSTAMP:20270525T160000Z
 DTSTART:20270525T160000Z
 DTEND:20270525T173000Z
 SUMMARY:MKS Pruszków - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239015/mks-pruszkow-lajk
- ers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/239015/mks-pruszkow-lajkers
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 END:VCALENDAR

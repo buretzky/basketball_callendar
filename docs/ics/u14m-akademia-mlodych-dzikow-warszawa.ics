@@ -174,8 +174,12 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - AK Leg
  ii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235948/akademia-mlodych-
- dzikow-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/235948/akademia-mlodych-dzikow-warszawa-ak-legii
+ -warszawa-sj
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235955@wozkosz
@@ -183,8 +187,11 @@ DTSTAMP:20270417T140000Z
 DTSTART:20270417T140000Z
 DTEND:20270417T153000Z
 SUMMARY:MKS Grójec - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235955/mks-grojec-akadem
- ia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/235955/mks-grojec-akademia-mlodych-dzikow-warszawa
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235959@wozkosz
@@ -193,7 +200,11 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - AZS UW
  -MBA Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235959/akademia-mlodych-
- dzikow-warszawa-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/235959/akademia-mlodych-dzikow-warszawa-azs-uw-m
+ ba-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

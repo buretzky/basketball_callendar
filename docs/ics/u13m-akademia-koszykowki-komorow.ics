@@ -216,7 +216,12 @@ DTSTAMP:20270321T090000Z
 DTSTART:20270321T090000Z
 DTEND:20270321T103000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233221/muks-basket-warsz
- awa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/233221/muks-basket-warszawa-
+ akademia-koszykowki-komorow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 END:VCALENDAR

@@ -131,8 +131,12 @@ DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - MUKS B
  asket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238983/akademia-mlodych-
- dzikow-warszawa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/238983/akademia-mlodych-dzikow-warszawa-muks-bas
+ ket-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238991@wozkosz
@@ -140,8 +144,13 @@ DTSTAMP:20270403T220000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238991/muks-basket-warsz
- awa-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/238991/muks-basket-warszawa-
+ mks-pruszkow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239001@wozkosz
@@ -150,8 +159,11 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - MUKS Basket War
  szawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239001/uks-bialoleka-war
- szawa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+406%
+ 2C+%C5%9Awiderska+93%2C+03-128+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239001/uks-bialoleka-warszawa-muks-basket-warszawa
+LOCATION:SP 406\, Świderska 93\, 03-128 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239003@wozkosz
@@ -160,8 +172,13 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - Warsaw Basketball Se
  lect
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239003/muks-basket-warsz
- awa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/239003/muks-basket-warszawa-
+ warsaw-basketball-select
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239010@wozkosz
@@ -169,8 +186,11 @@ DTSTAMP:20270509T150000Z
 DTSTART:20270509T150000Z
 DTEND:20270509T163000Z
 SUMMARY:Wawerriors Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239010/wawerriors-warsza
- wa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/239010/wawerriors-warszawa-muks-basket-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239014@wozkosz
@@ -178,7 +198,12 @@ DTSTAMP:20270522T220000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239014/muks-basket-warsz
- awa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/239014/muks-basket-warszawa-
+ ak-legii-warszawa-sj
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 END:VCALENDAR

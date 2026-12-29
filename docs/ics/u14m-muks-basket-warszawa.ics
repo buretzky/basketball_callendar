@@ -164,8 +164,13 @@ DTSTAMP:20270411T100000Z
 DTSTART:20270411T100000Z
 DTEND:20270411T113000Z
 SUMMARY:AZS UW-MBA Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235950/azs-uw-mba-warsza
- wa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/235950/azs-uw-mba-warszawa-m
+ uks-basket-warszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235953@wozkosz
@@ -173,8 +178,13 @@ DTSTAMP:20270414T170000Z
 DTSTART:20270414T170000Z
 DTEND:20270414T183000Z
 SUMMARY:Trybański Basketball Academy - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235953/trybanski-basketb
- all-academy-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szko%C5%82y+Podstawowej+nr+364%2C+ul.+Andriollego+1%2C+01-494+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235953/trybanski-basketball-aca
+ demy-muks-basket-warszawa
+LOCATION:Hala Sportowa Szkoły Podstawowej nr 364\, ul. Andriollego 1\, 0
+ 1-494 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235961@wozkosz
@@ -182,7 +192,12 @@ DTSTAMP:20270425T100000Z
 DTSTART:20270425T100000Z
 DTEND:20270425T113000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235961/muks-basket-warsz
- awa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/235961/muks-basket-warszawa-
+ akademia-koszykowki-komorow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 END:VCALENDAR

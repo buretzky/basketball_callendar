@@ -105,8 +105,12 @@ DTSTAMP:20270314T090000Z
 DTSTART:20270314T090000Z
 DTEND:20270314T103000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232449/uks-la-basket-4-u
- rsus-warszawa-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/232449/uks-la-basket-4-ursus-warszawa-uks
+ -huragan-wolomin
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232451@wozkosz
@@ -114,8 +118,11 @@ DTSTAMP:20270407T153000Z
 DTSTART:20270407T153000Z
 DTEND:20270407T170000Z
 SUMMARY:UKS Huragan Wołomin - UKS MKK Siedlce
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232451/uks-huragan-wolom
- in-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/232451/uks-huragan-wolomin-uks-mkk-siedlce
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232456@wozkosz
@@ -123,8 +130,13 @@ DTSTAMP:20270418T120000Z
 DTSTART:20270418T120000Z
 DTEND:20270418T133000Z
 SUMMARY:AK Legii Warszawa SJ - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232456/ak-legii-warszawa
- -sj-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/232456/ak-legii-warszawa-sj-uks
+ -huragan-wolomin
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232460@wozkosz
@@ -132,8 +144,11 @@ DTSTAMP:20270512T153000Z
 DTSTART:20270512T153000Z
 DTEND:20270512T170000Z
 SUMMARY:UKS Huragan Wołomin - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232460/uks-huragan-wolom
- in-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/232460/uks-huragan-wolomin-akademia-koszykowki-ozarow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232463@wozkosz
@@ -141,7 +156,12 @@ DTSTAMP:20270515T163000Z
 DTSTART:20270515T163000Z
 DTEND:20270515T180000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232463/akademia-koszykow
- ki-warriors-warszawa-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/232463/akademia-koszykowki-warriors-warszawa-uk
+ s-huragan-wolomin
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

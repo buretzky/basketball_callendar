@@ -162,8 +162,11 @@ DTSTAMP:20270314T090000Z
 DTSTART:20270314T090000Z
 DTEND:20270314T103000Z
 SUMMARY:MUKS Piaseczno - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234968/muks-piaseczno-gi
- m92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 234968/muks-piaseczno-gim92-azs-uw-mba-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234974@wozkosz
@@ -171,8 +174,11 @@ DTSTAMP:20270403T080000Z
 DTSTART:20270403T080000Z
 DTEND:20270403T093000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - KKS Polonia Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234974/gim92-azs-uw-mba-
- warszawa-kks-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/234974/gim92-azs-uw-mba-warszawa-kks-polonia-warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234977@wozkosz
@@ -180,8 +186,11 @@ DTSTAMP:20270419T150000Z
 DTSTART:20270419T150000Z
 DTEND:20270419T163000Z
 SUMMARY:MKS Pruszków - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234977/mks-pruszkow-gim9
- 2-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/234977/mks-pruszkow-gim92-azs-uw-mba-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234985@wozkosz
@@ -189,7 +198,10 @@ DTSTAMP:20270424T080000Z
 DTSTART:20270424T080000Z
 DTEND:20270424T093000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234985/gim92-azs-uw-mba-
- warszawa-rks-skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/234985/gim92-azs-uw-mba-warszawa-rks-skra-warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 END:VCALENDAR

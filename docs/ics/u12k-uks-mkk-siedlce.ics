@@ -125,8 +125,11 @@ DTSTAMP:20270314T120000Z
 DTSTART:20270314T120000Z
 DTEND:20270314T133000Z
 SUMMARY:UKS MKK Siedlce - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236166/uks-mkk-siedlce-g
- kk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/236166/uks-mkk-siedlce-gkk-grodzisk-mazowiecki
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236169@wozkosz
@@ -134,8 +137,13 @@ DTSTAMP:20270318T163000Z
 DTSTART:20270318T163000Z
 DTEND:20270318T180000Z
 SUMMARY:Klub Sportowy Greens Słupno - UKS MKK Siedlce
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236169/klub-sportowy-gre
- ens-slupno-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 169/klub-sportowy-greens-slupno-uks-mkk-siedlce
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236177@wozkosz
@@ -143,8 +151,11 @@ DTSTAMP:20270411T141500Z
 DTSTART:20270411T141500Z
 DTEND:20270411T154500Z
 SUMMARY:UKS MKK Siedlce - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236177/uks-mkk-siedlce-s
- p-65-warszawa-zoliborz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/236177/uks-mkk-siedlce-sp-65-warszawa-zoliborz
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236178@wozkosz
@@ -152,8 +163,11 @@ DTSTAMP:20270422T141000Z
 DTSTART:20270422T141000Z
 DTEND:20270422T154000Z
 SUMMARY:UKS MKK Siedlce - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236178/uks-mkk-siedlce-a
- kademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/236178/uks-mkk-siedlce-akademia-koszykowki-ozarow
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236187@wozkosz
@@ -161,8 +175,11 @@ DTSTAMP:20270508T080000Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:uks LA BASKET Warszawa - UKS MKK Siedlce
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236187/uks-la-basket-war
- szawa-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236187/uks-la-basket-warszawa-uks-mkk-siedlce
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236189@wozkosz
@@ -170,8 +187,11 @@ DTSTAMP:20270516T141000Z
 DTSTART:20270516T141000Z
 DTEND:20270516T154000Z
 SUMMARY:UKS MKK Siedlce - AK KUSY Łomianki
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236189/uks-mkk-siedlce-a
- k-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/236189/uks-mkk-siedlce-ak-kusy-lomianki
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236196@wozkosz
@@ -179,7 +199,12 @@ DTSTAMP:20270522T143000Z
 DTSTART:20270522T143000Z
 DTEND:20270522T160000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - UKS MKK Siedlce
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236196/akademia-koszykow
- ki-warriors-warszawa-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/236196/akademia-koszykowki-warriors-warszawa-uk
+ s-mkk-siedlce
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

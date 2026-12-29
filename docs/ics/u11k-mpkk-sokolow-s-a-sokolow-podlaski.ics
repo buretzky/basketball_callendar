@@ -95,7 +95,10 @@ DTSTAMP:20270321T090000Z
 DTSTART:20270321T090000Z
 DTEND:20270321T103000Z
 SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239114/uks-huragan-wolom
- in-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/239114/uks-huragan-wolomin-mpkk-sokolow-s-a-sokolow-podlaski
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 END:VCALENDAR

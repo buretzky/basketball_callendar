@@ -99,8 +99,13 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Uczniowski Klub 
  Sportowy 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236094/warsaw-basketball
- -select-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236094/warsaw-basketball-select-uczniows
+ ki-klub-sportowy-4-lomza
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236098@wozkosz
@@ -109,8 +114,12 @@ DTSTART:20270423T080000Z
 DTEND:20270423T093000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MPKK Sokołów S.A. Sokołó
  w Podlaski
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236098/uczniowski-klub-s
- portowy-4-lomza-mpkk-sokolow-s-a-sokolow-podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/236098/uczniowski-klub-sportowy-4
+ -lomza-mpkk-sokolow-s-a-sokolow-podlaski
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236101@wozkosz
@@ -118,8 +127,11 @@ DTSTAMP:20270508T080000Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:UKS Huragan Wołomin - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236101/uks-huragan-wolom
- in-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236101/uks-huragan-wolomin-uczniowski-klub-sportowy-4-lomza
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236107@wozkosz
@@ -127,7 +139,11 @@ DTSTAMP:20270521T080000Z
 DTSTART:20270521T080000Z
 DTEND:20270521T093000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Łomża - MUKS Pivot Piastów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236107/uczniowski-klub-s
- portowy-4-lomza-muks-pivot-piastow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/236107/uczniowski-klub-sportowy-4
+ -lomza-muks-pivot-piastow
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 END:VCALENDAR

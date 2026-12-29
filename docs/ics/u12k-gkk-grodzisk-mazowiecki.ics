@@ -132,8 +132,11 @@ DTSTAMP:20270314T120000Z
 DTSTART:20270314T120000Z
 DTEND:20270314T133000Z
 SUMMARY:UKS MKK Siedlce - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236166/uks-mkk-siedlce-g
- kk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/236166/uks-mkk-siedlce-gkk-grodzisk-mazowiecki
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236170@wozkosz
@@ -141,8 +144,13 @@ DTSTAMP:20270317T153000Z
 DTSTART:20270317T153000Z
 DTEND:20270317T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236170/gkk-grodzisk-mazo
- wiecki-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236170/gkk-grodzisk-mazowiecki-uks-la-bask
+ et-warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236175@wozkosz
@@ -150,8 +158,11 @@ DTSTAMP:20270411T140000Z
 DTSTART:20270411T140000Z
 DTEND:20270411T153000Z
 SUMMARY:AK KUSY Łomianki - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236175/ak-kusy-lomianki-
- gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/236175/ak-kusy-lomianki-gkk-grodzisk-mazowiecki
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236181@wozkosz
@@ -159,8 +170,13 @@ DTSTAMP:20270421T143000Z
 DTSTART:20270421T143000Z
 DTEND:20270421T160000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236181/gkk-grodzisk-mazo
- wiecki-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236181/gkk-grodzisk-mazowiecki-akademia-ko
+ szykowki-warriors-warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236184@wozkosz
@@ -168,8 +184,12 @@ DTSTAMP:20270508T083000Z
 DTSTART:20270508T083000Z
 DTEND:20270508T100000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236184/akademia-mlodych-
- dzikow-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236184/akademia-mlodych-dzikow-warszawa-gkk-grod
+ zisk-mazowiecki
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236192@wozkosz
@@ -177,8 +197,13 @@ DTSTAMP:20270512T143000Z
 DTSTART:20270512T143000Z
 DTEND:20270512T160000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Sportu Trójka Legionowo
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236192/gkk-grodzisk-mazo
- wiecki-akademia-sportu-trojka-legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236192/gkk-grodzisk-mazowiecki-akademia-sp
+ ortu-trojka-legionowo
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236193@wozkosz
@@ -186,7 +211,12 @@ DTSTAMP:20270523T080000Z
 DTSTART:20270523T080000Z
 DTEND:20270523T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236193/akademia-koszykow
- ki-ozarow-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236193/akademia-koszykowki-ozarow-gkk-grodzisk-mazowiecki
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 END:VCALENDAR

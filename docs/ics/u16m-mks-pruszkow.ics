@@ -183,8 +183,11 @@ DTSTAMP:20270315T160000Z
 DTSTART:20270315T160000Z
 DTEND:20270315T173000Z
 SUMMARY:MKS Pruszków - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234966/mks-pruszkow-wars
- aw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/234966/mks-pruszkow-warsaw-basketball-elite
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234975@wozkosz
@@ -192,8 +195,13 @@ DTSTAMP:20270403T094500Z
 DTSTART:20270403T094500Z
 DTEND:20270403T111500Z
 SUMMARY:MKS Pruszków - RKS Skra Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234975/mks-pruszkow-rks-
- skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/234975/mk
+ s-pruszkow-rks-skra-warszawa
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234977@wozkosz
@@ -201,8 +209,11 @@ DTSTAMP:20270419T150000Z
 DTSTART:20270419T150000Z
 DTEND:20270419T163000Z
 SUMMARY:MKS Pruszków - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234977/mks-pruszkow-gim9
- 2-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/234977/mks-pruszkow-gim92-azs-uw-mba-warszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234984@wozkosz
@@ -210,7 +221,11 @@ DTSTAMP:20270424T080000Z
 DTSTART:20270424T080000Z
 DTEND:20270424T093000Z
 SUMMARY:MKS Pruszków - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234984/mks-pruszkow-uks-
- bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/234984/mks-pruszkow-uks-bialo
+ leka-warszawa
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
 END:VEVENT
 END:VCALENDAR

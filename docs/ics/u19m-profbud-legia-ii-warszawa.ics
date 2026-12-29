@@ -108,7 +108,12 @@ DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:(godzina nieustalona) KKS Polonia III Warszawa - Profbud Legia II
   Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232550/kks-polonia-iii-w
- arszawa-profbud-legia-ii-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/232550/kks-polonia-iii-warszawa-profbud-legia-
+ ii-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

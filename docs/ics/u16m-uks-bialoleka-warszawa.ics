@@ -177,8 +177,12 @@ DTSTAMP:20270403T080000Z
 DTSTART:20270403T080000Z
 DTEND:20270403T093000Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234973/uks-bialoleka-war
- szawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/234973/uks-bialoleka-warszawa
+ -muks-piaseczno
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234978@wozkosz
@@ -187,8 +191,13 @@ DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - UKS Białołęka War
  szawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234978/kks-polonia-warsz
- awa-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/234978/kks-polonia-warszawa-uks-bialoleka-wars
+ zawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234984@wozkosz
@@ -196,7 +205,11 @@ DTSTAMP:20270424T080000Z
 DTSTART:20270424T080000Z
 DTEND:20270424T093000Z
 SUMMARY:MKS Pruszków - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234984/mks-pruszkow-uks-
- bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/234984/mks-pruszkow-uks-bialo
+ leka-warszawa
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
 END:VEVENT
 END:VCALENDAR

@@ -147,8 +147,12 @@ DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - AK KUSY
   Łomianki
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236171/akademia-sportu-t
- rojka-legionowo-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+sp
+ ortowa+SP3%2C+ul.+Broniewskiego+7%2C+05-120+Legionowo
+Szczegóły: https:
+ //wozkosz.pl/mecz/236171/akademia-sportu-trojka-legionowo-ak-kusy-lomiank
+ i
+LOCATION:Sala sportowa SP3\, ul. Broniewskiego 7\, 05-120 Legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236174@wozkosz
@@ -157,8 +161,13 @@ DTSTART:20270410T143000Z
 DTEND:20270410T160000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Akademia Sportu Trójka 
  Legionowo
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236174/akademia-koszykow
- ki-warriors-warszawa-akademia-sportu-trojka-legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/236174/akademia-koszykowki-warriors-warszawa-ak
+ ademia-sportu-trojka-legionowo
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236182@wozkosz
@@ -167,8 +176,12 @@ DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - Akademi
  a Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236182/akademia-sportu-t
- rojka-legionowo-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+sp
+ ortowa+SP3%2C+ul.+Broniewskiego+7%2C+05-120+Legionowo
+Szczegóły: https:
+ //wozkosz.pl/mecz/236182/akademia-sportu-trojka-legionowo-akademia-mlodyc
+ h-dzikow-warszawa
+LOCATION:Sala sportowa SP3\, ul. Broniewskiego 7\, 05-120 Legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236183@wozkosz
@@ -176,8 +189,14 @@ DTSTAMP:20270509T080000Z
 DTSTART:20270509T080000Z
 DTEND:20270509T093000Z
 SUMMARY:Akademia Sportu Trójka Legionowo - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236183/akademia-sportu-t
- rojka-legionowo-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236183/akademia-sportu-trojka-legionowo-akademia-koszykowki-ozar
+ ow
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236192@wozkosz
@@ -185,8 +204,13 @@ DTSTAMP:20270512T143000Z
 DTSTART:20270512T143000Z
 DTEND:20270512T160000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Sportu Trójka Legionowo
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236192/gkk-grodzisk-mazo
- wiecki-akademia-sportu-trojka-legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236192/gkk-grodzisk-mazowiecki-akademia-sp
+ ortu-trojka-legionowo
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236194@wozkosz
@@ -195,7 +219,11 @@ DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - Klub Sp
  ortowy Greens Słupno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236194/akademia-sportu-t
- rojka-legionowo-klub-sportowy-greens-slupno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+sp
+ ortowa+SP3%2C+ul.+Broniewskiego+7%2C+05-120+Legionowo
+Szczegóły: https:
+ //wozkosz.pl/mecz/236194/akademia-sportu-trojka-legionowo-klub-sportowy-g
+ reens-slupno
+LOCATION:Sala sportowa SP3\, ul. Broniewskiego 7\, 05-120 Legionowo
 END:VEVENT
 END:VCALENDAR

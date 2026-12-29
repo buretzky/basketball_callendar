@@ -171,8 +171,13 @@ DTSTAMP:20270410T220000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Grójec
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235949/warsaw-basketball
- -elite-mks-grojec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/235949/warsaw-basketball-elite-mks-groje
+ c
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235955@wozkosz
@@ -180,8 +185,11 @@ DTSTAMP:20270417T140000Z
 DTSTART:20270417T140000Z
 DTEND:20270417T153000Z
 SUMMARY:MKS Grójec - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235955/mks-grojec-akadem
- ia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/235955/mks-grojec-akademia-mlodych-dzikow-warszawa
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235958@wozkosz
@@ -189,7 +197,11 @@ DTSTAMP:20270425T102000Z
 DTSTART:20270425T102000Z
 DTEND:20270425T115000Z
 SUMMARY:UKS Białołęka Warszawa - MKS Grójec
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235958/uks-bialoleka-war
- szawa-mks-grojec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/235958/uks-bialoleka-warszawa
+ -mks-grojec
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
 END:VEVENT
 END:VCALENDAR

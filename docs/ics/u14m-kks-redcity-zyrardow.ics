@@ -189,8 +189,11 @@ DTSTAMP:20270409T150000Z
 DTSTART:20270409T150000Z
 DTEND:20270409T163000Z
 SUMMARY:KKS RedCity Żyrardów - UKS Białołęka Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235947/kks-redcity-zyrar
- dow-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/235947/kks-redcity-zyrardow-uks-bialoleka-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235952@wozkosz
@@ -198,8 +201,12 @@ DTSTAMP:20270418T170000Z
 DTSTART:20270418T170000Z
 DTEND:20270418T183000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235952/kks-redcity-zyrar
- dow-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235952/kks-redcity-zyrardow-akademia-koszykowk
+ i-komorow
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235957@wozkosz
@@ -207,7 +214,10 @@ DTSTAMP:20270423T150000Z
 DTSTART:20270423T150000Z
 DTEND:20270423T163000Z
 SUMMARY:KKS RedCity Żyrardów - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235957/kks-redcity-zyrar
- dow-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/235957/kks-redcity-zyrardow-ak-legii-warszawa-sj
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 END:VCALENDAR

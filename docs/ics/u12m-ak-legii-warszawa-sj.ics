@@ -147,8 +147,13 @@ DTSTAMP:20270320T113000Z
 DTSTART:20270320T113000Z
 DTEND:20270320T130000Z
 SUMMARY:AK Legii Warszawa SJ - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236527/ak-legii-warszawa
- -sj-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/236527/ak-legii-warszawa-sj-kks
+ -redcity-zyrardow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236534@wozkosz
@@ -157,8 +162,13 @@ DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - AK Legii Warszaw
  a SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236534/warsaw-basketball
- -select-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236534/warsaw-basketball-select-ak-legii
+ -warszawa-sj
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236538@wozkosz
@@ -166,8 +176,13 @@ DTSTAMP:20270417T103000Z
 DTSTART:20270417T103000Z
 DTEND:20270417T120000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236538/ak-legii-warszawa
- -sj-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/236538/ak-legii-warszawa-sj-aka
+ demia-mlodych-dzikow-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236543@wozkosz
@@ -175,8 +190,11 @@ DTSTAMP:20270509T083000Z
 DTSTART:20270509T083000Z
 DTEND:20270509T100000Z
 SUMMARY:Lajkers - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236543/lajkers-ak-legii-
- warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/236543/lajkers-ak-legii-warszawa-sj
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236549@wozkosz
@@ -184,7 +202,12 @@ DTSTAMP:20270522T103000Z
 DTSTART:20270522T103000Z
 DTEND:20270522T120000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236549/ak-legii-warszawa
- -sj-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/236549/ak-legii-warszawa-sj-aka
+ demia-koszykowki-komorow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

@@ -151,8 +151,13 @@ DTSTAMP:20270320T110000Z
 DTSTART:20270320T110000Z
 DTEND:20270320T123000Z
 SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236528/muks-basket-warsz
- awa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236528/muks-basket-warszawa-
+ warsaw-basketball-select
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236534@wozkosz
@@ -161,8 +166,13 @@ DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - AK Legii Warszaw
  a SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236534/warsaw-basketball
- -select-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236534/warsaw-basketball-select-ak-legii
+ -warszawa-sj
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236537@wozkosz
@@ -170,8 +180,13 @@ DTSTAMP:20270417T080000Z
 DTSTART:20270417T080000Z
 DTEND:20270417T093000Z
 SUMMARY:Polonia Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236537/polonia-warszawa-
- warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/236537/polonia-warszawa-warsaw-basketball-sele
+ ct
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236545@wozkosz
@@ -180,8 +195,13 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - KKS RedCity Żyr
  ardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236545/warsaw-basketball
- -select-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236545/warsaw-basketball-select-kks-redc
+ ity-zyrardow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236546@wozkosz
@@ -189,7 +209,10 @@ DTSTAMP:20270523T090000Z
 DTSTART:20270523T090000Z
 DTEND:20270523T103000Z
 SUMMARY:MKS Piotrówka Radom - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236546/mks-piotrowka-rad
- om-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/236546/mks-piotrowka-radom-warsaw-basketball-select
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 END:VCALENDAR

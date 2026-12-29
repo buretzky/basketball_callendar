@@ -138,8 +138,13 @@ DTSTAMP:20270317T153000Z
 DTSTART:20270317T153000Z
 DTEND:20270317T170000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236170/gkk-grodzisk-mazo
- wiecki-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/236170/gkk-grodzisk-mazowiecki-uks-la-bask
+ et-warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236176@wozkosz
@@ -147,8 +152,11 @@ DTSTAMP:20270410T080000Z
 DTSTART:20270410T080000Z
 DTEND:20270410T093000Z
 SUMMARY:uks LA BASKET Warszawa - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236176/uks-la-basket-war
- szawa-klub-sportowy-greens-slupno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236176/uks-la-basket-warszawa-klub-sportowy-greens-slupno
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236179@wozkosz
@@ -157,8 +165,11 @@ DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:(godzina nieustalona) SP 65 Warszawa Żoliborz - uks LA BASKET Wa
  rszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236179/sp-65-warszawa-zo
- liborz-uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
+Szczegóły: https://wozko
+ sz.pl/mecz/236179/sp-65-warszawa-zoliborz-uks-la-basket-warszawa
+LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236187@wozkosz
@@ -166,8 +177,11 @@ DTSTAMP:20270508T080000Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:uks LA BASKET Warszawa - UKS MKK Siedlce
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236187/uks-la-basket-war
- szawa-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236187/uks-la-basket-warszawa-uks-mkk-siedlce
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236188@wozkosz
@@ -175,8 +189,11 @@ DTSTAMP:20270515T080000Z
 DTSTART:20270515T080000Z
 DTEND:20270515T093000Z
 SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236188/uks-la-basket-war
- szawa-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236188/uks-la-basket-warszawa-akademia-koszykowki-ozarow
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236197@wozkosz
@@ -184,7 +201,10 @@ DTSTAMP:20270523T140000Z
 DTSTART:20270523T140000Z
 DTEND:20270523T153000Z
 SUMMARY:AK KUSY Łomianki - uks LA BASKET Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236197/ak-kusy-lomianki-
- uks-la-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/236197/ak-kusy-lomianki-uks-la-basket-warszawa
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 END:VCALENDAR

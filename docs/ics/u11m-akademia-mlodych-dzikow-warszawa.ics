@@ -96,8 +96,12 @@ DTSTAMP:20270316T170000Z
 DTSTART:20270316T170000Z
 DTEND:20270316T183000Z
 SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238981/mks-pruszkow-akad
- emia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/238981/mks-pruszkow-akademia-mlodych-dzikow-wa
+ rszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238983@wozkosz
@@ -106,8 +110,12 @@ DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - MUKS B
  asket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238983/akademia-mlodych-
- dzikow-warszawa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/238983/akademia-mlodych-dzikow-warszawa-muks-bas
+ ket-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238990@wozkosz
@@ -116,8 +124,11 @@ DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:(godzina nieustalona) UKS Białołęka Warszawa - Akademia Młody
  ch Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238990/uks-bialoleka-war
- szawa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+406%
+ 2C+%C5%9Awiderska+93%2C+03-128+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/238990/uks-bialoleka-warszawa-akademia-mlodych-dzikow-warszawa
+LOCATION:SP 406\, Świderska 93\, 03-128 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238994@wozkosz
@@ -126,8 +137,12 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - Warsaw
   Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238994/akademia-mlodych-
- dzikow-warszawa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/238994/akademia-mlodych-dzikow-warszawa-warsaw-b
+ asketball-select
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238999@wozkosz
@@ -135,8 +150,12 @@ DTSTAMP:20270418T150000Z
 DTSTART:20270418T150000Z
 DTEND:20270418T163000Z
 SUMMARY:Wawerriors Warszawa - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238999/wawerriors-warsza
- wa-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/238999/wawerriors-warszawa-akademia-mlodych-dzikow-war
+ szawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239005@wozkosz
@@ -145,8 +164,12 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - AK Leg
  ii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239005/akademia-mlodych-
- dzikow-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239005/akademia-mlodych-dzikow-warszawa-ak-legii
+ -warszawa-sj
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239008@wozkosz
@@ -155,8 +178,11 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Lajkers - Akademia Młodych Dzików Warszaw
  a
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239008/lajkers-akademia-
- mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 239008/lajkers-akademia-mlodych-dzikow-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239016@wozkosz
@@ -165,7 +191,11 @@ DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - MKS Pi
  otrówka Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239016/akademia-mlodych-
- dzikow-warszawa-mks-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239016/akademia-mlodych-dzikow-warszawa-mks-piot
+ rowka-radom
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

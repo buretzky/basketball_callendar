@@ -112,8 +112,11 @@ DTSTAMP:20270422T143000Z
 DTSTART:20270422T143000Z
 DTEND:20270422T160000Z
 SUMMARY:MUKS Pivot Piastów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236099/muks-pivot-piasto
- w-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+5
+ %2C+ul.+Pu%C5%82askiego+6%2F8%2C+05-820+Piast%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/236099/muks-pivot-piastow-uks-huragan-wolomin
+LOCATION:SP nr 5\, ul. Pułaskiego 6/8\, 05-820 Piastów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236101@wozkosz
@@ -121,8 +124,11 @@ DTSTAMP:20270508T080000Z
 DTSTART:20270508T080000Z
 DTEND:20270508T093000Z
 SUMMARY:UKS Huragan Wołomin - Uczniowski Klub Sportowy 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236101/uks-huragan-wolom
- in-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/236101/uks-huragan-wolomin-uczniowski-klub-sportowy-4-lomza
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236106@wozkosz
@@ -130,7 +136,11 @@ DTSTAMP:20270520T150000Z
 DTSTART:20270520T150000Z
 DTEND:20270520T163000Z
 SUMMARY:KS Trójka Żyrardów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236106/ks-trojka-zyrardo
- w-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Aqua+%C
+ 5%BByrard%C3%B3w%2C+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szcze
+ góły: https://wozkosz.pl/mecz/236106/ks-trojka-zyrardow-uks-huragan-wol
+ omin
+LOCATION:Aqua Żyrardów\, Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 END:VCALENDAR

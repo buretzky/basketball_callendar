@@ -119,8 +119,11 @@ DTSTAMP:20270321T101500Z
 DTSTART:20270321T101500Z
 DTEND:20270321T114500Z
 SUMMARY:Lajkers - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238985/lajkers-warsaw-ba
- sketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 238985/lajkers-warsaw-basketball-select
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238989@wozkosz
@@ -129,8 +132,13 @@ DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MKS Piotrówka R
  adom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238989/warsaw-basketball
- -select-mks-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/238989/warsaw-basketball-select-mks-piot
+ rowka-radom
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238994@wozkosz
@@ -139,8 +147,12 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - Warsaw
   Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238994/akademia-mlodych-
- dzikow-warszawa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/238994/akademia-mlodych-dzikow-warszawa-warsaw-b
+ asketball-select
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239000@wozkosz
@@ -148,8 +160,13 @@ DTSTAMP:20270416T220000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:(godzina nieustalona) MKS Pruszków - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239000/mks-pruszkow-wars
- aw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/239000/mks-pruszkow-warsaw-basketb
+ all-select
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239003@wozkosz
@@ -158,8 +175,13 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - Warsaw Basketball Se
  lect
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239003/muks-basket-warsz
- awa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/239003/muks-basket-warszawa-
+ warsaw-basketball-select
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239011@wozkosz
@@ -168,7 +190,12 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - UKS Białołęka
   Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239011/warsaw-basketball
- -select-uks-bialoleka-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/239011/warsaw-basketball-select-uks-bial
+ oleka-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

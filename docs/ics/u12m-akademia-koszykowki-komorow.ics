@@ -179,8 +179,11 @@ DTSTAMP:20270320T083000Z
 DTSTART:20270320T083000Z
 DTEND:20270320T100000Z
 SUMMARY:Akademia Koszykówki Komorów - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236530/akademia-koszykow
- ki-komorow-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236530/akademia-koszykowki-komorow-lajkers
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236531@wozkosz
@@ -188,8 +191,12 @@ DTSTAMP:20270403T073000Z
 DTSTART:20270403T073000Z
 DTEND:20270403T090000Z
 SUMMARY:Akademia Koszykówki Komorów - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236531/akademia-koszykow
- ki-komorow-mks-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236531/akademia-koszykowki-komorow-mks-piotrow
+ ka-radom
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236540@wozkosz
@@ -197,8 +204,12 @@ DTSTAMP:20270414T163000Z
 DTSTART:20270414T163000Z
 DTEND:20270414T180000Z
 SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236540/mks-pruszkow-akad
- emia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236540/mks-pruszkow-akademia-koszykowki-komoro
+ w
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236542@wozkosz
@@ -206,8 +217,12 @@ DTSTAMP:20270508T073000Z
 DTSTART:20270508T073000Z
 DTEND:20270508T090000Z
 SUMMARY:Akademia Koszykówki Komorów - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236542/akademia-koszykow
- ki-komorow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236542/akademia-koszykowki-komorow-muks-basket
+ -warszawa
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236549@wozkosz
@@ -215,7 +230,12 @@ DTSTAMP:20270522T103000Z
 DTSTART:20270522T103000Z
 DTEND:20270522T120000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236549/ak-legii-warszawa
- -sj-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/236549/ak-legii-warszawa-sj-aka
+ demia-koszykowki-komorow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

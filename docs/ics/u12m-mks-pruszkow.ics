@@ -174,8 +174,12 @@ DTSTAMP:20270317T173000Z
 DTSTART:20270317T173000Z
 DTEND:20270317T190000Z
 SUMMARY:MKS Pruszków - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236529/mks-pruszkow-akad
- emia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236529/mks-pruszkow-akademia-mlodych-dzikow-wa
+ rszawa
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236532@wozkosz
@@ -183,8 +187,11 @@ DTSTAMP:20270404T083000Z
 DTSTART:20270404T083000Z
 DTEND:20270404T100000Z
 SUMMARY:MKS Pruszków - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236532/mks-pruszkow-lajk
- ers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/236532/mks-pruszkow-lajkers
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236540@wozkosz
@@ -192,8 +199,12 @@ DTSTAMP:20270414T163000Z
 DTSTART:20270414T163000Z
 DTEND:20270414T180000Z
 SUMMARY:MKS Pruszków - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236540/mks-pruszkow-akad
- emia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236540/mks-pruszkow-akademia-koszykowki-komoro
+ w
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236541@wozkosz
@@ -201,8 +212,11 @@ DTSTAMP:20270505T163000Z
 DTSTART:20270505T163000Z
 DTEND:20270505T180000Z
 SUMMARY:MKS Pruszków - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236541/mks-pruszkow-mks-
- piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236541/mks-pruszkow-mks-piotrowka-radom
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236550@wozkosz
@@ -210,7 +224,12 @@ DTSTAMP:20270522T100000Z
 DTSTART:20270522T100000Z
 DTEND:20270522T113000Z
 SUMMARY:MUKS Basket Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236550/muks-basket-warsz
- awa-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236550/muks-basket-warszawa-
+ mks-pruszkow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 END:VCALENDAR

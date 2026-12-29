@@ -173,8 +173,13 @@ DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Akademia Młodych
   Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234971/warsaw-basketball
- -elite-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/234971/warsaw-basketball-elite-akademia-
+ mlodych-dzikow-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234980@wozkosz
@@ -182,8 +187,13 @@ DTSTAMP:20270417T153000Z
 DTSTART:20270417T153000Z
 DTEND:20270417T170000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234980/ak-legii-warszawa
- -sj-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/234980/ak-legii-warszawa-sj-aka
+ demia-mlodych-dzikow-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234982@wozkosz
@@ -191,7 +201,11 @@ DTSTAMP:20270424T103000Z
 DTSTART:20270424T103000Z
 DTEND:20270424T120000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234982/akademia-mlodych-
- dzikow-warszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/234982/akademia-mlodych-dzikow-warszawa-muks-pia
+ seczno
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

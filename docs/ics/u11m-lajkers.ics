@@ -114,8 +114,11 @@ DTSTAMP:20270321T101500Z
 DTSTART:20270321T101500Z
 DTEND:20270321T114500Z
 SUMMARY:Lajkers - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238985/lajkers-warsaw-ba
- sketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 238985/lajkers-warsaw-basketball-select
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238988@wozkosz
@@ -123,8 +126,11 @@ DTSTAMP:20270404T150000Z
 DTSTART:20270404T150000Z
 DTEND:20270404T163000Z
 SUMMARY:Lajkers - Wawerriors Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238988/lajkers-wawerrior
- s-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/238988/lajkers-wawerriors-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238996@wozkosz
@@ -132,8 +138,11 @@ DTSTAMP:20270409T220000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:(godzina nieustalona) Lajkers - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238996/lajkers-ak-legii-
- warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 238996/lajkers-ak-legii-warszawa-sj
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239006@wozkosz
@@ -141,8 +150,11 @@ DTSTAMP:20270425T110000Z
 DTSTART:20270425T110000Z
 DTEND:20270425T123000Z
 SUMMARY:MKS Piotrówka Radom - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239006/mks-piotrowka-rad
- om-lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/239006/mks-piotrowka-radom-lajkers
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239008@wozkosz
@@ -151,8 +163,11 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Lajkers - Akademia Młodych Dzików Warszaw
  a
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239008/lajkers-akademia-
- mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 239008/lajkers-akademia-mlodych-dzikow-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239015@wozkosz
@@ -160,7 +175,10 @@ DTSTAMP:20270525T160000Z
 DTSTART:20270525T160000Z
 DTEND:20270525T173000Z
 SUMMARY:MKS Pruszków - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239015/mks-pruszkow-lajk
- ers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=MOS+Pru
+ szk%C3%B3w%2C+ul.+Gomuli%C5%84skiego+4%2C+05-804+Pruszk%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/239015/mks-pruszkow-lajkers
+LOCATION:MOS Pruszków\, ul. Gomulińskiego 4\, 05-804 Pruszków
 END:VEVENT
 END:VCALENDAR

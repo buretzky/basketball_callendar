@@ -146,8 +146,11 @@ DTSTAMP:20270321T100000Z
 DTSTART:20270321T100000Z
 DTEND:20270321T113000Z
 SUMMARY:MKS Piotrówka Radom - Polonia Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236526/mks-piotrowka-rad
- om-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/236526/mks-piotrowka-radom-polonia-warszawa
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236535@wozkosz
@@ -155,8 +158,11 @@ DTSTAMP:20270401T150000Z
 DTSTART:20270401T150000Z
 DTEND:20270401T163000Z
 SUMMARY:KKS RedCity Żyrardów - Polonia Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236535/kks-redcity-zyrar
- dow-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/236535/kks-redcity-zyrardow-polonia-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236537@wozkosz
@@ -164,8 +170,13 @@ DTSTAMP:20270417T080000Z
 DTSTART:20270417T080000Z
 DTEND:20270417T093000Z
 SUMMARY:Polonia Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236537/polonia-warszawa-
- warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/236537/polonia-warszawa-warsaw-basketball-sele
+ ct
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236544@wozkosz
@@ -173,8 +184,12 @@ DTSTAMP:20270509T080000Z
 DTSTART:20270509T080000Z
 DTEND:20270509T093000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Polonia Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236544/akademia-mlodych-
- dzikow-warszawa-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236544/akademia-mlodych-dzikow-warszawa-polonia-
+ warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236548@wozkosz
@@ -182,7 +197,11 @@ DTSTAMP:20270522T080000Z
 DTSTART:20270522T080000Z
 DTEND:20270522T093000Z
 SUMMARY:Polonia Warszawa - Lajkers
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236548/polonia-warszawa-
- lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/236548/polonia-warszawa-lajkers
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
 END:VEVENT
 END:VCALENDAR

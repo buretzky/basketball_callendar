@@ -202,8 +202,12 @@ DTSTAMP:20270411T170000Z
 DTSTART:20270411T170000Z
 DTEND:20270411T183000Z
 SUMMARY:Akademia Koszykówki Komorów - Trybański Basketball Academy
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235951/akademia-koszykow
- ki-komorow-trybanski-basketball-academy
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235951/akademia-koszykowki-komorow-trybanski-b
+ asketball-academy
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235952@wozkosz
@@ -211,8 +215,12 @@ DTSTAMP:20270418T170000Z
 DTSTART:20270418T170000Z
 DTEND:20270418T183000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235952/kks-redcity-zyrar
- dow-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235952/kks-redcity-zyrardow-akademia-koszykowk
+ i-komorow
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235961@wozkosz
@@ -220,7 +228,12 @@ DTSTAMP:20270425T100000Z
 DTSTART:20270425T100000Z
 DTEND:20270425T113000Z
 SUMMARY:MUKS Basket Warszawa - Akademia Koszykówki Komorów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235961/muks-basket-warsz
- awa-akademia-koszykowki-komorow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/235961/muks-basket-warszawa-
+ akademia-koszykowki-komorow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 END:VCALENDAR

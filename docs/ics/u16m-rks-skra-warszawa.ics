@@ -201,8 +201,13 @@ DTSTAMP:20270403T094500Z
 DTSTART:20270403T094500Z
 DTEND:20270403T111500Z
 SUMMARY:MKS Pruszków - RKS Skra Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234975/mks-pruszkow-rks-
- skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/234975/mk
+ s-pruszkow-rks-skra-warszawa
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234976@wozkosz
@@ -210,8 +215,13 @@ DTSTAMP:20270417T094500Z
 DTSTART:20270417T094500Z
 DTEND:20270417T111500Z
 SUMMARY:RKS Skra Warszawa - Warsaw Basketball Elite
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234976/rks-skra-warszawa
- -warsaw-basketball-elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/234976/rk
+ s-skra-warszawa-warsaw-basketball-elite
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234985@wozkosz
@@ -219,7 +229,10 @@ DTSTAMP:20270424T080000Z
 DTSTART:20270424T080000Z
 DTEND:20270424T093000Z
 SUMMARY:GIM92 - AZS UW MBA Warszawa - RKS Skra Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234985/gim92-azs-uw-mba-
- warszawa-rks-skra-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/234985/gim92-azs-uw-mba-warszawa-rks-skra-warszawa
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 END:VCALENDAR

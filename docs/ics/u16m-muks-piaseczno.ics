@@ -153,8 +153,11 @@ DTSTAMP:20270314T090000Z
 DTSTART:20270314T090000Z
 DTEND:20270314T103000Z
 SUMMARY:MUKS Piaseczno - GIM92 - AZS UW MBA Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234968/muks-piaseczno-gi
- m92-azs-uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 234968/muks-piaseczno-gim92-azs-uw-mba-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234973@wozkosz
@@ -162,8 +165,12 @@ DTSTAMP:20270403T080000Z
 DTSTART:20270403T080000Z
 DTEND:20270403T093000Z
 SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234973/uks-bialoleka-war
- szawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/234973/uks-bialoleka-warszawa
+ -muks-piaseczno
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234979@wozkosz
@@ -171,8 +178,11 @@ DTSTAMP:20270418T080000Z
 DTSTART:20270418T080000Z
 DTEND:20270418T093000Z
 SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234979/muks-piaseczno-ca
- rglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 234979/muks-piaseczno-carglass-akademia-koszykowki-hydrotruck-radom
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234982@wozkosz
@@ -180,7 +190,11 @@ DTSTAMP:20270424T103000Z
 DTSTART:20270424T103000Z
 DTEND:20270424T120000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Piaseczno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234982/akademia-mlodych-
- dzikow-warszawa-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/234982/akademia-mlodych-dzikow-warszawa-muks-pia
+ seczno
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

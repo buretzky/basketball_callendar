@@ -196,7 +196,10 @@ DTSTAMP:20270320T100000Z
 DTSTART:20270320T100000Z
 DTEND:20270320T113000Z
 SUMMARY:MKS Piotrówka Radom - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233219/mks-piotrowka-rad
- om-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/233219/mks-piotrowka-radom-warsaw-basketball-select
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 END:VCALENDAR

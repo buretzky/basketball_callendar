@@ -100,8 +100,11 @@ DTSTAMP:20270411T140000Z
 DTSTART:20270411T140000Z
 DTEND:20270411T153000Z
 SUMMARY:MUKS Piaseczno - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236095/muks-piaseczno-ks
- -trojka-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+Go%C
+ 5%82k%C3%B3w%2C+ul.+G%C5%82%C3%B3wna+50%2C+05-502+Piaseczno
+Szczegóły: 
+ https://wozkosz.pl/mecz/236095/muks-piaseczno-ks-trojka-zyrardow
+LOCATION:SP Gołków\, ul. Główna 50\, 05-502 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236097@wozkosz
@@ -109,8 +112,12 @@ DTSTAMP:20270422T150000Z
 DTSTART:20270422T150000Z
 DTEND:20270422T163000Z
 SUMMARY:KS Trójka Żyrardów - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236097/ks-trojka-zyrardo
- w-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Aqua+%C
+ 5%BByrard%C3%B3w%2C+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szcze
+ góły: https://wozkosz.pl/mecz/236097/ks-trojka-zyrardow-warsaw-basketba
+ ll-select
+LOCATION:Aqua Żyrardów\, Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236102@wozkosz
@@ -118,8 +125,13 @@ DTSTAMP:20270509T083000Z
 DTSTART:20270509T083000Z
 DTEND:20270509T100000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - KS Trójka Żyrardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236102/mpkk-sokolow-s-a-
- sokolow-podlaski-ks-trojka-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/236102/mpkk-sokolow-s-a-sokolow-
+ podlaski-ks-trojka-zyrardow
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236106@wozkosz
@@ -127,7 +139,11 @@ DTSTAMP:20270520T150000Z
 DTSTART:20270520T150000Z
 DTEND:20270520T163000Z
 SUMMARY:KS Trójka Żyrardów - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236106/ks-trojka-zyrardo
- w-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Aqua+%C
+ 5%BByrard%C3%B3w%2C+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szcze
+ góły: https://wozkosz.pl/mecz/236106/ks-trojka-zyrardow-uks-huragan-wol
+ omin
+LOCATION:Aqua Żyrardów\, Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 END:VCALENDAR

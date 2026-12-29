@@ -191,8 +191,12 @@ DTSTAMP:20270411T170000Z
 DTSTART:20270411T170000Z
 DTEND:20270411T183000Z
 SUMMARY:Akademia Koszykówki Komorów - Trybański Basketball Academy
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235951/akademia-koszykow
- ki-komorow-trybanski-basketball-academy
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/235951/akademia-koszykowki-komorow-trybanski-b
+ asketball-academy
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235953@wozkosz
@@ -200,8 +204,13 @@ DTSTAMP:20270414T170000Z
 DTSTART:20270414T170000Z
 DTEND:20270414T183000Z
 SUMMARY:Trybański Basketball Academy - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235953/trybanski-basketb
- all-academy-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Szko%C5%82y+Podstawowej+nr+364%2C+ul.+Andriollego+1%2C+01-494+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/235953/trybanski-basketball-aca
+ demy-muks-basket-warszawa
+LOCATION:Hala Sportowa Szkoły Podstawowej nr 364\, ul. Andriollego 1\, 0
+ 1-494 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-235960@wozkosz
@@ -210,7 +219,12 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Trybański Basket
  ball Academy
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235960/warsaw-basketball
- -elite-trybanski-basketball-academy
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/235960/warsaw-basketball-elite-trybanski
+ -basketball-academy
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

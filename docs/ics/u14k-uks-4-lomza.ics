@@ -106,8 +106,11 @@ DTSTAMP:20270314T100000Z
 DTSTART:20270314T100000Z
 DTEND:20270314T113000Z
 SUMMARY:UKS MKK Siedlce - UKS 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232448/uks-mkk-siedlce-u
- ks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/232448/uks-mkk-siedlce-uks-4-lomza
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232452@wozkosz
@@ -115,8 +118,12 @@ DTSTAMP:20270402T150000Z
 DTSTART:20270402T150000Z
 DTEND:20270402T163000Z
 SUMMARY:UKS 4 Łomża - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232452/uks-4-lomza-ak-le
- gii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/232452/uks-4-lomza-ak-legii-warsz
+ awa-sj
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232455@wozkosz
@@ -124,8 +131,13 @@ DTSTAMP:20270417T083000Z
 DTSTART:20270417T083000Z
 DTEND:20270417T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232455/akademia-koszykow
- ki-ozarow-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+nr+1+im.+Janusza+Kusoci%C5%84skiego%2C+Szkolna+2%2C+05-85
+ 0+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/232455
+ /akademia-koszykowki-ozarow-uks-4-lomza
+LOCATION:Szkoła Podstawowa nr 1 im. Janusza Kusocińskiego\, Szkolna 2\,
+  05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232461@wozkosz
@@ -133,8 +145,12 @@ DTSTAMP:20270507T150000Z
 DTSTART:20270507T150000Z
 DTEND:20270507T163000Z
 SUMMARY:UKS 4 Łomża - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232461/uks-4-lomza-akade
- mia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/232461/uks-4-lomza-akademia-koszy
+ kowki-warriors-warszawa
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232462@wozkosz
@@ -142,7 +158,12 @@ DTSTAMP:20270515T103000Z
 DTSTART:20270515T103000Z
 DTEND:20270515T120000Z
 SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232462/mpkk-sokolow-s-a-
- sokolow-podlaski-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
+ ski
+Szczegóły: https://wozkosz.pl/mecz/232462/mpkk-sokolow-s-a-sokolow-
+ podlaski-uks-4-lomza
+LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
+ laski
 END:VEVENT
 END:VCALENDAR

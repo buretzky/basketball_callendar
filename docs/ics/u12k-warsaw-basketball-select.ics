@@ -113,8 +113,13 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Uczniowski Klub 
  Sportowy 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236094/warsaw-basketball
- -select-uczniowski-klub-sportowy-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236094/warsaw-basketball-select-uczniows
+ ki-klub-sportowy-4-lomza
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236097@wozkosz
@@ -122,8 +127,12 @@ DTSTAMP:20270422T150000Z
 DTSTART:20270422T150000Z
 DTEND:20270422T163000Z
 SUMMARY:KS Trójka Żyrardów - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236097/ks-trojka-zyrardo
- w-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Aqua+%C
+ 5%BByrard%C3%B3w%2C+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szcze
+ góły: https://wozkosz.pl/mecz/236097/ks-trojka-zyrardow-warsaw-basketba
+ ll-select
+LOCATION:Aqua Żyrardów\, Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236103@wozkosz
@@ -131,7 +140,12 @@ DTSTAMP:20270507T220000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MUKS Piaseczno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236103/warsaw-basketball
- -select-muks-piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236103/warsaw-basketball-select-muks-pia
+ seczno
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 END:VCALENDAR

@@ -92,7 +92,10 @@ DTSTAMP:20270320T090000Z
 DTSTART:20270320T090000Z
 DTEND:20270320T103000Z
 SUMMARY:uks LA BASKET Warszawa - AK Kusy Łomianki
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239117/uks-la-basket-war
- szawa-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/239117/uks-la-basket-warszawa-ak-kusy-lomianki
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 END:VCALENDAR

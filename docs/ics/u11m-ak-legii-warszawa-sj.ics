@@ -126,8 +126,13 @@ DTSTAMP:20270321T130000Z
 DTSTART:20270321T130000Z
 DTEND:20270321T143000Z
 SUMMARY:AK Legii Warszawa SJ - Wawerriors Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238986/ak-legii-warszawa
- -sj-wawerriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/238986/ak-legii-warszawa-sj-waw
+ erriors-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238996@wozkosz
@@ -135,8 +140,11 @@ DTSTAMP:20270409T220000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:(godzina nieustalona) Lajkers - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238996/lajkers-ak-legii-
- warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 238996/lajkers-ak-legii-warszawa-sj
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-238998@wozkosz
@@ -144,8 +152,13 @@ DTSTAMP:20270418T120000Z
 DTSTART:20270418T120000Z
 DTEND:20270418T133000Z
 SUMMARY:AK Legii Warszawa SJ - MKS Piotrówka Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/238998/ak-legii-warszawa
- -sj-mks-piotrowka-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/238998/ak-legii-warszawa-sj-mks
+ -piotrowka-radom
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239005@wozkosz
@@ -154,8 +167,12 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa - AK Leg
  ii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239005/akademia-mlodych-
- dzikow-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239005/akademia-mlodych-dzikow-warszawa-ak-legii
+ -warszawa-sj
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239009@wozkosz
@@ -163,8 +180,13 @@ DTSTAMP:20270509T120000Z
 DTSTART:20270509T120000Z
 DTEND:20270509T133000Z
 SUMMARY:AK Legii Warszawa SJ - MKS Pruszków
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239009/ak-legii-warszawa
- -sj-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/239009/ak-legii-warszawa-sj-mks
+ -pruszkow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239014@wozkosz
@@ -172,7 +194,12 @@ DTSTAMP:20270522T220000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:(godzina nieustalona) MUKS Basket Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239014/muks-basket-warsz
- awa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/239014/muks-basket-warszawa-
+ ak-legii-warszawa-sj
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 END:VCALENDAR

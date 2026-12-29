@@ -125,8 +125,13 @@ DTSTART:20270403T163000Z
 DTEND:20270403T180000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Koszykówki Warriors War
  szawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232453/akademia-koszykow
- ki-ozarow-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/232453/akademia-koszykowki-ozarow-akademia-kosz
+ ykowki-warriors-warszawa
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232455@wozkosz
@@ -134,8 +139,13 @@ DTSTAMP:20270417T083000Z
 DTSTART:20270417T083000Z
 DTEND:20270417T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS 4 Łomża
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232455/akademia-koszykow
- ki-ozarow-uks-4-lomza
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+nr+1+im.+Janusza+Kusoci%C5%84skiego%2C+Szkolna+2%2C+05-85
+ 0+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/232455
+ /akademia-koszykowki-ozarow-uks-4-lomza
+LOCATION:Szkoła Podstawowa nr 1 im. Janusza Kusocińskiego\, Szkolna 2\,
+  05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232460@wozkosz
@@ -143,8 +153,11 @@ DTSTAMP:20270512T153000Z
 DTSTART:20270512T153000Z
 DTEND:20270512T170000Z
 SUMMARY:UKS Huragan Wołomin - Akademia Koszykówki Ożarów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232460/uks-huragan-wolom
- in-akademia-koszykowki-ozarow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/232460/uks-huragan-wolomin-akademia-koszykowki-ozarow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232464@wozkosz
@@ -152,7 +165,12 @@ DTSTAMP:20270515T083000Z
 DTSTART:20270515T083000Z
 DTEND:20270515T100000Z
 SUMMARY:Akademia Koszykówki Ożarów - UKS LA BASKET/4 Ursus Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232464/akademia-koszykow
- ki-ozarow-uks-la-basket-4-ursus-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+nr+1+im.+Janusza+Kusoci%C5%84skiego%2C+Szkolna+2%2C+05-85
+ 0+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/232464
+ /akademia-koszykowki-ozarow-uks-la-basket-4-ursus-warszawa
+LOCATION:Szkoła Podstawowa nr 1 im. Janusza Kusocińskiego\, Szkolna 2\,
+  05-850 Ożarów Mazowiecki
 END:VEVENT
 END:VCALENDAR

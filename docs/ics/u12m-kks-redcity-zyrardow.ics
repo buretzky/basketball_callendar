@@ -145,8 +145,13 @@ DTSTAMP:20270320T113000Z
 DTSTART:20270320T113000Z
 DTEND:20270320T130000Z
 SUMMARY:AK Legii Warszawa SJ - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236527/ak-legii-warszawa
- -sj-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/236527/ak-legii-warszawa-sj-kks
+ -redcity-zyrardow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236535@wozkosz
@@ -154,8 +159,11 @@ DTSTAMP:20270401T150000Z
 DTSTART:20270401T150000Z
 DTEND:20270401T163000Z
 SUMMARY:KKS RedCity Żyrardów - Polonia Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236535/kks-redcity-zyrar
- dow-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/236535/kks-redcity-zyrardow-polonia-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236536@wozkosz
@@ -163,8 +171,11 @@ DTSTAMP:20270418T090000Z
 DTSTART:20270418T090000Z
 DTEND:20270418T103000Z
 SUMMARY:MKS Piotrówka Radom - KKS RedCity Żyrardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236536/mks-piotrowka-rad
- om-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 3%2C+ul.+Sobieskiego+12%2C+26-600+Radom
+Szczegóły: https://wozkosz.pl/m
+ ecz/236536/mks-piotrowka-radom-kks-redcity-zyrardow
+LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236545@wozkosz
@@ -173,8 +184,13 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:(godzina nieustalona) Warsaw Basketball Select - KKS RedCity Żyr
  ardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236545/warsaw-basketball
- -select-kks-redcity-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/236545/warsaw-basketball-select-kks-redc
+ ity-zyrardow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236547@wozkosz
@@ -182,7 +198,11 @@ DTSTAMP:20270520T150000Z
 DTSTART:20270520T150000Z
 DTEND:20270520T163000Z
 SUMMARY:KKS RedCity Żyrardów - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236547/kks-redcity-zyrar
- dow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/236547/kks-redcity-zyrardow-akademia-mlodych-dzikow-wars
+ zawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 END:VCALENDAR

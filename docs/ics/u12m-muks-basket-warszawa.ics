@@ -145,8 +145,13 @@ DTSTAMP:20270320T110000Z
 DTSTART:20270320T110000Z
 DTEND:20270320T123000Z
 SUMMARY:MUKS Basket Warszawa - Warsaw Basketball Select
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236528/muks-basket-warsz
- awa-warsaw-basketball-select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236528/muks-basket-warszawa-
+ warsaw-basketball-select
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236533@wozkosz
@@ -154,8 +159,12 @@ DTSTAMP:20270404T080000Z
 DTSTART:20270404T080000Z
 DTEND:20270404T093000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236533/akademia-mlodych-
- dzikow-warszawa-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236533/akademia-mlodych-dzikow-warszawa-muks-bas
+ ket-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236539@wozkosz
@@ -163,8 +172,13 @@ DTSTAMP:20270417T100000Z
 DTSTART:20270417T100000Z
 DTEND:20270417T113000Z
 SUMMARY:Lajkers - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236539/lajkers-muks-bask
- et-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236539/lajkers-muks-basket-w
+ arszawa
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236542@wozkosz
@@ -172,8 +186,12 @@ DTSTAMP:20270508T073000Z
 DTSTART:20270508T073000Z
 DTEND:20270508T090000Z
 SUMMARY:Akademia Koszykówki Komorów - MUKS Basket Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236542/akademia-koszykow
- ki-komorow-muks-basket-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
+ kolna%2C+Al.+M.D%C4%85browskiej+12%2F20%2C+05-806+Komor%C3%B3w
+Szczegół
+ y: https://wozkosz.pl/mecz/236542/akademia-koszykowki-komorow-muks-basket
+ -warszawa
+LOCATION:Hala Szkolna\, Al. M.Dąbrowskiej 12/20\, 05-806 Komorów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236550@wozkosz
@@ -181,7 +199,12 @@ DTSTAMP:20270522T100000Z
 DTSTART:20270522T100000Z
 DTEND:20270522T113000Z
 SUMMARY:MUKS Basket Warszawa - MKS Pruszków
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236550/muks-basket-warsz
- awa-mks-pruszkow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/236550/muks-basket-warszawa-
+ mks-pruszkow
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 END:VCALENDAR

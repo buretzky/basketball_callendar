@@ -108,8 +108,13 @@ DTSTAMP:20270314T130000Z
 DTSTART:20270314T130000Z
 DTEND:20270314T143000Z
 SUMMARY:AK Legii Warszawa SJ - Akademia Koszykówki Warriors Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232447/ak-legii-warszawa
- -sj-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/232447/ak-legii-warszawa-sj-aka
+ demia-koszykowki-warriors-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232452@wozkosz
@@ -117,8 +122,12 @@ DTSTAMP:20270402T150000Z
 DTSTART:20270402T150000Z
 DTEND:20270402T163000Z
 SUMMARY:UKS 4 Łomża - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232452/uks-4-lomza-ak-le
- gii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
+ C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
+ Ca
+Szczegóły: https://wozkosz.pl/mecz/232452/uks-4-lomza-ak-legii-warsz
+ awa-sj
+LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232459@wozkosz
@@ -126,8 +135,12 @@ DTSTAMP:20270411T080000Z
 DTSTART:20270411T080000Z
 DTEND:20270411T093000Z
 SUMMARY:UKS LA BASKET/4 Ursus Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232459/uks-la-basket-4-u
- rsus-warszawa-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/232459/uks-la-basket-4-ursus-warszawa-ak-
+ legii-warszawa-sj
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232456@wozkosz
@@ -135,8 +148,13 @@ DTSTAMP:20270418T120000Z
 DTSTART:20270418T120000Z
 DTEND:20270418T133000Z
 SUMMARY:AK Legii Warszawa SJ - UKS Huragan Wołomin
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232456/ak-legii-warszawa
- -sj-uks-huragan-wolomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/232456/ak-legii-warszawa-sj-uks
+ -huragan-wolomin
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-232465@wozkosz
@@ -144,7 +162,12 @@ DTSTAMP:20270516T143000Z
 DTSTART:20270516T143000Z
 DTEND:20270516T160000Z
 SUMMARY:AK Legii Warszawa SJ - UKS MKK Siedlce
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/232465/ak-legii-warszawa
- -sj-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/232465/ak-legii-warszawa-sj-uks
+ -mkk-siedlce
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
 END:VEVENT
 END:VCALENDAR

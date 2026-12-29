@@ -132,8 +132,11 @@ DTSTAMP:20270314T150000Z
 DTSTART:20270314T150000Z
 DTEND:20270314T163000Z
 SUMMARY:AK KUSY Łomianki - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236164/ak-kusy-lomianki-
- akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/236164/ak-kusy-lomianki-akademia-mlodych-dzikow-warszawa
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236172@wozkosz
@@ -142,8 +145,12 @@ DTSTART:20270320T093000Z
 DTEND:20270320T110000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - Akademia Koszykówki Warrior
  s Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236172/akademia-mlodych-
- dzikow-warszawa-akademia-koszykowki-warriors-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236172/akademia-mlodych-dzikow-warszawa-akademia
+ -koszykowki-warriors-warszawa
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236173@wozkosz
@@ -152,8 +159,14 @@ DTSTART:20270411T080000Z
 DTEND:20270411T093000Z
 SUMMARY:Akademia Koszykówki Ożarów - Akademia Młodych Dzików Warszaw
  a
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236173/akademia-koszykow
- ki-ozarow-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/236173/akademia-koszykowki-ozarow-akademia-mlodych-dzikow-warsza
+ wa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236182@wozkosz
@@ -162,8 +175,12 @@ DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - Akademi
  a Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236182/akademia-sportu-t
- rojka-legionowo-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+sp
+ ortowa+SP3%2C+ul.+Broniewskiego+7%2C+05-120+Legionowo
+Szczegóły: https:
+ //wozkosz.pl/mecz/236182/akademia-sportu-trojka-legionowo-akademia-mlodyc
+ h-dzikow-warszawa
+LOCATION:Sala sportowa SP3\, ul. Broniewskiego 7\, 05-120 Legionowo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236184@wozkosz
@@ -171,8 +188,12 @@ DTSTAMP:20270508T083000Z
 DTSTART:20270508T083000Z
 DTEND:20270508T100000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - GKK GRODZISK MAZOWIECKI
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236184/akademia-mlodych-
- dzikow-warszawa-gkk-grodzisk-mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236184/akademia-mlodych-dzikow-warszawa-gkk-grod
+ zisk-mazowiecki
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236191@wozkosz
@@ -180,8 +201,13 @@ DTSTAMP:20270513T153000Z
 DTSTART:20270513T153000Z
 DTEND:20270513T170000Z
 SUMMARY:Klub Sportowy Greens Słupno - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236191/klub-sportowy-gre
- ens-slupno-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 191/klub-sportowy-greens-slupno-akademia-mlodych-dzikow-warszawa
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236195@wozkosz
@@ -189,7 +215,11 @@ DTSTAMP:20270522T083000Z
 DTSTART:20270522T083000Z
 DTEND:20270522T100000Z
 SUMMARY:Akademia Młodych Dzików Warszawa - SP 65 Warszawa Żoliborz
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236195/akademia-mlodych-
- dzikow-warszawa-sp-65-warszawa-zoliborz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/236195/akademia-mlodych-dzikow-warszawa-sp-65-wa
+ rszawa-zoliborz
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 END:VCALENDAR

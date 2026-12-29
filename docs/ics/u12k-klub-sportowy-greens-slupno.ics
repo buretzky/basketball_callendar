@@ -146,8 +146,13 @@ DTSTAMP:20270318T163000Z
 DTSTART:20270318T163000Z
 DTEND:20270318T180000Z
 SUMMARY:Klub Sportowy Greens Słupno - UKS MKK Siedlce
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236169/klub-sportowy-gre
- ens-slupno-uks-mkk-siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 169/klub-sportowy-greens-slupno-uks-mkk-siedlce
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236176@wozkosz
@@ -155,8 +160,11 @@ DTSTAMP:20270410T080000Z
 DTSTART:20270410T080000Z
 DTEND:20270410T093000Z
 SUMMARY:uks LA BASKET Warszawa - Klub Sportowy Greens Słupno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236176/uks-la-basket-war
- szawa-klub-sportowy-greens-slupno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236176/uks-la-basket-warszawa-klub-sportowy-greens-slupno
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236180@wozkosz
@@ -164,8 +172,13 @@ DTSTAMP:20270422T153000Z
 DTSTART:20270422T153000Z
 DTEND:20270422T170000Z
 SUMMARY:Klub Sportowy Greens Słupno - AK KUSY Łomianki
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236180/klub-sportowy-gre
- ens-slupno-ak-kusy-lomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 180/klub-sportowy-greens-slupno-ak-kusy-lomianki
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236185@wozkosz
@@ -174,8 +187,13 @@ DTSTART:20270508T143000Z
 DTEND:20270508T160000Z
 SUMMARY:Akademia Koszykówki Warriors Warszawa - Klub Sportowy Greens Sł
  upno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236185/akademia-koszykow
- ki-warriors-warszawa-klub-sportowy-greens-slupno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/236185/akademia-koszykowki-warriors-warszawa-kl
+ ub-sportowy-greens-slupno
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236191@wozkosz
@@ -183,8 +201,13 @@ DTSTAMP:20270513T153000Z
 DTSTART:20270513T153000Z
 DTEND:20270513T170000Z
 SUMMARY:Klub Sportowy Greens Słupno - Akademia Młodych Dzików Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236191/klub-sportowy-gre
- ens-slupno-akademia-mlodych-dzikow-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+im.+
+ abp.+Antoniego+Julina+Nowowiejskiego%2C+ul.+Ko%C5%9Bcielna+16%2C+09-472+S
+ %C5%82upno+ko%C5%82o+P%C5%82ocka
+Szczegóły: https://wozkosz.pl/mecz/236
+ 191/klub-sportowy-greens-slupno-akademia-mlodych-dzikow-warszawa
+LOCATION:SP im. abp. Antoniego Julina Nowowiejskiego\, ul. Kościelna 16\
+ , 09-472 Słupno koło Płocka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236194@wozkosz
@@ -193,7 +216,11 @@ DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:(godzina nieustalona) Akademia Sportu Trójka Legionowo - Klub Sp
  ortowy Greens Słupno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236194/akademia-sportu-t
- rojka-legionowo-klub-sportowy-greens-slupno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+sp
+ ortowa+SP3%2C+ul.+Broniewskiego+7%2C+05-120+Legionowo
+Szczegóły: https:
+ //wozkosz.pl/mecz/236194/akademia-sportu-trojka-legionowo-klub-sportowy-g
+ reens-slupno
+LOCATION:Sala sportowa SP3\, ul. Broniewskiego 7\, 05-120 Legionowo
 END:VEVENT
 END:VCALENDAR

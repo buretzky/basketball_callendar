@@ -184,7 +184,12 @@ DTSTAMP:20270321T123000Z
 DTSTART:20270321T123000Z
 DTEND:20270321T140000Z
 SUMMARY:MKS Pruszków - AZS UW-MBA Warszawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233220/mks-pruszkow-azs-
- uw-mba-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/233220/mks-pruszkow-azs-uw-mba-wa
+ rszawa
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
 END:VEVENT
 END:VCALENDAR

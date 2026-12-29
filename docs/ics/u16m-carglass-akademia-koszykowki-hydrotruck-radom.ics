@@ -187,8 +187,12 @@ DTSTART:20270404T110000Z
 DTEND:20270404T123000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - AK Legii Warszaw
  a SJ
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234972/carglass-akademia
- -koszykowki-hydrotruck-radom-ak-legii-warszawa-sj
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+ZSB%2C+ul.+Ko%C5%9Bciuszki+7%2C+26-600+Radom
+Szczegóły: https://
+ wozkosz.pl/mecz/234972/carglass-akademia-koszykowki-hydrotruck-radom-ak-l
+ egii-warszawa-sj
+LOCATION:Hala Sportowa ZSB\, ul. Kościuszki 7\, 26-600 Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234979@wozkosz
@@ -196,8 +200,11 @@ DTSTAMP:20270418T080000Z
 DTSTART:20270418T080000Z
 DTEND:20270418T093000Z
 SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234979/muks-piaseczno-ca
- rglass-akademia-koszykowki-hydrotruck-radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 234979/muks-piaseczno-carglass-akademia-koszykowki-hydrotruck-radom
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234983@wozkosz
@@ -206,7 +213,11 @@ DTSTART:20270425T110000Z
 DTEND:20270425T123000Z
 SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - KKS Polonia Wars
  zawa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234983/carglass-akademia
- -koszykowki-hydrotruck-radom-kks-polonia-warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+ZSB%2C+ul.+Ko%C5%9Bciuszki+7%2C+26-600+Radom
+Szczegóły: https://
+ wozkosz.pl/mecz/234983/carglass-akademia-koszykowki-hydrotruck-radom-kks-
+ polonia-warszawa
+LOCATION:Hala Sportowa ZSB\, ul. Kościuszki 7\, 26-600 Radom
 END:VEVENT
 END:VCALENDAR

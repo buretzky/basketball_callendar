@@ -91,7 +91,10 @@ DTSTAMP:20270320T230000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:(godzina nieustalona) Orły Basketu - Ks Trójka Żyrardów
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239116/orly-basketu-ks-t
- rojka-zyrardow
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/239116/orly-basketu-ks-trojka-zyrardow
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
 END:VEVENT
 END:VCALENDAR
