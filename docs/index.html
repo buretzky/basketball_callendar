@@ -1,0 +1,55 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mecze koszykówki w Twoim kalendarzu</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6f8;--ink:#132238;--card:#fff;--ball:#c8510f;--line:#c9d3dc}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101b2b;--ink:#eef3f8;--card:#1a2940;--ball:#ff8a42;--line:#34486a}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:1.25rem}
+h1{font:700 2.4rem/1.05 'Barlow Condensed',sans-serif;border-bottom:4px solid var(--ball);padding-bottom:.6rem}
+label{display:block;margin-top:1rem;font-weight:600}
+select,.btn{box-sizing:border-box;width:100%;font:inherit;padding:.7rem;margin-top:.3rem;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn{display:block;text-align:center;text-decoration:none;cursor:pointer;font-weight:600;border:2px solid var(--ball)}
+li{list-style:none;padding:.7rem 0;border-bottom:1px solid var(--line)}ul{padding:0}
+li b{display:block;color:var(--ball);font:700 1.25rem 'Barlow Condensed',sans-serif}a{color:inherit}
+[hidden]{display:none}
+</style></head><body><main>
+<h1>Mecze w Twoim kalendarzu</h1>
+<label>Klub<select id="c"></select></label>
+<label id="lw" hidden>Rocznik<select id="l"></select></label>
+<label id="tw" hidden>Drużyna<select id="t"></select></label>
+<section id="out" hidden>
+<a class="btn" id="apple">Dodaj do kalendarza (iPhone)</a>
+<a class="btn" id="google" target="_blank" rel="noopener">Dodaj do Kalendarza Google</a>
+<button class="btn" id="copy">Kopiuj link do kalendarza</button>
+<h2>Najbliższe mecze</h2><ul id="m"></ul></section>
+<p id="msg">Wczytuję drużyny…</p>
+<p>Narzędzie nieoficjalne. Wiążący jest terminarz na <a href="https://wozkosz.pl">wozkosz.pl</a>. Subskrybowany kalendarz może odświeżać się z opóźnieniem.</p>
+</main><script>
+const $=i=>document.getElementById(i);let T=[];
+const uniq=a=>[...new Set(a)].sort((x,y)=>x.localeCompare(y,'pl',{numeric:true}));
+function fill(s,items){s.replaceChildren(new Option('Wybierz…',''),...items.map(([v,n])=>new Option(n,v)))}
+const inClub=()=>T.filter(t=>t.club===$('c').value);
+const inLeague=()=>inClub().filter(t=>t.league===$('l').value);
+$('c').onchange=()=>{fill($('l'),uniq(inClub().map(t=>t.league)).map(x=>[x,x]));$('lw').hidden=!$('c').value;$('tw').hidden=$('out').hidden=true};
+$('l').onchange=()=>{const a=inLeague();fill($('t'),a.map(t=>[t.id,t.team+' ('+t.name+')']));$('tw').hidden=a.length<2;a.length===1?show(a[0]):$('out').hidden=true};
+$('t').onchange=()=>{const t=T.find(t=>t.id===$('t').value);t?show(t):$('out').hidden=true};
+function show(t){
+ history.replaceState(null,'','#'+t.id);
+ const url=new URL('ics/'+t.id+'.ics',location.href.split('#')[0]).href, web=url.replace(/^https?:/,'webcal:');
+ $('apple').href=web;$('google').href='https://calendar.google.com/calendar/render?cid='+encodeURIComponent(web);
+ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('copy').textContent='Skopiowano link'}catch{prompt('Skopiuj link',url)}};
+ $('copy').textContent='Kopiuj link do kalendarza';
+ const today=new Date().toLocaleDateString('sv-SE'), next=t.matches.filter(m=>m.date>=today);
+ $('m').replaceChildren(...next.map(m=>{const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('a');
+  b.textContent=m.date.split('-').reverse().join('.')+', '+(m.time==='00:00'?'godzina nieustalona':m.time);
+  a.href=m.url;a.textContent=m.home+' – '+m.away;li.append(b,a);return li}));
+ if(!next.length)$('m').textContent='Brak zaplanowanych meczów.';
+ $('out').hidden=false}
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{T=d.teams;$('msg').hidden=true;
+ fill($('c'),uniq(T.map(t=>t.club)).map(x=>[x,x]));
+ const t=T.find(t=>t.id===location.hash.slice(1));
+ if(t){$('c').value=t.club;$('c').onchange();$('l').value=t.league;$('l').onchange();if(!$('tw').hidden){$('t').value=t.id;show(t)}}
+}).catch(()=>$('msg').textContent='Nie udało się wczytać terminarzy. Odśwież stronę za chwilę.');
+</script></body></html>
