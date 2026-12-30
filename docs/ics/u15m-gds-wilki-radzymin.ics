@@ -44,10 +44,10 @@ UID:mecz-234181@wozkosz
 DTSTAMP:20261108T124500Z
 DTSTART:20261108T124500Z
 DTEND:20261108T141500Z
-SUMMARY:GDS Wilki Radzymin - CarGlass Akademia Koszykówki HydroTruck Rad
- om
+SUMMARY:GDS Wilki Radzymin - CarGlass Akademia Koszykówki HydroTruck II 
+ Radom
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234181/gds-wilki-radzymi
- n-carglass-akademia-koszykowki-hydrotruck-radom
+ n-carglass-akademia-koszykowki-hydrotruck-ii-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234186@wozkosz
@@ -90,9 +90,9 @@ UID:mecz-234196@wozkosz
 DTSTAMP:20261220T133000Z
 DTSTART:20261220T133000Z
 DTEND:20261220T150000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - GDS Wilki Radzym
- in
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - GDS Wilki Rad
+ zymin
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234196/carglass-akademia
- -koszykowki-hydrotruck-radom-gds-wilki-radzymin
+ -koszykowki-hydrotruck-ii-radom-gds-wilki-radzymin
 END:VEVENT
 END:VCALENDAR

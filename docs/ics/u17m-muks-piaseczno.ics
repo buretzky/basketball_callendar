@@ -102,4 +102,105 @@ SUMMARY:MUKS Piaseczno - Wawerriors Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233070/muks-piaseczno-wa
  werriors-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241125@wozkosz
+DTSTAMP:20270109T110000Z
+DTSTART:20270109T110000Z
+DTEND:20270109T123000Z
+SUMMARY:Wisła Płock Basketball - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241125/wisla-plock-basketb
+ all-muks-piaseczno
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241128@wozkosz
+DTSTAMP:20270123T140000Z
+DTSTART:20270123T140000Z
+DTEND:20270123T153000Z
+SUMMARY:MUKS Piaseczno - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241128/muks-piaseczno-uks-bialoleka-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241131@wozkosz
+DTSTAMP:20270221T120000Z
+DTSTART:20270221T120000Z
+DTEND:20270221T133000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241131/kks-redcity-zyrardow-muks-piaseczno
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241134@wozkosz
+DTSTAMP:20270227T140000Z
+DTSTART:20270227T140000Z
+DTEND:20270227T153000Z
+SUMMARY:MUKS Piaseczno - Warsaw Basketball Elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241134/muks-piaseczno-warsaw-basketball-elite
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241137@wozkosz
+DTSTAMP:20270313T140000Z
+DTSTART:20270313T140000Z
+DTEND:20270313T153000Z
+SUMMARY:MUKS Piaseczno - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241137/muks-piaseczno-wisla-plock-basketball
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241140@wozkosz
+DTSTAMP:20270321T132500Z
+DTSTART:20270321T132500Z
+DTEND:20270321T145500Z
+SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241140/uks-bialoleka-warszawa
+ -muks-piaseczno
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241143@wozkosz
+DTSTAMP:20270410T130000Z
+DTSTART:20270410T130000Z
+DTEND:20270410T143000Z
+SUMMARY:MUKS Piaseczno - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241143/muks-piaseczno-kks-redcity-zyrardow
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241146@wozkosz
+DTSTAMP:20270424T220000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241146/warsaw-basketball-elite-muks-pias
+ eczno
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
 END:VCALENDAR

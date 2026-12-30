@@ -75,4 +75,109 @@ SUMMARY:Wisła Płock Basketball - Warsaw Basketball Elite
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233130/wisla-plock-baske
  tball-warsaw-basketball-elite
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241125@wozkosz
+DTSTAMP:20270109T110000Z
+DTSTART:20270109T110000Z
+DTEND:20270109T123000Z
+SUMMARY:Wisła Płock Basketball - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241125/wisla-plock-basketb
+ all-muks-piaseczno
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241130@wozkosz
+DTSTAMP:20270123T110000Z
+DTSTART:20270123T110000Z
+DTEND:20270123T123000Z
+SUMMARY:Wisła Płock Basketball - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241130/wisla-plock-basketb
+ all-kks-redcity-zyrardow
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241132@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:SKS Basket Siedlce - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/241132/sks-basket-siedlce-wisla-plock-basketball
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241135@wozkosz
+DTSTAMP:20270227T110000Z
+DTSTART:20270227T110000Z
+DTEND:20270227T123000Z
+SUMMARY:Wisła Płock Basketball - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241135/wisla-plock-basketb
+ all-uks-bialoleka-warszawa
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241137@wozkosz
+DTSTAMP:20270313T140000Z
+DTSTART:20270313T140000Z
+DTEND:20270313T153000Z
+SUMMARY:MUKS Piaseczno - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241137/muks-piaseczno-wisla-plock-basketball
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241142@wozkosz
+DTSTAMP:20270321T120000Z
+DTSTART:20270321T120000Z
+DTEND:20270321T133000Z
+SUMMARY:KKS RedCity Żyrardów - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241142/kks-redcity-zyrardow-wisla-plock-basketball
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241144@wozkosz
+DTSTAMP:20270410T100000Z
+DTSTART:20270410T100000Z
+DTEND:20270410T113000Z
+SUMMARY:Wisła Płock Basketball - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241144/wisla-plock-basketb
+ all-sks-basket-siedlce
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241147@wozkosz
+DTSTAMP:20270425T122500Z
+DTSTART:20270425T122500Z
+DTEND:20270425T135500Z
+SUMMARY:UKS Białołęka Warszawa - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241147/uks-bialoleka-warszawa
+ -wisla-plock-basketball
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
 END:VCALENDAR

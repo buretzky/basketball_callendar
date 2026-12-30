@@ -75,4 +75,129 @@ SUMMARY:AK Legii Warszawa SJ - Wawerians Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233562/ak-legii-warszawa
  -sj-wawerians-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241084@wozkosz
+DTSTAMP:20270108T153000Z
+DTSTART:20270108T153000Z
+DTEND:20270108T170000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241084/gkk-grodzisk-mazowiecki-wawerians-w
+ arszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241087@wozkosz
+DTSTAMP:20270116T100000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T113000Z
+SUMMARY:Wawerians Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241087/wawerians-warszawa-uks-la-basket-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241091@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241091/uks-mkk-siedlce-wawerians-warszawa
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241099@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241099/wawerians-warszawa-ak-kusy-lomianki
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241102@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - UKS Huragan II Wołomi
+ n
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241102/wawerians-warszawa-uks-huragan-ii-wolomin
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241105@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - GKK GRODZISK MAZOWIECK
+ I
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241105/wawerians-warszawa-gkk-grodzisk-mazowiecki
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241108@wozkosz
+DTSTAMP:20270320T110000Z
+DTSTART:20270320T110000Z
+DTEND:20270320T123000Z
+SUMMARY:uks LA BASKET Warszawa - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241108/uks-la-basket-warszawa-wawerians-w
+ arszawa
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241112@wozkosz
+DTSTAMP:20270402T220000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241112/wawerians-warszawa-uks-mkk-siedlce
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241120@wozkosz
+DTSTAMP:20270425T140000Z
+DTSTART:20270425T140000Z
+DTEND:20270425T153000Z
+SUMMARY:AK Kusy Łomianki - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241120/ak-kusy-lomianki-wawerians-warszawa
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241123@wozkosz
+DTSTAMP:20270508T103000Z
+DTSTART:20270508T103000Z
+DTEND:20270508T120000Z
+SUMMARY:UKS Huragan II Wołomin - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241123/uks-huragan-ii-wolomin-wawerians-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
 END:VCALENDAR

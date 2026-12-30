@@ -75,4 +75,78 @@ SUMMARY:MUKS Piaseczno - Wawerians Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233342/muks-piaseczno-wa
  werians-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241071@wozkosz
+DTSTAMP:20270110T100000Z
+DTSTART:20270110T100000Z
+DTEND:20270110T113000Z
+SUMMARY:Wawerians Warszawa - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241071/wawerians-warszawa-sks-basket-siedlce
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241073@wozkosz
+DTSTAMP:20270117T100000Z
+DTSTART:20270117T100000Z
+DTEND:20270117T113000Z
+SUMMARY:Wawerians Warszawa - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241073/wawerians-warszawa-mks-pruszkow
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241075@wozkosz
+DTSTAMP:20270124T100000Z
+DTSTART:20270124T100000Z
+DTEND:20270124T113000Z
+SUMMARY:Wawerians Warszawa - UKS Huragan Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241075/wawerians-warszawa-uks-huragan-wolomin
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241077@wozkosz
+DTSTAMP:20270220T100000Z
+DTSTART:20270220T100000Z
+DTEND:20270220T113000Z
+SUMMARY:SKS Basket Siedlce - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241077/sks-basket-siedlce-wawerians-warszawa
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241079@wozkosz
+DTSTAMP:20270228T113000Z
+DTSTART:20270228T113000Z
+DTEND:20270228T130000Z
+SUMMARY:MKS Pruszków - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241079/mks-pruszkow-wawerians-wars
+ zawa
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241081@wozkosz
+DTSTAMP:20270307T090000Z
+DTSTART:20270307T090000Z
+DTEND:20270307T103000Z
+SUMMARY:UKS Huragan Wołomin - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241081/uks-huragan-wolomin-wawerians-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
 END:VCALENDAR

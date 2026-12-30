@@ -93,4 +93,52 @@ SUMMARY:UKS Huragan Wołomin - MPKK Sokołów S.A. Sokołów Podlaski
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233501/uks-huragan-wolom
  in-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241072@wozkosz
+DTSTAMP:20270109T230000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:(godzina nieustalona) Orły Basketu - UKS Huragan Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241072/orly-basketu-uks-huragan-wolomin
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241075@wozkosz
+DTSTAMP:20270124T100000Z
+DTSTART:20270124T100000Z
+DTEND:20270124T113000Z
+SUMMARY:Wawerians Warszawa - UKS Huragan Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241075/wawerians-warszawa-uks-huragan-wolomin
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241078@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:UKS Huragan Wołomin - Orły Basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241078/uks-huragan-wolomin-orly-basketu
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241081@wozkosz
+DTSTAMP:20270307T090000Z
+DTSTART:20270307T090000Z
+DTEND:20270307T103000Z
+SUMMARY:UKS Huragan Wołomin - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241081/uks-huragan-wolomin-wawerians-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
 END:VCALENDAR

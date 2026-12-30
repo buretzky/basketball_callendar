@@ -93,4 +93,52 @@ SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - SKS Basket Siedlce
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233505/mpkk-sokolow-s-a-
  sokolow-podlaski-sks-basket-siedlce
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241071@wozkosz
+DTSTAMP:20270110T100000Z
+DTSTART:20270110T100000Z
+DTEND:20270110T113000Z
+SUMMARY:Wawerians Warszawa - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241071/wawerians-warszawa-sks-basket-siedlce
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241074@wozkosz
+DTSTAMP:20270116T100000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T113000Z
+SUMMARY:SKS Basket Siedlce - Orły Basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241074/sks-basket-siedlce-orly-basketu
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241077@wozkosz
+DTSTAMP:20270220T100000Z
+DTSTART:20270220T100000Z
+DTEND:20270220T113000Z
+SUMMARY:SKS Basket Siedlce - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241077/sks-basket-siedlce-wawerians-warszawa
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241080@wozkosz
+DTSTAMP:20270227T230000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:(godzina nieustalona) Orły Basketu - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241080/orly-basketu-sks-basket-siedlce
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
+END:VEVENT
 END:VCALENDAR

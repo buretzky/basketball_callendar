@@ -93,4 +93,55 @@ SUMMARY:UKS Huragan Wołomin - MKS Pruszków
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233494/uks-huragan-wolom
  in-mks-pruszkow
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241073@wozkosz
+DTSTAMP:20270117T100000Z
+DTSTART:20270117T100000Z
+DTEND:20270117T113000Z
+SUMMARY:Wawerians Warszawa - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241073/wawerians-warszawa-mks-pruszkow
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241076@wozkosz
+DTSTAMP:20270123T230000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:(godzina nieustalona) Orły Basketu - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+2
+ 04+-+Hala+Sportowa%2C+ul.+Bajkowa+17%2F21%2C+04-855+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241076/orly-basketu-mks-pruszkow
+LOCATION:SP nr 204 - Hala Sportowa\, ul. Bajkowa 17/21\, 04-855 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241079@wozkosz
+DTSTAMP:20270228T113000Z
+DTSTART:20270228T113000Z
+DTEND:20270228T130000Z
+SUMMARY:MKS Pruszków - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241079/mks-pruszkow-wawerians-wars
+ zawa
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241082@wozkosz
+DTSTAMP:20270307T113000Z
+DTSTART:20270307T113000Z
+DTEND:20270307T130000Z
+SUMMARY:MKS Pruszków - Orły Basketu
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241082/mks-pruszkow-orly-basketu
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
 END:VCALENDAR

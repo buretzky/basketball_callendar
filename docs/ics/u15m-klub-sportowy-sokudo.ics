@@ -35,10 +35,10 @@ UID:mecz-234178@wozkosz
 DTSTAMP:20261025T120000Z
 DTSTART:20261025T120000Z
 DTEND:20261025T133000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Klub Sportowy SO
- KUDO
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Klub Sportowy
+  SOKUDO
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234178/carglass-akademia
- -koszykowki-hydrotruck-radom-klub-sportowy-sokudo
+ -koszykowki-hydrotruck-ii-radom-klub-sportowy-sokudo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234183@wozkosz
@@ -81,10 +81,10 @@ UID:mecz-234193@wozkosz
 DTSTAMP:20261211T180000Z
 DTSTART:20261211T180000Z
 DTEND:20261211T193000Z
-SUMMARY:Klub Sportowy SOKUDO - CarGlass Akademia Koszykówki HydroTruck R
- adom
+SUMMARY:Klub Sportowy SOKUDO - CarGlass Akademia Koszykówki HydroTruck I
+ I Radom
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234193/klub-sportowy-sok
- udo-carglass-akademia-koszykowki-hydrotruck-radom
+ udo-carglass-akademia-koszykowki-hydrotruck-ii-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234198@wozkosz

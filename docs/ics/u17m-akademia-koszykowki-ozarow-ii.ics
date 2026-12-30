@@ -75,4 +75,119 @@ SUMMARY:Akademia Koszykówki Ożarów II - WKS MOSiR Sochaczew
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233133/akademia-koszykow
  ki-ozarow-ii-wks-mosir-sochaczew
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241150@wozkosz
+DTSTAMP:20270109T140000Z
+DTSTART:20270109T140000Z
+DTEND:20270109T153000Z
+SUMMARY:SPEED sport Basketball Academy - Akademia Koszykówki Ożarów II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241150/speed-sport-basketball-academy-akademia-koszykowki-ozaro
+ w-ii
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241153@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:Akademia Koszykówki Ożarów II - Wawerriors Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241153/akademia-koszykowki-ozarow-ii-wawerriors-warszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241157@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) KKS Polonia II Warszawa - Akademia Koszykó
+ wki Ożarów II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241157/kks-polonia-ii-warszawa-akademia-koszyk
+ owki-ozarow-ii
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241158@wozkosz
+DTSTAMP:20270227T230000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa Orange -
+  Akademia Koszykówki Ożarów II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+AO
+ N%2C+Frontowa+2%2C+00-910+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/2
+ 41158/akademia-mlodych-dzikow-warszawa-orange-akademia-koszykowki-ozarow-
+ ii
+LOCATION:Hala AON\, Frontowa 2\, 00-910 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241162@wozkosz
+DTSTAMP:20270313T113000Z
+DTSTART:20270313T113000Z
+DTEND:20270313T130000Z
+SUMMARY:Akademia Koszykówki Ożarów II - SPEED sport Basketball Academy
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241162/akademia-koszykowki-ozarow-ii-speed-sport-basketball-acad
+ emy
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241165@wozkosz
+DTSTAMP:20270320T230000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa - Akademia Koszykówki 
+ Ożarów II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241165/wawerriors-warszawa-akademia-koszykowki-ozarow-
+ ii
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241169@wozkosz
+DTSTAMP:20270410T103000Z
+DTSTART:20270410T103000Z
+DTEND:20270410T120000Z
+SUMMARY:Akademia Koszykówki Ożarów II - KKS Polonia II Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241169/akademia-koszykowki-ozarow-ii-kks-polonia-ii-warszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241170@wozkosz
+DTSTAMP:20270424T103000Z
+DTSTART:20270424T103000Z
+DTEND:20270424T120000Z
+SUMMARY:Akademia Koszykówki Ożarów II - Akademia Młodych Dzików Wars
+ zawa Orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241170/akademia-koszykowki-ozarow-ii-akademia-mlodych-dzikow-war
+ szawa-orange
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
 END:VCALENDAR

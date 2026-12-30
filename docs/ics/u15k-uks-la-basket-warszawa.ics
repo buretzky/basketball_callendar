@@ -75,4 +75,131 @@ SUMMARY:uks LA BASKET Warszawa - MPKK Sokołów S.A. Sokołów Podlaski
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233534/uks-la-basket-war
  szawa-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241085@wozkosz
+DTSTAMP:20270109T110000Z
+DTSTART:20270109T110000Z
+DTEND:20270109T123000Z
+SUMMARY:uks LA BASKET Warszawa - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241085/uks-la-basket-warszawa-uks-mkk-sie
+ dlce
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241087@wozkosz
+DTSTAMP:20270116T100000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T113000Z
+SUMMARY:Wawerians Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241087/wawerians-warszawa-uks-la-basket-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241094@wozkosz
+DTSTAMP:20270220T090000Z
+DTSTART:20270220T090000Z
+DTEND:20270220T103000Z
+SUMMARY:AK Legii Warszawa SJ - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/241094/ak-legii-warszawa-sj-uks
+ -la-basket-warszawa
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241097@wozkosz
+DTSTAMP:20270227T110000Z
+DTSTART:20270227T110000Z
+DTEND:20270227T123000Z
+SUMMARY:uks LA BASKET Warszawa - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241097/uks-la-basket-warszawa-uks-huragan
+ -ii-wolomin
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241100@wozkosz
+DTSTAMP:20270306T110000Z
+DTSTART:20270306T110000Z
+DTEND:20270306T123000Z
+SUMMARY:uks LA BASKET Warszawa - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241100/uks-la-basket-warszawa-ks-trojka-z
+ yrardow
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241106@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241106/uks-mkk-siedlce-uks-la-basket-warszawa
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241108@wozkosz
+DTSTAMP:20270320T110000Z
+DTSTART:20270320T110000Z
+DTEND:20270320T123000Z
+SUMMARY:uks LA BASKET Warszawa - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241108/uks-la-basket-warszawa-wawerians-w
+ arszawa
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241115@wozkosz
+DTSTAMP:20270417T100000Z
+DTSTART:20270417T100000Z
+DTEND:20270417T113000Z
+SUMMARY:uks LA BASKET Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241115/uks-la-basket-warszawa-ak-legii-wa
+ rszawa-sj
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241118@wozkosz
+DTSTAMP:20270424T103000Z
+DTSTART:20270424T103000Z
+DTEND:20270424T120000Z
+SUMMARY:UKS Huragan II Wołomin - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241118/uks-huragan-ii-wolomin-uks-la-basket-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241121@wozkosz
+DTSTAMP:20270508T083000Z
+DTSTART:20270508T083000Z
+DTEND:20270508T100000Z
+SUMMARY:KS Trójka Żyrardów - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241121/ks-trojka-zyrardow-uks-la-basket-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
 END:VCALENDAR

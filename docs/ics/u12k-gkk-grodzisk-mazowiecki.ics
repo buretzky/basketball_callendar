@@ -59,9 +59,9 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236136/akademia-koszykow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236139@wozkosz
-DTSTAMP:20270113T153000Z
-DTSTART:20270113T153000Z
-DTEND:20270113T170000Z
+DTSTAMP:20270113T170000Z
+DTSTART:20270113T170000Z
+DTEND:20270113T183000Z
 SUMMARY:GKK GRODZISK MAZOWIECKI - Akademia Młodych Dzików Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
  ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki

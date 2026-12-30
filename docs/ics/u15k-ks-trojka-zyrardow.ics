@@ -75,4 +75,127 @@ SUMMARY:Wawerians Warszawa - KS Trójka Żyrardów
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233564/wawerians-warszaw
  a-ks-trojka-zyrardow
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241086@wozkosz
+DTSTAMP:20270116T093000Z
+DTSTART:20270116T093000Z
+DTEND:20270116T110000Z
+SUMMARY:KS Trójka Żyrardów - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241086/ks-trojka-zyrardow-uks-mkk-siedlce
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241089@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:UKS Huragan II Wołomin - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241089/uks-huragan-ii-wolomin-ks-trojka-zyrardow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241092@wozkosz
+DTSTAMP:20270130T093000Z
+DTSTART:20270130T093000Z
+DTEND:20270130T110000Z
+SUMMARY:KS Trójka Żyrardów - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241092/ks-trojka-zyrardow-ak-kusy-lomianki
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241096@wozkosz
+DTSTAMP:20270226T153000Z
+DTSTART:20270226T153000Z
+DTEND:20270226T170000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241096/gkk-grodzisk-mazowiecki-ks-trojka-z
+ yrardow
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241100@wozkosz
+DTSTAMP:20270306T110000Z
+DTSTART:20270306T110000Z
+DTEND:20270306T123000Z
+SUMMARY:uks LA BASKET Warszawa - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241100/uks-la-basket-warszawa-ks-trojka-z
+ yrardow
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241107@wozkosz
+DTSTAMP:20270319T230000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241107/uks-mkk-siedlce-ks-trojka-zyrardow
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241110@wozkosz
+DTSTAMP:20270403T083000Z
+DTSTART:20270403T083000Z
+DTEND:20270403T100000Z
+SUMMARY:KS Trójka Żyrardów - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241110/ks-trojka-zyrardow-uks-huragan-ii-wolomin
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241113@wozkosz
+DTSTAMP:20270411T140000Z
+DTSTART:20270411T140000Z
+DTEND:20270411T153000Z
+SUMMARY:AK Kusy Łomianki - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241113/ak-kusy-lomianki-ks-trojka-zyrardow
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241117@wozkosz
+DTSTAMP:20270424T083000Z
+DTSTART:20270424T083000Z
+DTEND:20270424T100000Z
+SUMMARY:KS Trójka Żyrardów - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241117/ks-trojka-zyrardow-gkk-grodzisk-mazowiecki
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241121@wozkosz
+DTSTAMP:20270508T083000Z
+DTSTART:20270508T083000Z
+DTEND:20270508T100000Z
+SUMMARY:KS Trójka Żyrardów - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241121/ks-trojka-zyrardow-uks-la-basket-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
 END:VCALENDAR

@@ -75,4 +75,112 @@ SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Wawerriors Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233072/mks-swit-nowy-dwo
  r-mazowiecki-wawerriors-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241151@wozkosz
+DTSTAMP:20270109T230000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa - KKS Polonia II Warsza
+ wa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241151/wawerriors-warszawa-kks-polonia-ii-warszawa
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241153@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:Akademia Koszykówki Ożarów II - Wawerriors Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241153/akademia-koszykowki-ozarow-ii-wawerriors-warszawa
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241156@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa - GDS Wilki Radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241156/wawerriors-warszawa-gds-wilki-radzymin
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241160@wozkosz
+DTSTAMP:20270227T140000Z
+DTSTART:20270227T140000Z
+DTEND:20270227T153000Z
+SUMMARY:SPEED sport Basketball Academy - Wawerriors Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241160/speed-sport-basketball-academy-wawerriors-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241163@wozkosz
+DTSTAMP:20270313T230000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:(godzina nieustalona) KKS Polonia II Warszawa - Wawerriors Warsza
+ wa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241163/kks-polonia-ii-warszawa-wawerriors-wars
+ zawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241165@wozkosz
+DTSTAMP:20270320T230000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa - Akademia Koszykówki 
+ Ożarów II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241165/wawerriors-warszawa-akademia-koszykowki-ozarow-
+ ii
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241168@wozkosz
+DTSTAMP:20270411T123000Z
+DTSTART:20270411T123000Z
+DTEND:20270411T140000Z
+SUMMARY:GDS Wilki Radzymin - Wawerriors Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+ROKiS%2C+al.+Jana+Paw%C5%82a+II+20%2C+05-250+Radzymin
+Szczeg
+ óły: https://wozkosz.pl/mecz/241168/gds-wilki-radzymin-wawerriors-warsz
+ awa
+LOCATION:Hala Sportowa przy ROKiS\, al. Jana Pawła II 20\, 05-250 Radzym
+ in
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241172@wozkosz
+DTSTAMP:20270424T220000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa - SPEED sport Basketbal
+ l Academy
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241172/wawerriors-warszawa-speed-sport-basketball-acad
+ emy
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
 END:VCALENDAR

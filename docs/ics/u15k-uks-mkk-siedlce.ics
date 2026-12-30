@@ -57,4 +57,153 @@ SUMMARY:UKS MKK Siedlce - Warsaw Basketball Elite
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233594/uks-mkk-siedlce-w
  arsaw-basketball-elite
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241085@wozkosz
+DTSTAMP:20270109T110000Z
+DTSTART:20270109T110000Z
+DTEND:20270109T123000Z
+SUMMARY:uks LA BASKET Warszawa - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241085/uks-la-basket-warszawa-uks-mkk-sie
+ dlce
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241086@wozkosz
+DTSTAMP:20270116T093000Z
+DTSTART:20270116T093000Z
+DTEND:20270116T110000Z
+SUMMARY:KS Trójka Żyrardów - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241086/ks-trojka-zyrardow-uks-mkk-siedlce
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241091@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241091/uks-mkk-siedlce-wawerians-warszawa
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241093@wozkosz
+DTSTAMP:20270221T150000Z
+DTSTART:20270221T150000Z
+DTEND:20270221T163000Z
+SUMMARY:AK Kusy Łomianki - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241093/ak-kusy-lomianki-uks-mkk-siedlce
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241098@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - AK Legii Warszawa SJ
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241098/uks-mkk-siedlce-ak-legii-warszawa-sj
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241101@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241101/uks-mkk-siedlce-gkk-grodzisk-mazowiecki
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241106@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241106/uks-mkk-siedlce-uks-la-basket-warszawa
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241107@wozkosz
+DTSTAMP:20270319T230000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241107/uks-mkk-siedlce-ks-trojka-zyrardow
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241112@wozkosz
+DTSTAMP:20270402T220000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241112/wawerians-warszawa-uks-mkk-siedlce
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241114@wozkosz
+DTSTAMP:20270416T220000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241114/uks-mkk-siedlce-ak-kusy-lomianki
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241119@wozkosz
+DTSTAMP:20270424T080000Z
+DTSTART:20270424T080000Z
+DTEND:20270424T093000Z
+SUMMARY:AK Legii Warszawa SJ - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/241119/ak-legii-warszawa-sj-uks
+ -mkk-siedlce
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241122@wozkosz
+DTSTAMP:20270508T143000Z
+DTSTART:20270508T143000Z
+DTEND:20270508T160000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241122/gkk-grodzisk-mazowiecki-uks-mkk-sie
+ dlce
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
 END:VCALENDAR

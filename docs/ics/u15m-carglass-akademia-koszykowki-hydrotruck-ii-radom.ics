@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kalendarz-koszykowki//PL
+X-WR-CALNAME:CarGlass Akademia Koszykówki HydroTruck II Radom U15M
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:mecz-234172@wozkosz
+DTSTAMP:20261004T110000Z
+DTSTART:20261004T110000Z
+DTEND:20261004T123000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Sport Grupa K
+ S Probasket Mińsk Mazowiecki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234172/carglass-akademia
+ -koszykowki-hydrotruck-ii-radom-sport-grupa-ks-probasket-minsk-mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234169@wozkosz
+DTSTAMP:20261005T160000Z
+DTSTART:20261005T160000Z
+DTEND:20261005T173000Z
+SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck II Rado
+ m
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234169/muks-piaseczno-ca
+ rglass-akademia-koszykowki-hydrotruck-ii-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234175@wozkosz
+DTSTAMP:20261018T153000Z
+DTSTART:20261018T153000Z
+DTEND:20261018T170000Z
+SUMMARY:AZS UW-MBA Warszawa - CarGlass Akademia Koszykówki HydroTruck II
+  Radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234175/azs-uw-mba-warsza
+ wa-carglass-akademia-koszykowki-hydrotruck-ii-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234178@wozkosz
+DTSTAMP:20261025T120000Z
+DTSTART:20261025T120000Z
+DTEND:20261025T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Klub Sportowy
+  SOKUDO
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234178/carglass-akademia
+ -koszykowki-hydrotruck-ii-radom-klub-sportowy-sokudo
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234181@wozkosz
+DTSTAMP:20261108T124500Z
+DTSTART:20261108T124500Z
+DTEND:20261108T141500Z
+SUMMARY:GDS Wilki Radzymin - CarGlass Akademia Koszykówki HydroTruck II 
+ Radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234181/gds-wilki-radzymi
+ n-carglass-akademia-koszykowki-hydrotruck-ii-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234184@wozkosz
+DTSTAMP:20261115T163000Z
+DTSTART:20261115T163000Z
+DTEND:20261115T180000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - MUKS Piaseczn
+ o
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234184/carglass-akademia
+ -koszykowki-hydrotruck-ii-radom-muks-piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234187@wozkosz
+DTSTAMP:20261121T160000Z
+DTSTART:20261121T160000Z
+DTEND:20261121T173000Z
+SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - CarGlass Akademia Ko
+ szykówki HydroTruck II Radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234187/sport-grupa-ks-pr
+ obasket-minsk-mazowiecki-carglass-akademia-koszykowki-hydrotruck-ii-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234190@wozkosz
+DTSTAMP:20261206T083000Z
+DTSTART:20261206T083000Z
+DTEND:20261206T100000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - AZS UW-MBA Wa
+ rszawa
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234190/carglass-akademia
+ -koszykowki-hydrotruck-ii-radom-azs-uw-mba-warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234193@wozkosz
+DTSTAMP:20261211T180000Z
+DTSTART:20261211T180000Z
+DTEND:20261211T193000Z
+SUMMARY:Klub Sportowy SOKUDO - CarGlass Akademia Koszykówki HydroTruck I
+ I Radom
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234193/klub-sportowy-sok
+ udo-carglass-akademia-koszykowki-hydrotruck-ii-radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-234196@wozkosz
+DTSTAMP:20261220T133000Z
+DTSTART:20261220T133000Z
+DTEND:20261220T150000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - GDS Wilki Rad
+ zymin
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234196/carglass-akademia
+ -koszykowki-hydrotruck-ii-radom-gds-wilki-radzymin
+END:VEVENT
+END:VCALENDAR

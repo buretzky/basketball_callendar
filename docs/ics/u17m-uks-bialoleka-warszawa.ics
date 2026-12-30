@@ -102,4 +102,109 @@ SUMMARY:UKS Białołęka Warszawa - KKS RedCity Żyrardów
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233096/uks-bialoleka-war
  szawa-kks-redcity-zyrardow
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241127@wozkosz
+DTSTAMP:20270110T090000Z
+DTSTART:20270110T090000Z
+DTEND:20270110T103000Z
+SUMMARY:SKS Basket Siedlce - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/241127/sks-basket-siedlce-uks-bialoleka-warszawa
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241128@wozkosz
+DTSTAMP:20270123T140000Z
+DTSTART:20270123T140000Z
+DTEND:20270123T153000Z
+SUMMARY:MUKS Piaseczno - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241128/muks-piaseczno-uks-bialoleka-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241133@wozkosz
+DTSTAMP:20270221T132500Z
+DTSTART:20270221T132500Z
+DTEND:20270221T145500Z
+SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241133/uks-bialoleka-warszawa
+ -warsaw-basketball-elite
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241135@wozkosz
+DTSTAMP:20270227T110000Z
+DTSTART:20270227T110000Z
+DTEND:20270227T123000Z
+SUMMARY:Wisła Płock Basketball - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241135/wisla-plock-basketb
+ all-uks-bialoleka-warszawa
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241139@wozkosz
+DTSTAMP:20270314T132500Z
+DTSTART:20270314T132500Z
+DTEND:20270314T145500Z
+SUMMARY:UKS Białołęka Warszawa - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241139/uks-bialoleka-warszawa
+ -sks-basket-siedlce
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241140@wozkosz
+DTSTAMP:20270321T132500Z
+DTSTART:20270321T132500Z
+DTEND:20270321T145500Z
+SUMMARY:UKS Białołęka Warszawa - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241140/uks-bialoleka-warszawa
+ -muks-piaseczno
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241145@wozkosz
+DTSTAMP:20270410T220000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - UKS Białołęka 
+ Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241145/warsaw-basketball-elite-uks-bialo
+ leka-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241147@wozkosz
+DTSTAMP:20270425T122500Z
+DTSTART:20270425T122500Z
+DTEND:20270425T135500Z
+SUMMARY:UKS Białołęka Warszawa - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241147/uks-bialoleka-warszawa
+ -wisla-plock-basketball
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
 END:VCALENDAR

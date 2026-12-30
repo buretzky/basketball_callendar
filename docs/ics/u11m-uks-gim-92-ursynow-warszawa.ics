@@ -23,9 +23,9 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239022/akademia-koszykow
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239027@wozkosz
-DTSTAMP:20270109T111500Z
-DTSTART:20270109T111500Z
-DTEND:20270109T124500Z
+DTSTAMP:20270109T090000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T103000Z
 SUMMARY:UKS GIM 92 Ursynów Warszawa - GKK Grodzisk Mazowiecki
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
  ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa

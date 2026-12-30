@@ -102,4 +102,106 @@ SUMMARY:Akademia Młodych Dzików Warszawa Orange - SKS Basket Siedlce
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233073/akademia-mlodych-
  dzikow-warszawa-orange-sks-basket-siedlce
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241127@wozkosz
+DTSTAMP:20270110T090000Z
+DTSTART:20270110T090000Z
+DTEND:20270110T103000Z
+SUMMARY:SKS Basket Siedlce - UKS Białołęka Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/241127/sks-basket-siedlce-uks-bialoleka-warszawa
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241129@wozkosz
+DTSTAMP:20270123T230000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - SKS Basket Siedlc
+ e
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241129/warsaw-basketball-elite-sks-baske
+ t-siedlce
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241132@wozkosz
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:SKS Basket Siedlce - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/241132/sks-basket-siedlce-wisla-plock-basketball
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241136@wozkosz
+DTSTAMP:20270228T120000Z
+DTSTART:20270228T120000Z
+DTEND:20270228T133000Z
+SUMMARY:KKS RedCity Żyrardów - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241136/kks-redcity-zyrardow-sks-basket-siedlce
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241139@wozkosz
+DTSTAMP:20270314T132500Z
+DTSTART:20270314T132500Z
+DTEND:20270314T145500Z
+SUMMARY:UKS Białołęka Warszawa - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241139/uks-bialoleka-warszawa
+ -sks-basket-siedlce
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241141@wozkosz
+DTSTAMP:20270321T090000Z
+DTSTART:20270321T090000Z
+DTEND:20270321T103000Z
+SUMMARY:SKS Basket Siedlce - Warsaw Basketball Elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/241141/sks-basket-siedlce-warsaw-basketball-elite
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241144@wozkosz
+DTSTAMP:20270410T100000Z
+DTSTART:20270410T100000Z
+DTEND:20270410T113000Z
+SUMMARY:Wisła Płock Basketball - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241144/wisla-plock-basketb
+ all-sks-basket-siedlce
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241148@wozkosz
+DTSTAMP:20270425T080000Z
+DTSTART:20270425T080000Z
+DTEND:20270425T093000Z
+SUMMARY:SKS Basket Siedlce - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/241148/sks-basket-siedlce-kks-redcity-zyrardow
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
+END:VEVENT
 END:VCALENDAR

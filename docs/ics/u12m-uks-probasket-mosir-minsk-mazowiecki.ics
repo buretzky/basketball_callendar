@@ -42,11 +42,10 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236624/uks-probasket-mos
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236634@wozkosz
-DTSTAMP:20270107T230000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:(godzina nieustalona) Team Tigers Radom - UKS Probasket MOSiR Mi
- ńsk Mazowiecki
+DTSTAMP:20270108T170000Z
+DTSTART:20270108T170000Z
+DTEND:20270108T183000Z
+SUMMARY:Team Tigers Radom - UKS Probasket MOSiR Mińsk Mazowiecki
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Publicz
  na+Szko%C5%82a+Podstawowa+nr+17%2C+ul.+Czarnoleska+10%2C+26-600+Radom
 Szc

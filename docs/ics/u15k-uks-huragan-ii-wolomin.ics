@@ -57,4 +57,154 @@ SUMMARY:Uczniowski Klub Sportowy 4 Ursus - UKS Huragan II Wołomin
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233595/uczniowski-klub-s
  portowy-4-ursus-uks-huragan-ii-wolomin
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241083@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:UKS Huragan II Wołomin - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241083/uks-huragan-ii-wolomin-ak-kusy-lomianki
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241088@wozkosz
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T103000Z
+SUMMARY:AK Legii Warszawa SJ - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/241088/ak-legii-warszawa-sj-uks
+ -huragan-ii-wolomin
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241089@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:UKS Huragan II Wołomin - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241089/uks-huragan-ii-wolomin-ks-trojka-zyrardow
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241095@wozkosz
+DTSTAMP:20270220T113000Z
+DTSTART:20270220T113000Z
+DTEND:20270220T130000Z
+SUMMARY:UKS Huragan II Wołomin - GKK GRODZISK MAZOWIECKI
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241095/uks-huragan-ii-wolomin-gkk-grodzisk-mazowiecki
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241097@wozkosz
+DTSTAMP:20270227T110000Z
+DTSTART:20270227T110000Z
+DTEND:20270227T123000Z
+SUMMARY:uks LA BASKET Warszawa - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+128%2C+ul.+Turmoncka+2%2C+03-254+Warszawa
+Szcze
+ góły: https://wozkosz.pl/mecz/241097/uks-la-basket-warszawa-uks-huragan
+ -ii-wolomin
+LOCATION:Zespół Szkół 128\, ul. Turmoncka 2\, 03-254 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241102@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - UKS Huragan II Wołomi
+ n
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241102/wawerians-warszawa-uks-huragan-ii-wolomin
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241104@wozkosz
+DTSTAMP:20270314T150000Z
+DTSTART:20270314T150000Z
+DTEND:20270314T163000Z
+SUMMARY:AK Kusy Łomianki - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241104/ak-kusy-lomianki-uks-huragan-ii-wolomin
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241109@wozkosz
+DTSTAMP:20270320T113000Z
+DTSTART:20270320T113000Z
+DTEND:20270320T130000Z
+SUMMARY:UKS Huragan II Wołomin - AK Legii Warszawa SJ
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241109/uks-huragan-ii-wolomin-ak-legii-warszawa-sj
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241110@wozkosz
+DTSTAMP:20270403T083000Z
+DTSTART:20270403T083000Z
+DTEND:20270403T100000Z
+SUMMARY:KS Trójka Żyrardów - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241110/ks-trojka-zyrardow-uks-huragan-ii-wolomin
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241116@wozkosz
+DTSTAMP:20270416T143000Z
+DTSTART:20270416T143000Z
+DTEND:20270416T160000Z
+SUMMARY:GKK GRODZISK MAZOWIECKI - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3a%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241116/gkk-grodzisk-mazowiecki-uks-huragan
+ -ii-wolomin
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3a\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241118@wozkosz
+DTSTAMP:20270424T103000Z
+DTSTART:20270424T103000Z
+DTEND:20270424T120000Z
+SUMMARY:UKS Huragan II Wołomin - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241118/uks-huragan-ii-wolomin-uks-la-basket-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241123@wozkosz
+DTSTAMP:20270508T103000Z
+DTSTART:20270508T103000Z
+DTEND:20270508T120000Z
+SUMMARY:UKS Huragan II Wołomin - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241123/uks-huragan-ii-wolomin-wawerians-warszawa
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
 END:VCALENDAR

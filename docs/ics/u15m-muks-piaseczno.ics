@@ -53,9 +53,10 @@ UID:mecz-234169@wozkosz
 DTSTAMP:20261005T160000Z
 DTSTART:20261005T160000Z
 DTEND:20261005T173000Z
-SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck Radom
+SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck II Rado
+ m
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234169/muks-piaseczno-ca
- rglass-akademia-koszykowki-hydrotruck-radom
+ rglass-akademia-koszykowki-hydrotruck-ii-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234176@wozkosz
@@ -89,9 +90,10 @@ UID:mecz-234184@wozkosz
 DTSTAMP:20261115T163000Z
 DTSTART:20261115T163000Z
 DTEND:20261115T180000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MUKS Piaseczno
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - MUKS Piaseczn
+ o
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234184/carglass-akademia
- -koszykowki-hydrotruck-radom-muks-piaseczno
+ -koszykowki-hydrotruck-ii-radom-muks-piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234189@wozkosz

@@ -75,4 +75,126 @@ SUMMARY:AK Kusy Łomianki - MUKS Piaseczno
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233535/ak-kusy-lomianki-
  muks-piaseczno
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241083@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:UKS Huragan II Wołomin - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=OSiR+Hu
+ ragan%2C+ul.+Korsaka+4%2C+05-200+Wo%C5%82omin
+Szczegóły: https://wozkos
+ z.pl/mecz/241083/uks-huragan-ii-wolomin-ak-kusy-lomianki
+LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241092@wozkosz
+DTSTAMP:20270130T093000Z
+DTSTART:20270130T093000Z
+DTEND:20270130T110000Z
+SUMMARY:KS Trójka Żyrardów - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241092/ks-trojka-zyrardow-ak-kusy-lomianki
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241093@wozkosz
+DTSTAMP:20270221T150000Z
+DTSTART:20270221T150000Z
+DTEND:20270221T163000Z
+SUMMARY:AK Kusy Łomianki - UKS MKK Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241093/ak-kusy-lomianki-uks-mkk-siedlce
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241099@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241099/wawerians-warszawa-ak-kusy-lomianki
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241103@wozkosz
+DTSTAMP:20270307T150000Z
+DTSTART:20270307T150000Z
+DTEND:20270307T163000Z
+SUMMARY:AK Kusy Łomianki - AK Legii Warszawa SJ
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241103/ak-kusy-lomianki-ak-legii-warszawa-sj
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241104@wozkosz
+DTSTAMP:20270314T150000Z
+DTSTART:20270314T150000Z
+DTEND:20270314T163000Z
+SUMMARY:AK Kusy Łomianki - UKS Huragan II Wołomin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241104/ak-kusy-lomianki-uks-huragan-ii-wolomin
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241113@wozkosz
+DTSTAMP:20270411T140000Z
+DTSTART:20270411T140000Z
+DTEND:20270411T153000Z
+SUMMARY:AK Kusy Łomianki - KS Trójka Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241113/ak-kusy-lomianki-ks-trojka-zyrardow
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241114@wozkosz
+DTSTAMP:20270416T220000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:(godzina nieustalona) UKS MKK Siedlce - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+ZS
+ P+nr+3%2C+Ks.+J.+Popie%C5%82uszki+8%2C+08-110+Siedlce
+Szczegóły: https:
+ //wozkosz.pl/mecz/241114/uks-mkk-siedlce-ak-kusy-lomianki
+LOCATION:Hala ZSP nr 3\, Ks. J. Popiełuszki 8\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241120@wozkosz
+DTSTAMP:20270425T140000Z
+DTSTART:20270425T140000Z
+DTEND:20270425T153000Z
+SUMMARY:AK Kusy Łomianki - Wawerians Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=ICDS%2C
+ +ul.+Staszica+2%2C+05-092+%C5%81omianki
+Szczegóły: https://wozkosz.pl/m
+ ecz/241120/ak-kusy-lomianki-wawerians-warszawa
+LOCATION:ICDS\, ul. Staszica 2\, 05-092 Łomianki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241124@wozkosz
+DTSTAMP:20270508T080000Z
+DTSTART:20270508T080000Z
+DTEND:20270508T093000Z
+SUMMARY:AK Legii Warszawa SJ - AK Kusy Łomianki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/241124/ak-legii-warszawa-sj-ak-
+ kusy-lomianki
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
+END:VEVENT
 END:VCALENDAR

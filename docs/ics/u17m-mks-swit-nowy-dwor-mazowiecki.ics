@@ -77,4 +77,57 @@ SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Wawerriors Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233072/mks-swit-nowy-dwo
  r-mazowiecki-wawerriors-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241173@wozkosz
+DTSTAMP:20270108T230000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:(godzina nieustalona) MKS Świt Nowy Dwór Mazowiecki - Warsaw Ba
+ sketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+WK
+ RA+POMIECH%C3%93WEK%2C+Kupiecka+10%2C+05-180+Pomiech%C3%B3wek
+Szczegóły
+ : https://wozkosz.pl/mecz/241173/mks-swit-nowy-dwor-mazowiecki-warsaw-bas
+ ketball-select
+LOCATION:Hala WKRA POMIECHÓWEK\, Kupiecka 10\, 05-180 Pomiechówek
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241175@wozkosz
+DTSTAMP:20270221T184500Z
+DTSTART:20270221T184500Z
+DTEND:20270221T201500Z
+SUMMARY:WKS MOSiR Sochaczew - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+MO
+ SIR%2C+ul.+Kusoci%C5%84skiego+2%2C+96-500+Sochaczew
+Szczegóły: https://
+ wozkosz.pl/mecz/241175/wks-mosir-sochaczew-mks-swit-nowy-dwor-mazowiecki
+LOCATION:Hala MOSIR\, ul. Kusocińskiego 2\, 96-500 Sochaczew
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241176@wozkosz
+DTSTAMP:20270227T230000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MKS Świt Nowy D
+ wór Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Gimnazj
+ um+nr+95%2C+Lokajskiego+3%2C+05-077+Warszawa
+Szczegóły: https://wozkosz
+ .pl/mecz/241176/warsaw-basketball-select-mks-swit-nowy-dwor-mazowiecki
+LOCATION:Gimnazjum nr 95\, Lokajskiego 3\, 05-077 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241178@wozkosz
+DTSTAMP:20270319T230000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:(godzina nieustalona) MKS Świt Nowy Dwór Mazowiecki - WKS MOSiR
+  Sochaczew
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+WK
+ RA+POMIECH%C3%93WEK%2C+Kupiecka+10%2C+05-180+Pomiech%C3%B3wek
+Szczegóły
+ : https://wozkosz.pl/mecz/241178/mks-swit-nowy-dwor-mazowiecki-wks-mosir-
+ sochaczew
+LOCATION:Hala WKRA POMIECHÓWEK\, Kupiecka 10\, 05-180 Pomiechówek
+END:VEVENT
 END:VCALENDAR

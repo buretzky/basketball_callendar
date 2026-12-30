@@ -44,16 +44,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234051/ak-legii-warszawa
  -sj-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-234172@wozkosz
-DTSTAMP:20261004T110000Z
-DTSTART:20261004T110000Z
-DTEND:20261004T123000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Sport Grupa KS P
- robasket Mińsk Mazowiecki
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234172/carglass-akademia
- -koszykowki-hydrotruck-radom-sport-grupa-ks-probasket-minsk-mazowiecki
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-234056@wozkosz
 DTSTAMP:20261004T131500Z
 DTSTART:20261004T131500Z
@@ -62,15 +52,6 @@ SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Wawerriors Warsz
  awa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234056/carglass-akademia
  -koszykowki-hydrotruck-radom-wawerriors-warszawa
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-234169@wozkosz
-DTSTAMP:20261005T160000Z
-DTSTART:20261005T160000Z
-DTEND:20261005T173000Z
-SUMMARY:MUKS Piaseczno - CarGlass Akademia Koszykówki HydroTruck Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234169/muks-piaseczno-ca
- rglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234062@wozkosz
@@ -92,16 +73,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234065/carglass-akademia
  -koszykowki-hydrotruck-radom-mks-pruszkow
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-234175@wozkosz
-DTSTAMP:20261018T153000Z
-DTSTART:20261018T153000Z
-DTEND:20261018T170000Z
-SUMMARY:AZS UW-MBA Warszawa - CarGlass Akademia Koszykówki HydroTruck Ra
- dom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234175/azs-uw-mba-warsza
- wa-carglass-akademia-koszykowki-hydrotruck-radom
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-234074@wozkosz
 DTSTAMP:20261020T180000Z
 DTSTART:20261020T180000Z
@@ -110,26 +81,6 @@ SUMMARY:MKS Ochota Warszawa - CarGlass Akademia Koszykówki HydroTruck Ra
  dom
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234074/mks-ochota-warsza
  wa-carglass-akademia-koszykowki-hydrotruck-radom
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-234178@wozkosz
-DTSTAMP:20261025T120000Z
-DTSTART:20261025T120000Z
-DTEND:20261025T133000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Klub Sportowy SO
- KUDO
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234178/carglass-akademia
- -koszykowki-hydrotruck-radom-klub-sportowy-sokudo
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-234181@wozkosz
-DTSTAMP:20261108T124500Z
-DTSTART:20261108T124500Z
-DTEND:20261108T141500Z
-SUMMARY:GDS Wilki Radzymin - CarGlass Akademia Koszykówki HydroTruck Rad
- om
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234181/gds-wilki-radzymi
- n-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234073@wozkosz
@@ -152,15 +103,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234083/carglass-akademia
  -koszykowki-hydrotruck-radom-muks-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-234184@wozkosz
-DTSTAMP:20261115T163000Z
-DTSTART:20261115T163000Z
-DTEND:20261115T180000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - MUKS Piaseczno
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234184/carglass-akademia
- -koszykowki-hydrotruck-radom-muks-piaseczno
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-234085@wozkosz
 DTSTAMP:20261121T093000Z
 DTSTART:20261121T093000Z
@@ -171,16 +113,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234085/akademia-mlodych-
  dzikow-warszawa-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-234187@wozkosz
-DTSTAMP:20261121T160000Z
-DTSTART:20261121T160000Z
-DTEND:20261121T173000Z
-SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - CarGlass Akademia Ko
- szykówki HydroTruck Radom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234187/sport-grupa-ks-pr
- obasket-minsk-mazowiecki-carglass-akademia-koszykowki-hydrotruck-radom
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-234092@wozkosz
 DTSTAMP:20261205T160000Z
 DTSTART:20261205T160000Z
@@ -189,26 +121,6 @@ SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - Warsaw Basketbal
  l Elite
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234092/carglass-akademia
  -koszykowki-hydrotruck-radom-warsaw-basketball-elite
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-234190@wozkosz
-DTSTAMP:20261206T083000Z
-DTSTART:20261206T083000Z
-DTEND:20261206T100000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - AZS UW-MBA Warsz
- awa
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234190/carglass-akademia
- -koszykowki-hydrotruck-radom-azs-uw-mba-warszawa
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-234193@wozkosz
-DTSTAMP:20261211T180000Z
-DTSTART:20261211T180000Z
-DTEND:20261211T193000Z
-SUMMARY:Klub Sportowy SOKUDO - CarGlass Akademia Koszykówki HydroTruck R
- adom
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234193/klub-sportowy-sok
- udo-carglass-akademia-koszykowki-hydrotruck-radom
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234096@wozkosz
@@ -229,16 +141,6 @@ SUMMARY:Wawerriors Warszawa - CarGlass Akademia Koszykówki HydroTruck Ra
  dom
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234101/wawerriors-warsza
  wa-carglass-akademia-koszykowki-hydrotruck-radom
-END:VEVENT
-BEGIN:VEVENT
-UID:mecz-234196@wozkosz
-DTSTAMP:20261220T133000Z
-DTSTART:20261220T133000Z
-DTEND:20261220T150000Z
-SUMMARY:CarGlass Akademia Koszykówki HydroTruck Radom - GDS Wilki Radzym
- in
-DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234196/carglass-akademia
- -koszykowki-hydrotruck-radom-gds-wilki-radzymin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234107@wozkosz

@@ -102,4 +102,112 @@ SUMMARY:Warsaw Basketball Elite - GDS Wilki Radzymin
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233132/warsaw-basketball
  -elite-gds-wilki-radzymin
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241126@wozkosz
+DTSTAMP:20270110T120000Z
+DTSTART:20270110T120000Z
+DTEND:20270110T133000Z
+SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241126/kks-redcity-zyrardow-warsaw-basketball-elite
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241129@wozkosz
+DTSTAMP:20270123T230000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - SKS Basket Siedlc
+ e
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241129/warsaw-basketball-elite-sks-baske
+ t-siedlce
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241133@wozkosz
+DTSTAMP:20270221T132500Z
+DTSTART:20270221T132500Z
+DTEND:20270221T145500Z
+SUMMARY:UKS Białołęka Warszawa - Warsaw Basketball Elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Bia%C5%
+ 82o%C5%82%C4%99cki+O%C5%9Brodek+Sportu%2C+%C5%9Awiatowida+56%2C+03-185+Wa
+ rszawa
+Szczegóły: https://wozkosz.pl/mecz/241133/uks-bialoleka-warszawa
+ -warsaw-basketball-elite
+LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241134@wozkosz
+DTSTAMP:20270227T140000Z
+DTSTART:20270227T140000Z
+DTEND:20270227T153000Z
+SUMMARY:MUKS Piaseczno - Warsaw Basketball Elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241134/muks-piaseczno-warsaw-basketball-elite
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241138@wozkosz
+DTSTAMP:20270313T230000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - KKS RedCity Żyra
+ rdów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241138/warsaw-basketball-elite-kks-redci
+ ty-zyrardow
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241141@wozkosz
+DTSTAMP:20270321T090000Z
+DTSTART:20270321T090000Z
+DTEND:20270321T103000Z
+SUMMARY:SKS Basket Siedlce - Warsaw Basketball Elite
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+ZSZ+nr+3%2C+ul.+Popie%C5%82uszki+6%2C+08-110+Siedlce
+Szczegóły: 
+ https://wozkosz.pl/mecz/241141/sks-basket-siedlce-warsaw-basketball-elite
+LOCATION:Hala sportowa ZSZ nr 3\, ul. Popiełuszki 6\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241145@wozkosz
+DTSTAMP:20270410T220000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - UKS Białołęka 
+ Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241145/warsaw-basketball-elite-uks-bialo
+ leka-warszawa
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241146@wozkosz
+DTSTAMP:20270424T220000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241146/warsaw-basketball-elite-muks-pias
+ eczno
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
 END:VCALENDAR
