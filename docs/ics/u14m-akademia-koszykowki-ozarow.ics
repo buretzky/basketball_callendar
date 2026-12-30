@@ -75,4 +75,114 @@ SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Ożarów
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236014/uks-la-basket-war
  szawa-akademia-koszykowki-ozarow
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241204@wozkosz
+DTSTAMP:20270109T133000Z
+DTSTART:20270109T133000Z
+DTEND:20270109T150000Z
+SUMMARY:Akademia Koszykówki Ożarów - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241204/akademia-koszykowki-ozarow-mks-swit-nowy-dwor-mazowiecki
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241208@wozkosz
+DTSTAMP:20270124T080000Z
+DTSTART:20270124T080000Z
+DTEND:20270124T093000Z
+SUMMARY:Legia Basket Schools - Akademia Koszykówki Ożarów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/241208/legia-basket-schools-aka
+ demia-koszykowki-ozarow
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241209@wozkosz
+DTSTAMP:20270220T133000Z
+DTSTART:20270220T133000Z
+DTEND:20270220T150000Z
+SUMMARY:Akademia Koszykówki Ożarów - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241209/akademia-koszykowki-ozarow-wisla-plock-basketball
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241214@wozkosz
+DTSTAMP:20270306T133000Z
+DTSTART:20270306T133000Z
+DTEND:20270306T150000Z
+SUMMARY:Akademia Koszykówki Ożarów - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241214/akademia-koszykowki-ozarow-muks-piaseczno
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241216@wozkosz
+DTSTAMP:20270313T230000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:(godzina nieustalona) MKS Świt Nowy Dwór Mazowiecki - Akademia 
+ Koszykówki Ożarów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+NO
+ SIR%2C+M%C5%82odzie%C5%BCowa%2C+05-101+Nowy+Dw%C3%B3r+Mazowiecki
+Szczegó
+ ły: https://wozkosz.pl/mecz/241216/mks-swit-nowy-dwor-mazowiecki-akademi
+ a-koszykowki-ozarow
+LOCATION:Hala NOSIR\, Młodzieżowa\, 05-101 Nowy Dwór Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241220@wozkosz
+DTSTAMP:20270403T123000Z
+DTSTART:20270403T123000Z
+DTEND:20270403T140000Z
+SUMMARY:Akademia Koszykówki Ożarów - Legia Basket Schools
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241220/akademia-koszykowki-ozarow-legia-basket-schools
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241221@wozkosz
+DTSTAMP:20270417T110000Z
+DTSTART:20270417T110000Z
+DTEND:20270417T123000Z
+SUMMARY:Wisła Płock Basketball - Akademia Koszykówki Ożarów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241221/wisla-plock-basketb
+ all-akademia-koszykowki-ozarow
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241226@wozkosz
+DTSTAMP:20270428T170000Z
+DTSTART:20270428T170000Z
+DTEND:20270428T183000Z
+SUMMARY:MUKS Piaseczno - Akademia Koszykówki Ożarów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241226/muks-piaseczno-akademia-koszykowki-ozarow
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
 END:VCALENDAR

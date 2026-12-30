@@ -93,4 +93,166 @@ SUMMARY:SKS Basket Siedlce - RKS Skra Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234228/sks-basket-siedlc
  e-rks-skra-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241234@wozkosz
+DTSTAMP:20270109T123000Z
+DTSTART:20270109T123000Z
+DTEND:20270109T140000Z
+SUMMARY:RKS Skra Warszawa - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241234/rk
+ s-skra-warszawa-wisla-plock-basketball
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241240@wozkosz
+DTSTAMP:20270116T093000Z
+DTSTART:20270116T093000Z
+DTEND:20270116T110000Z
+SUMMARY:KKS RedCity Żyrardów - RKS Skra Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241240/kks-redcity-zyrardow-rks-skra-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241241@wozkosz
+DTSTAMP:20270123T123000Z
+DTSTART:20270123T123000Z
+DTEND:20270123T140000Z
+SUMMARY:RKS Skra Warszawa - MKS Grójec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241241/rk
+ s-skra-warszawa-mks-grojec
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241248@wozkosz
+DTSTAMP:20270220T123000Z
+DTSTART:20270220T123000Z
+DTEND:20270220T140000Z
+SUMMARY:RKS Skra Warszawa - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241248/rk
+ s-skra-warszawa-muks-piaseczno
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241250@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - RKS Skra Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241250/kks-polonia-warszawa-rks-skra-warszawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241255@wozkosz
+DTSTAMP:20270306T123000Z
+DTSTART:20270306T123000Z
+DTEND:20270306T140000Z
+SUMMARY:RKS Skra Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241255/rk
+ s-skra-warszawa-azs-uw-mba-warszawa
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241258@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) Wisła Płock Basketball - RKS Skra Warszaw
+ a
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241258/wisla-plock-basketb
+ all-rks-skra-warszawa
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241264@wozkosz
+DTSTAMP:20270403T113000Z
+DTSTART:20270403T113000Z
+DTEND:20270403T130000Z
+SUMMARY:RKS Skra Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241264/rk
+ s-skra-warszawa-kks-redcity-zyrardow
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241265@wozkosz
+DTSTAMP:20270418T110000Z
+DTSTART:20270418T110000Z
+DTEND:20270418T123000Z
+SUMMARY:MKS Grójec - RKS Skra Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/241265/mks-grojec-rks-skra-warszawa
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241272@wozkosz
+DTSTAMP:20270424T103000Z
+DTSTART:20270424T103000Z
+DTEND:20270424T120000Z
+SUMMARY:MUKS Piaseczno - RKS Skra Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241272/muks-piaseczno-rks-skra-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241274@wozkosz
+DTSTAMP:20270508T113000Z
+DTSTART:20270508T113000Z
+DTEND:20270508T130000Z
+SUMMARY:RKS Skra Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241274/rk
+ s-skra-warszawa-kks-polonia-warszawa
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241279@wozkosz
+DTSTAMP:20270523T153000Z
+DTSTART:20270523T153000Z
+DTEND:20270523T170000Z
+SUMMARY:AZS UW-MBA Warszawa - RKS Skra Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/241279/azs-uw-mba-warszawa-rks-sk
+ ra-warszawa
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
+END:VEVENT
 END:VCALENDAR

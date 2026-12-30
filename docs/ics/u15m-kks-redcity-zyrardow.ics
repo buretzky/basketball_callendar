@@ -75,4 +75,157 @@ SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Select
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234258/kks-redcity-zyrar
  dow-warsaw-basketball-select
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241233@wozkosz
+DTSTAMP:20270109T093000Z
+DTSTART:20270109T093000Z
+DTEND:20270109T110000Z
+SUMMARY:KKS RedCity Żyrardów - MKS Grójec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241233/kks-redcity-zyrardow-mks-grojec
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241240@wozkosz
+DTSTAMP:20270116T093000Z
+DTSTART:20270116T093000Z
+DTEND:20270116T110000Z
+SUMMARY:KKS RedCity Żyrardów - RKS Skra Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241240/kks-redcity-zyrardow-rks-skra-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241242@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:MUKS Piaseczno - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241242/muks-piaseczno-kks-redcity-zyrardow
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241247@wozkosz
+DTSTAMP:20270220T093000Z
+DTSTART:20270220T093000Z
+DTEND:20270220T110000Z
+SUMMARY:KKS RedCity Żyrardów - KKS Polonia Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241247/kks-redcity-zyrardow-kks-polonia-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241251@wozkosz
+DTSTAMP:20270228T163000Z
+DTSTART:20270228T163000Z
+DTEND:20270228T180000Z
+SUMMARY:AZS UW-MBA Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/241251/azs-uw-mba-warszawa-kks-re
+ dcity-zyrardow
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241254@wozkosz
+DTSTAMP:20270306T093000Z
+DTSTART:20270306T093000Z
+DTEND:20270306T110000Z
+SUMMARY:KKS RedCity Żyrardów - MKS Ochota II Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241254/kks-redcity-zyrardow-mks-ochota-ii-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241257@wozkosz
+DTSTAMP:20270314T120000Z
+DTSTART:20270314T120000Z
+DTEND:20270314T133000Z
+SUMMARY:MKS Grójec - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/241257/mks-grojec-kks-redcity-zyrardow
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241264@wozkosz
+DTSTAMP:20270403T113000Z
+DTSTART:20270403T113000Z
+DTEND:20270403T130000Z
+SUMMARY:RKS Skra Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241264/rk
+ s-skra-warszawa-kks-redcity-zyrardow
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241266@wozkosz
+DTSTAMP:20270417T083000Z
+DTSTART:20270417T083000Z
+DTEND:20270417T100000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241266/kks-redcity-zyrardow-muks-piaseczno
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241271@wozkosz
+DTSTAMP:20270423T220000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - KKS RedCity Żyrard
+ ów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241271/kks-polonia-warszawa-kks-redcity-zyrard
+ ow
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241275@wozkosz
+DTSTAMP:20270508T083000Z
+DTSTART:20270508T083000Z
+DTEND:20270508T100000Z
+SUMMARY:KKS RedCity Żyrardów - AZS UW-MBA Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241275/kks-redcity-zyrardow-azs-uw-mba-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241278@wozkosz
+DTSTAMP:20270523T103000Z
+DTSTART:20270523T103000Z
+DTEND:20270523T120000Z
+SUMMARY:MKS Ochota II Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241278/mks-ochota-ii-warszaw
+ a-kks-redcity-zyrardow
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
 END:VCALENDAR

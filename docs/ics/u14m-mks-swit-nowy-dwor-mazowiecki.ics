@@ -77,4 +77,113 @@ SUMMARY:MKS Świt Nowy Dwór Mazowiecki - Akademia Koszykówki Warriors W
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236046/mks-swit-nowy-dwo
  r-mazowiecki-akademia-koszykowki-warriors-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241204@wozkosz
+DTSTAMP:20270109T133000Z
+DTSTART:20270109T133000Z
+DTEND:20270109T150000Z
+SUMMARY:Akademia Koszykówki Ożarów - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/241204/akademia-koszykowki-ozarow-mks-swit-nowy-dwor-mazowiecki
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241207@wozkosz
+DTSTAMP:20270123T230000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:(godzina nieustalona) MKS Świt Nowy Dwór Mazowiecki - MUKS Pias
+ eczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+NO
+ SIR%2C+M%C5%82odzie%C5%BCowa%2C+05-101+Nowy+Dw%C3%B3r+Mazowiecki
+Szczegó
+ ły: https://wozkosz.pl/mecz/241207/mks-swit-nowy-dwor-mazowiecki-muks-pi
+ aseczno
+LOCATION:Hala NOSIR\, Młodzieżowa\, 05-101 Nowy Dwór Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241211@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - MKS Świt Nowy D
+ wór Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Gimnazj
+ um+nr+95%2C+Lokajskiego+3%2C+05-077+Warszawa
+Szczegóły: https://wozkosz
+ .pl/mecz/241211/warsaw-basketball-select-mks-swit-nowy-dwor-mazowiecki
+LOCATION:Gimnazjum nr 95\, Lokajskiego 3\, 05-077 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241212@wozkosz
+DTSTAMP:20270306T120000Z
+DTSTART:20270306T120000Z
+DTEND:20270306T133000Z
+SUMMARY:Wisła Płock Basketball - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241212/wisla-plock-basketb
+ all-mks-swit-nowy-dwor-mazowiecki
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241216@wozkosz
+DTSTAMP:20270313T230000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:(godzina nieustalona) MKS Świt Nowy Dwór Mazowiecki - Akademia 
+ Koszykówki Ożarów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+NO
+ SIR%2C+M%C5%82odzie%C5%BCowa%2C+05-101+Nowy+Dw%C3%B3r+Mazowiecki
+Szczegó
+ ły: https://wozkosz.pl/mecz/241216/mks-swit-nowy-dwor-mazowiecki-akademi
+ a-koszykowki-ozarow
+LOCATION:Hala NOSIR\, Młodzieżowa\, 05-101 Nowy Dwór Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241219@wozkosz
+DTSTAMP:20270407T170000Z
+DTSTART:20270407T170000Z
+DTEND:20270407T183000Z
+SUMMARY:MUKS Piaseczno - MKS Świt Nowy Dwór Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241219/muks-piaseczno-mks-swit-nowy-dwor-mazowiecki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241223@wozkosz
+DTSTAMP:20270417T220000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:(godzina nieustalona) MKS Świt Nowy Dwór Mazowiecki - Warsaw Ba
+ sketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+NO
+ SIR%2C+M%C5%82odzie%C5%BCowa%2C+05-101+Nowy+Dw%C3%B3r+Mazowiecki
+Szczegó
+ ły: https://wozkosz.pl/mecz/241223/mks-swit-nowy-dwor-mazowiecki-warsaw-
+ basketball-select
+LOCATION:Hala NOSIR\, Młodzieżowa\, 05-101 Nowy Dwór Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241224@wozkosz
+DTSTAMP:20270424T220000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:(godzina nieustalona) MKS Świt Nowy Dwór Mazowiecki - Wisła P
+ łock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+NO
+ SIR%2C+M%C5%82odzie%C5%BCowa%2C+05-101+Nowy+Dw%C3%B3r+Mazowiecki
+Szczegó
+ ły: https://wozkosz.pl/mecz/241224/mks-swit-nowy-dwor-mazowiecki-wisla-p
+ lock-basketball
+LOCATION:Hala NOSIR\, Młodzieżowa\, 05-101 Nowy Dwór Mazowiecki
+END:VEVENT
 END:VCALENDAR

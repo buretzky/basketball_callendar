@@ -95,4 +95,168 @@ SUMMARY:Legia Basket Schools - MKS Ochota II Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234227/legia-basket-scho
  ols-mks-ochota-ii-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241235@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:MUKS Piaseczno - MKS Ochota II Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241235/muks-piaseczno-mks-ochota-ii-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241238@wozkosz
+DTSTAMP:20270117T113000Z
+DTSTART:20270117T113000Z
+DTEND:20270117T130000Z
+SUMMARY:MKS Ochota II Warszawa - KKS Polonia Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241238/mks-ochota-ii-warszaw
+ a-kks-polonia-warszawa
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241244@wozkosz
+DTSTAMP:20270124T163000Z
+DTSTART:20270124T163000Z
+DTEND:20270124T180000Z
+SUMMARY:AZS UW-MBA Warszawa - MKS Ochota II Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+Sp
+ ortowa+SP+312%2C+W%C5%82adys%C5%82awa+Umi%C5%84skiego+12%2C+03-984+Warsza
+ wa
+Szczegóły: https://wozkosz.pl/mecz/241244/azs-uw-mba-warszawa-mks-oc
+ hota-ii-warszawa
+LOCATION:Sala Sportowa SP 312\, Władysława Umińskiego 12\, 03-984 Wars
+ zawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241245@wozkosz
+DTSTAMP:20270221T120000Z
+DTSTART:20270221T120000Z
+DTEND:20270221T133000Z
+SUMMARY:MKS Grójec - MKS Ochota II Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/241245/mks-grojec-mks-ochota-ii-warszawa
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241252@wozkosz
+DTSTAMP:20270228T113000Z
+DTSTART:20270228T113000Z
+DTEND:20270228T130000Z
+SUMMARY:MKS Ochota II Warszawa - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241252/mks-ochota-ii-warszaw
+ a-wisla-plock-basketball
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241254@wozkosz
+DTSTAMP:20270306T093000Z
+DTSTART:20270306T093000Z
+DTEND:20270306T110000Z
+SUMMARY:KKS RedCity Żyrardów - MKS Ochota II Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241254/kks-redcity-zyrardow-mks-ochota-ii-warszawa
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241259@wozkosz
+DTSTAMP:20270314T113000Z
+DTSTART:20270314T113000Z
+DTEND:20270314T130000Z
+SUMMARY:MKS Ochota II Warszawa - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241259/mks-ochota-ii-warszaw
+ a-muks-piaseczno
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241262@wozkosz
+DTSTAMP:20270402T220000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - MKS Ochota II Warsza
+ wa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241262/kks-polonia-warszawa-mks-ochota-ii-wars
+ zawa
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241268@wozkosz
+DTSTAMP:20270418T103000Z
+DTSTART:20270418T103000Z
+DTEND:20270418T120000Z
+SUMMARY:MKS Ochota II Warszawa - AZS UW-MBA Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241268/mks-ochota-ii-warszaw
+ a-azs-uw-mba-warszawa
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241269@wozkosz
+DTSTAMP:20270425T103000Z
+DTSTART:20270425T103000Z
+DTEND:20270425T120000Z
+SUMMARY:MKS Ochota II Warszawa - MKS Grójec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241269/mks-ochota-ii-warszaw
+ a-mks-grojec
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241276@wozkosz
+DTSTAMP:20270507T220000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:(godzina nieustalona) Wisła Płock Basketball - MKS Ochota II Wa
+ rszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241276/wisla-plock-basketb
+ all-mks-ochota-ii-warszawa
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241278@wozkosz
+DTSTAMP:20270523T103000Z
+DTSTART:20270523T103000Z
+DTEND:20270523T120000Z
+SUMMARY:MKS Ochota II Warszawa - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241278/mks-ochota-ii-warszaw
+ a-kks-redcity-zyrardow
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
 END:VCALENDAR

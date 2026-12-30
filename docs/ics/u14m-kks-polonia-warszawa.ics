@@ -102,4 +102,57 @@ SUMMARY:Lajkers - KKS Polonia Warszawa
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236020/lajkers-kks-polon
  ia-warszawa
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241227@wozkosz
+DTSTAMP:20270108T230000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:(godzina nieustalona) Rysie Sochaczew - KKS Polonia Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+MO
+ SIR%2C+ul.+Kusoci%C5%84skiego+2%2C+96-500+Sochaczew
+Szczegóły: https://
+ wozkosz.pl/mecz/241227/rysie-sochaczew-kks-polonia-warszawa
+LOCATION:Hala MOSIR\, ul. Kusocińskiego 2\, 96-500 Sochaczew
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241228@wozkosz
+DTSTAMP:20270120T230000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - KS Legion Legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241228/kks-polonia-warszawa-ks-legion-legionow
+ o
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241230@wozkosz
+DTSTAMP:20270303T230000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - Rysie Sochaczew
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241230/kks-polonia-warszawa-rysie-sochaczew
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241231@wozkosz
+DTSTAMP:20270310T230000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:(godzina nieustalona) KS Legion Legionowo - KKS Polonia Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+nr+1%2C+ul.+Zakopia%C5%84ska+4+%28wjazd+od+Gdy%
+ C5%84skiej%29%2C+05-120+Legionowo
+Szczegóły: https://wozkosz.pl/mecz/24
+ 1231/ks-legion-legionowo-kks-polonia-warszawa
+LOCATION:Zespół Szkół nr 1\, ul. Zakopiańska 4 (wjazd od Gdyńskiej)
+ \, 05-120 Legionowo
+END:VEVENT
 END:VCALENDAR

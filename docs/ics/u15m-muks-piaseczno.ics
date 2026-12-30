@@ -131,4 +131,155 @@ SUMMARY:MUKS Piaseczno - Klub Sportowy SOKUDO
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234198/muks-piaseczno-kl
  ub-sportowy-sokudo
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241235@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:MUKS Piaseczno - MKS Ochota II Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241235/muks-piaseczno-mks-ochota-ii-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241239@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) Wisła Płock Basketball - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
+ %82a+Podstawowa+Nr+20+im.+W.+Broniewskiego%2C+ul.+Korczaka+10%2C+09-410+P
+ %C5%82ock
+Szczegóły: https://wozkosz.pl/mecz/241239/wisla-plock-basketb
+ all-muks-piaseczno
+LOCATION:Szkoła Podstawowa Nr 20 im. W. Broniewskiego\, ul. Korczaka 10\
+ , 09-410 Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241242@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:MUKS Piaseczno - KKS RedCity Żyrardów
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241242/muks-piaseczno-kks-redcity-zyrardow
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241248@wozkosz
+DTSTAMP:20270220T123000Z
+DTSTART:20270220T123000Z
+DTEND:20270220T140000Z
+SUMMARY:RKS Skra Warszawa - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
+ iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
+ wska+24%2C+00-737+Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241248/rk
+ s-skra-warszawa-muks-piaseczno
+LOCATION:XXXIV Liceum Ogólnokształcące im. Miguela de Cervantesa\, Zak
+ rzewska 24\, 00-737 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241249@wozkosz
+DTSTAMP:20270227T113000Z
+DTSTART:20270227T113000Z
+DTEND:20270227T130000Z
+SUMMARY:MUKS Piaseczno - MKS Grójec
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241249/muks-piaseczno-mks-grojec
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241256@wozkosz
+DTSTAMP:20270306T113000Z
+DTSTART:20270306T113000Z
+DTEND:20270306T130000Z
+SUMMARY:MUKS Piaseczno - KKS Polonia Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241256/muks-piaseczno-kks-polonia-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241259@wozkosz
+DTSTAMP:20270314T113000Z
+DTSTART:20270314T113000Z
+DTEND:20270314T130000Z
+SUMMARY:MKS Ochota II Warszawa - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241259/mks-ochota-ii-warszaw
+ a-muks-piaseczno
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241263@wozkosz
+DTSTAMP:20270403T103000Z
+DTSTART:20270403T103000Z
+DTEND:20270403T120000Z
+SUMMARY:MUKS Piaseczno - Wisła Płock Basketball
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241263/muks-piaseczno-wisla-plock-basketball
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241266@wozkosz
+DTSTAMP:20270417T083000Z
+DTSTART:20270417T083000Z
+DTEND:20270417T100000Z
+SUMMARY:KKS RedCity Żyrardów - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/241266/kks-redcity-zyrardow-muks-piaseczno
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241272@wozkosz
+DTSTAMP:20270424T103000Z
+DTSTART:20270424T103000Z
+DTEND:20270424T120000Z
+SUMMARY:MUKS Piaseczno - RKS Skra Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+5%2C
+ +ul.+Szkolna+14%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/mecz/
+ 241272/muks-piaseczno-rks-skra-warszawa
+LOCATION:SP 5\, ul. Szkolna 14\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241273@wozkosz
+DTSTAMP:20270509T110000Z
+DTSTART:20270509T110000Z
+DTEND:20270509T123000Z
+SUMMARY:MKS Grójec - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+SP
+ ARTAKUS%2C+ul.+Sportowa+16%2C+05-600+Gr%C3%B3jec
+Szczegóły: https://woz
+ kosz.pl/mecz/241273/mks-grojec-muks-piaseczno
+LOCATION:Hala SPARTAKUS\, ul. Sportowa 16\, 05-600 Grójec
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241280@wozkosz
+DTSTAMP:20270521T220000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:(godzina nieustalona) KKS Polonia Warszawa - MUKS Piaseczno
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SCS+Akt
+ ywna+Warszawa+Polonia%2C+ul.+Konwiktorska+6%2C+00-206+Warszawa
+Szczegół
+ y: https://wozkosz.pl/mecz/241280/kks-polonia-warszawa-muks-piaseczno
+LOCATION:SCS Aktywna Warszawa Polonia\, ul. Konwiktorska 6\, 00-206 Warsz
+ awa
+END:VEVENT
 END:VCALENDAR
