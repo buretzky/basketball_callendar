@@ -59,11 +59,10 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233595/uczniowski-klub-s
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240412@wozkosz
-DTSTAMP:20270108T230000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Ursus - Warsaw B
- asketball Select
+DTSTAMP:20270109T150000Z
+DTSTART:20270109T150000Z
+DTEND:20270109T163000Z
+SUMMARY:Uczniowski Klub Sportowy 4 Ursus - Warsaw Basketball Select
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
  ortowa+Szkolna%2C+Zakrzewska+24%2C+00-737+Warszawa
 Szczegóły: https://w

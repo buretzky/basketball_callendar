@@ -109,11 +109,10 @@ LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241285@wozkosz
-DTSTAMP:20270115T230000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - GDS Wilki Radz
- ymin
+DTSTAMP:20270116T130000Z
+DTSTART:20270116T130000Z
+DTEND:20270116T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - GDS Wilki Radzymin
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg

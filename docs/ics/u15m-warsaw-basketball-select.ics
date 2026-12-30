@@ -144,11 +144,10 @@ LOCATION:Hala I LO im. B. Prusa\, Floriańska 10\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241301@wozkosz
-DTSTAMP:20270305T230000Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - Warsaw Basketb
- all Select
+DTSTAMP:20270306T130000Z
+DTSTART:20270306T130000Z
+DTEND:20270306T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - Warsaw Basketball Select
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg

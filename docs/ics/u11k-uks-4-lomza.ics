@@ -13,18 +13,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/239075/uks-4-lomza-orly-
  basketu
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-239092@wozkosz
-DTSTAMP:20270107T173000Z
-DTSTART:20270107T173000Z
-DTEND:20270107T190000Z
-SUMMARY:Ks Trójka Żyrardów - UKS 4 Łomża
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
- +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
-Szczegóły: https:/
- /wozkosz.pl/mecz/239092/ks-trojka-zyrardow-uks-4-lomza
-LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-239084@wozkosz
 DTSTAMP:20270111T153000Z
 DTSTART:20270111T153000Z
@@ -37,6 +25,18 @@ Szczegóły
  : https://wozkosz.pl/mecz/239084/uks-4-lomza-ak-kusy-lomianki
 LOCATION:Hala widowiskowo- sportowa im. Olimpijczyków Polskich przy SP9 
  w Łomży\, Księżnej Anny 18\, 18-400 Łomża
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-239092@wozkosz
+DTSTAMP:20270114T160000Z
+DTSTART:20270114T160000Z
+DTEND:20270114T173000Z
+SUMMARY:Ks Trójka Żyrardów - UKS 4 Łomża
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=AQUA%2C
+ +ul.+Pileckiego+25%2F27%2C+96-300+%C5%BByrard%C3%B3w
+Szczegóły: https:/
+ /wozkosz.pl/mecz/239092/ks-trojka-zyrardow-uks-4-lomza
+LOCATION:AQUA\, ul. Pileckiego 25/27\, 96-300 Żyrardów
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-239081@wozkosz

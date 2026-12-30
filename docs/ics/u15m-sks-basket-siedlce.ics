@@ -172,11 +172,10 @@ LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241293@wozkosz
-DTSTAMP:20270219T230000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - SKS Basket Sie
- dlce
+DTSTAMP:20270220T130000Z
+DTSTART:20270220T130000Z
+DTEND:20270220T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - SKS Basket Siedlce
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg

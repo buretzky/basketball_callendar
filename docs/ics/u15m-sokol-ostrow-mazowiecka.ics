@@ -72,11 +72,10 @@ LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241285@wozkosz
-DTSTAMP:20270115T230000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - GDS Wilki Radz
- ymin
+DTSTAMP:20270116T130000Z
+DTSTART:20270116T130000Z
+DTEND:20270116T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - GDS Wilki Radzymin
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg
@@ -99,11 +98,10 @@ LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241293@wozkosz
-DTSTAMP:20270219T230000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - SKS Basket Sie
- dlce
+DTSTAMP:20270220T130000Z
+DTSTART:20270220T130000Z
+DTEND:20270220T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - SKS Basket Siedlce
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg
@@ -128,11 +126,10 @@ LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241301@wozkosz
-DTSTAMP:20270305T230000Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - Warsaw Basketb
- all Select
+DTSTAMP:20270306T130000Z
+DTSTART:20270306T130000Z
+DTEND:20270306T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - Warsaw Basketball Select
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg
@@ -142,11 +139,10 @@ LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241305@wozkosz
-DTSTAMP:20270312T230000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - UKS GIM 92 Urs
- ynów Warszawa
+DTSTAMP:20270313T130000Z
+DTSTART:20270313T130000Z
+DTEND:20270313T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - UKS GIM 92 Ursynów Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg
@@ -170,11 +166,10 @@ LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241313@wozkosz
-DTSTAMP:20270416T220000Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - UKS Kabacka Ak
- ademia Koszykówki
+DTSTAMP:20270417T120000Z
+DTSTART:20270417T120000Z
+DTEND:20270417T133000Z
+SUMMARY:Sokół Ostrów Mazowiecka - UKS Kabacka Akademia Koszykówki
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg
@@ -196,11 +191,11 @@ LOCATION:Hala I LO im. B. Prusa\, Floriańska 10\, 08-110 Siedlce
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241321@wozkosz
-DTSTAMP:20270507T220000Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - CarGlass Akade
- mia Koszykówki HydroTruck II Radom
+DTSTAMP:20270508T120000Z
+DTSTART:20270508T120000Z
+DTEND:20270508T133000Z
+SUMMARY:Sokół Ostrów Mazowiecka - CarGlass Akademia Koszykówki HydroT
+ ruck II Radom
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg

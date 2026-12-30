@@ -156,11 +156,10 @@ LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241305@wozkosz
-DTSTAMP:20270312T230000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - UKS GIM 92 Urs
- ynów Warszawa
+DTSTAMP:20270313T130000Z
+DTSTART:20270313T130000Z
+DTEND:20270313T143000Z
+SUMMARY:Sokół Ostrów Mazowiecka - UKS GIM 92 Ursynów Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg

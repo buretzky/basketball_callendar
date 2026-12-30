@@ -198,11 +198,10 @@ LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241313@wozkosz
-DTSTAMP:20270416T220000Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - UKS Kabacka Ak
- ademia Koszykówki
+DTSTAMP:20270417T120000Z
+DTSTART:20270417T120000Z
+DTEND:20270417T133000Z
+SUMMARY:Sokół Ostrów Mazowiecka - UKS Kabacka Akademia Koszykówki
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg

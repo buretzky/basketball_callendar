@@ -251,11 +251,11 @@ LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241321@wozkosz
-DTSTAMP:20270507T220000Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
-SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - CarGlass Akade
- mia Koszykówki HydroTruck II Radom
+DTSTAMP:20270508T120000Z
+DTSTART:20270508T120000Z
+DTEND:20270508T133000Z
+SUMMARY:Sokół Ostrów Mazowiecka - CarGlass Akademia Koszykówki HydroT
+ ruck II Radom
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
  wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
 Szczeg
