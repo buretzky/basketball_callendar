@@ -95,10 +95,10 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233505/mpkk-sokolow-s-a-
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241071@wozkosz
-DTSTAMP:20270110T100000Z
-DTSTART:20270110T100000Z
-DTEND:20270110T113000Z
-SUMMARY:Wawerians Warszawa - SKS Basket Siedlce
+DTSTAMP:20270109T230000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:(godzina nieustalona) Wawerians Warszawa - SKS Basket Siedlce
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
  ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
 Szczegóły: https
