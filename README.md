@@ -1,10 +1,17 @@
-# Kalendarz meczów
-1. Utwórz publiczne repozytorium na GitHub i wgraj całą zawartość (także ukryty folder .github) na gałąź main.
-2. Settings > Pages > Source: GitHub Actions.
-3. Actions > Aktualizuj terminarze > Run workflow. W logu sprawdź liczbę meczów w każdym roczniku.
-4. Porównaj kilka drużyn z wozkosz.pl, dopiero potem wyślij link rodzicom.
+# Youth Basketball Match Calendar
 
-Grupowanie klubów poprawisz w aliases.json:
-{"Nazwa z terminarza": {"klub": "Nazwa klubu", "druzyna": "Orange"}}
+An unofficial tool that helps parents keep track of youth basketball games in the WOZKosz league (Warsaw and Mazovia, Poland).
 
-Test na komputerze: pip install -r requirements.txt, python build.py, python -m http.server -d docs
+**Live page:** https://buretzky.github.io/basketball_callendar/
+
+## Features
+- Choose a club, age group and team
+- Subscribe in your phone's calendar (iPhone or Google Calendar)
+- See the next match, home/away, venue address and a map link
+- Your team is remembered on your next visit
+
+## How it works
+A GitHub Actions workflow reads the public schedules on wozkosz.pl, usually every 4 hours, and publishes the page and calendar files with GitHub Pages. Venue addresses may update less often, and calendar apps refresh subscriptions on their own schedule.
+
+## Disclaimer
+This project is not affiliated with WOZKosz. The official schedule on wozkosz.pl always takes precedence.
