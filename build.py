@@ -46,7 +46,7 @@ def add_venues(teams):
     upcoming = {m["id"]:m for t in teams for m in t["matches"] if m["date"] >= str(today)}
     soon = str(today+timedelta(14))
     todo = [m for i,m in upcoming.items() if i not in cache
-            or (m["date"] <= soon and now-cache[i]["checked"] > 86400)]
+            or (m["date"] <= soon and now-cache[i]["checked"] > (10000 if m["date"] <= str(today+timedelta(1)) else 86400))]
     for m in sorted(todo, key=lambda m:m["date"])[:500]:
         try:
             r = requests.get(m["url"], timeout=30, headers={"User-Agent":"kalendarz-rodzicow/1.0"})
