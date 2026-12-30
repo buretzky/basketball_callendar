@@ -75,4 +75,114 @@ SUMMARY:MKS Ochota Warszawa - Rysie Sochaczew
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235990/mks-ochota-warsza
  wa-rysie-sochaczew
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241181@wozkosz
+DTSTAMP:20270108T174500Z
+DTSTART:20270108T174500Z
+DTEND:20270108T191500Z
+SUMMARY:MKS Ochota Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241181/mks-ochota-warszawa-u
+ ks-la-basket-warszawa
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241183@wozkosz
+DTSTAMP:20270126T171500Z
+DTSTART:20270126T171500Z
+DTEND:20270126T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - MKS Ochota Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241183/gkk-grodzisk-mazowiecki-mks-ochota-
+ warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241186@wozkosz
+DTSTAMP:20270219T174500Z
+DTSTART:20270219T174500Z
+DTEND:20270219T191500Z
+SUMMARY:MKS Ochota Warszawa - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241186/mks-ochota-warszawa-a
+ kademia-koszykowki-warriors-warszawa
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241190@wozkosz
+DTSTAMP:20270306T230000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:(godzina nieustalona) Lajkers - MKS Ochota Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241190/lajkers-mks-ochota-warszawa
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241193@wozkosz
+DTSTAMP:20270314T093000Z
+DTSTART:20270314T093000Z
+DTEND:20270314T110000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Ochota Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241193/uks-la-basket-warsz
+ awa-mks-ochota-warszawa
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241195@wozkosz
+DTSTAMP:20270402T164500Z
+DTSTART:20270402T164500Z
+DTEND:20270402T181500Z
+SUMMARY:MKS Ochota Warszawa - GKK Grodzisk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241195/mks-ochota-warszawa-g
+ kk-grodzisk-mazowiecki
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241198@wozkosz
+DTSTAMP:20270418T163000Z
+DTSTART:20270418T163000Z
+DTEND:20270418T180000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - MKS Ochota Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/241198/akademia-koszykowki-warriors-warszawa-mk
+ s-ochota-warszawa
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241202@wozkosz
+DTSTAMP:20270423T164500Z
+DTSTART:20270423T164500Z
+DTEND:20270423T181500Z
+SUMMARY:MKS Ochota Warszawa - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241202/mks-ochota-warszawa-l
+ ajkers
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
 END:VCALENDAR

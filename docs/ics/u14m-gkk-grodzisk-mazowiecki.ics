@@ -75,4 +75,113 @@ SUMMARY:GKK Grodzisk Mazowiecki - Legia Basket Schools
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236050/gkk-grodzisk-mazo
  wiecki-legia-basket-schools
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241180@wozkosz
+DTSTAMP:20270109T230000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:(godzina nieustalona) Lajkers - GKK Grodzisk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241180/lajkers-gkk-grodzisk-mazowiecki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241183@wozkosz
+DTSTAMP:20270126T171500Z
+DTSTART:20270126T171500Z
+DTEND:20270126T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - MKS Ochota Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241183/gkk-grodzisk-mazowiecki-mks-ochota-
+ warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241187@wozkosz
+DTSTAMP:20270221T093000Z
+DTSTART:20270221T093000Z
+DTEND:20270221T110000Z
+SUMMARY:uks LA BASKET Warszawa - GKK Grodzisk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241187/uks-la-basket-warsz
+ awa-gkk-grodzisk-mazowiecki
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241188@wozkosz
+DTSTAMP:20270309T171500Z
+DTSTART:20270309T171500Z
+DTEND:20270309T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241188/gkk-grodzisk-mazowiecki-mks-pruszko
+ w
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241192@wozkosz
+DTSTAMP:20270316T171500Z
+DTSTART:20270316T171500Z
+DTEND:20270316T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241192/gkk-grodzisk-mazowiecki-lajkers
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241195@wozkosz
+DTSTAMP:20270402T164500Z
+DTSTART:20270402T164500Z
+DTEND:20270402T181500Z
+SUMMARY:MKS Ochota Warszawa - GKK Grodzisk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241195/mks-ochota-warszawa-g
+ kk-grodzisk-mazowiecki
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241199@wozkosz
+DTSTAMP:20270420T161500Z
+DTSTART:20270420T161500Z
+DTEND:20270420T174500Z
+SUMMARY:GKK Grodzisk Mazowiecki - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241199/gkk-grodzisk-mazowiecki-uks-la-bask
+ et-warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241200@wozkosz
+DTSTAMP:20270422T150000Z
+DTSTART:20270422T150000Z
+DTEND:20270422T163000Z
+SUMMARY:MKS Pruszków - GKK Grodzisk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241200/mks-pruszkow-gkk-grodzisk-m
+ azowiecki
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
 END:VCALENDAR

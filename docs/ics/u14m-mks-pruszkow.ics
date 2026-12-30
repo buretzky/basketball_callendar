@@ -93,4 +93,113 @@ SUMMARY:MKS Pruszków - Wisła Płock Basketball
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/235991/mks-pruszkow-wisl
  a-plock-basketball
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241179@wozkosz
+DTSTAMP:20270110T173000Z
+DTSTART:20270110T173000Z
+DTEND:20270110T190000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/241179/akademia-koszykowki-warriors-warszawa-mk
+ s-pruszkow
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241182@wozkosz
+DTSTAMP:20270124T093000Z
+DTSTART:20270124T093000Z
+DTEND:20270124T110000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241182/uks-la-basket-warsz
+ awa-mks-pruszkow
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241185@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) Lajkers - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241185/lajkers-mks-pruszkow
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241188@wozkosz
+DTSTAMP:20270309T171500Z
+DTSTART:20270309T171500Z
+DTEND:20270309T184500Z
+SUMMARY:GKK Grodzisk Mazowiecki - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241188/gkk-grodzisk-mazowiecki-mks-pruszko
+ w
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241191@wozkosz
+DTSTAMP:20270311T160000Z
+DTSTART:20270311T160000Z
+DTEND:20270311T173000Z
+SUMMARY:MKS Pruszków - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241191/mks-pruszkow-akademia-koszy
+ kowki-warriors-warszawa
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241194@wozkosz
+DTSTAMP:20270401T150000Z
+DTSTART:20270401T150000Z
+DTEND:20270401T163000Z
+SUMMARY:MKS Pruszków - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241194/mks-pruszkow-uks-la-basket-
+ warszawa
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241197@wozkosz
+DTSTAMP:20270415T150000Z
+DTSTART:20270415T150000Z
+DTEND:20270415T163000Z
+SUMMARY:MKS Pruszków - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241197/mks-pruszkow-lajkers
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241200@wozkosz
+DTSTAMP:20270422T150000Z
+DTSTART:20270422T150000Z
+DTEND:20270422T163000Z
+SUMMARY:MKS Pruszków - GKK Grodzisk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241200/mks-pruszkow-gkk-grodzisk-m
+ azowiecki
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
 END:VCALENDAR

@@ -102,4 +102,116 @@ SUMMARY:uks LA BASKET Warszawa - Warsaw Basketball Select
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236021/uks-la-basket-war
  szawa-warsaw-basketball-select
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241181@wozkosz
+DTSTAMP:20270108T174500Z
+DTSTART:20270108T174500Z
+DTEND:20270108T191500Z
+SUMMARY:MKS Ochota Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Mi%C4%9
+ 9dzyszkolny+O%C5%9Brodek+Sportowy+nr+7%2C+ul.+Geodet%C3%B3w+1%2C+02-396+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/241181/mks-ochota-warszawa-u
+ ks-la-basket-warszawa
+LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
+  Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241182@wozkosz
+DTSTAMP:20270124T093000Z
+DTSTART:20270124T093000Z
+DTEND:20270124T110000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Pruszków
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241182/uks-la-basket-warsz
+ awa-mks-pruszkow
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241187@wozkosz
+DTSTAMP:20270221T093000Z
+DTSTART:20270221T093000Z
+DTEND:20270221T110000Z
+SUMMARY:uks LA BASKET Warszawa - GKK Grodzisk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241187/uks-la-basket-warsz
+ awa-gkk-grodzisk-mazowiecki
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241189@wozkosz
+DTSTAMP:20270307T173000Z
+DTSTART:20270307T173000Z
+DTEND:20270307T190000Z
+SUMMARY:Akademia Koszykówki Warriors Warszawa - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+pr
+ zy+szkole+SP+88+w+Warszawie%2C+Radarowa+4b%2C+02-137+Warszawa
+Szczegóły
+ : https://wozkosz.pl/mecz/241189/akademia-koszykowki-warriors-warszawa-uk
+ s-la-basket-warszawa
+LOCATION:Hala przy szkole SP 88 w Warszawie\, Radarowa 4b\, 02-137 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241193@wozkosz
+DTSTAMP:20270314T093000Z
+DTSTART:20270314T093000Z
+DTEND:20270314T110000Z
+SUMMARY:uks LA BASKET Warszawa - MKS Ochota Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241193/uks-la-basket-warsz
+ awa-mks-ochota-warszawa
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241194@wozkosz
+DTSTAMP:20270401T150000Z
+DTSTART:20270401T150000Z
+DTEND:20270401T163000Z
+SUMMARY:MKS Pruszków - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
+ Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
+ w
+Szczegóły: https://wozkosz.pl/mecz/241194/mks-pruszkow-uks-la-basket-
+ warszawa
+LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241199@wozkosz
+DTSTAMP:20270420T161500Z
+DTSTART:20270420T161500Z
+DTEND:20270420T174500Z
+SUMMARY:GKK Grodzisk Mazowiecki - uks LA BASKET Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
+ ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
+Szczeg
+ óły: https://wozkosz.pl/mecz/241199/gkk-grodzisk-mazowiecki-uks-la-bask
+ et-warszawa
+LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
+ wiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241201@wozkosz
+DTSTAMP:20270425T083000Z
+DTSTART:20270425T083000Z
+DTEND:20270425T100000Z
+SUMMARY:uks LA BASKET Warszawa - Akademia Koszykówki Warriors Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=SP+nr+1
+ 18+im.+Przyjaci%C3%B3%C5%82+Mazowsza%2C+ul.+My%C5%9Bliborska+25%2C+03-185
+ +Warszawa
+Szczegóły: https://wozkosz.pl/mecz/241201/uks-la-basket-warsz
+ awa-akademia-koszykowki-warriors-warszawa
+LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
+ 85 Warszawa
+END:VEVENT
 END:VCALENDAR
