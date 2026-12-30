@@ -75,4 +75,167 @@ SUMMARY:KKS RedCity Żyrardów - Warsaw Basketball Select
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234258/kks-redcity-zyrar
  dow-warsaw-basketball-select
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241282@wozkosz
+DTSTAMP:20270109T113000Z
+DTSTART:20270109T113000Z
+DTEND:20270109T130000Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+gi
+ mnastyczna+SP+16%2C+ul.+Wilczy+D%C3%B3%C5%82+4%2C+02-798+Warszawa
+Szczeg
+ óły: https://wozkosz.pl/mecz/241282/uks-kabacka-akademia-koszykowki-war
+ saw-basketball-select
+LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241287@wozkosz
+DTSTAMP:20270116T230000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - CarGlass Akademi
+ a Koszykówki HydroTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241287/warsaw-basketball-select-carglass
+ -akademia-koszykowki-hydrotruck-ii-radom
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241291@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) Lajkers - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241291/lajkers-warsaw-basketball-select
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241294@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - GDS Wilki Radzym
+ in
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241294/warsaw-basketball-select-gds-wilk
+ i-radzymin
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241300@wozkosz
+DTSTAMP:20270228T120000Z
+DTSTART:20270228T120000Z
+DTEND:20270228T133000Z
+SUMMARY:SKS Basket Siedlce - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+I+
+ LO+im.+B.+Prusa%2C+Floria%C5%84ska+10%2C+08-110+Siedlce
+Szczegóły: http
+ s://wozkosz.pl/mecz/241300/sks-basket-siedlce-warsaw-basketball-select
+LOCATION:Hala I LO im. B. Prusa\, Floriańska 10\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241301@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - Warsaw Basketb
+ all Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241301/sokol-ostrow-mazowiecka-warsaw-bask
+ etball-select
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241306@wozkosz
+DTSTAMP:20270313T230000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - UKS Kabacka Akad
+ emia Koszykówki
+DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/241306/warsaw-basketball
+ -select-uks-kabacka-akademia-koszykowki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241311@wozkosz
+DTSTAMP:20270404T110000Z
+DTSTART:20270404T110000Z
+DTEND:20270404T123000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Warsaw Basket
+ ball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241311/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-warsaw-basketball-select
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241315@wozkosz
+DTSTAMP:20270417T220000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241315/warsaw-basketball-select-lajkers
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241318@wozkosz
+DTSTAMP:20270424T133000Z
+DTSTART:20270424T133000Z
+DTEND:20270424T150000Z
+SUMMARY:GDS Wilki Radzymin - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241318/gds-w
+ ilki-radzymin-warsaw-basketball-select
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241324@wozkosz
+DTSTAMP:20270508T220000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - SKS Basket Siedl
+ ce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241324/warsaw-basketball-select-sks-bask
+ et-siedlce
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241325@wozkosz
+DTSTAMP:20270522T220000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Sokół Ostrów 
+ Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241325/warsaw-basketball-select-sokol-os
+ trow-mazowiecka
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
 END:VCALENDAR

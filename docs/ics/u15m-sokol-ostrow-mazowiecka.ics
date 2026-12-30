@@ -57,4 +57,170 @@ SUMMARY:KKS Polonia Warszawa - Sokół Ostrów Mazowiecka
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234167/kks-polonia-warsz
  awa-sokol-ostrow-mazowiecka
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241281@wozkosz
+DTSTAMP:20270109T111500Z
+DTSTART:20270109T111500Z
+DTEND:20270109T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - Sokół Ostrów Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/241281/uks-gim-92-ursynow-warszawa-sokol-ostrow-mazow
+ iecka
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241285@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - GDS Wilki Radz
+ ymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241285/sokol-ostrow-mazowiecka-gds-wilki-r
+ adzymin
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241289@wozkosz
+DTSTAMP:20270123T113000Z
+DTSTART:20270123T113000Z
+DTEND:20270123T130000Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - Sokół Ostrów Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+gi
+ mnastyczna+SP+16%2C+ul.+Wilczy+D%C3%B3%C5%82+4%2C+02-798+Warszawa
+Szczeg
+ óły: https://wozkosz.pl/mecz/241289/uks-kabacka-akademia-koszykowki-sok
+ ol-ostrow-mazowiecka
+LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241293@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - SKS Basket Sie
+ dlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241293/sokol-ostrow-mazowiecka-sks-basket-
+ siedlce
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241297@wozkosz
+DTSTAMP:20270228T120000Z
+DTSTART:20270228T120000Z
+DTEND:20270228T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Sokół Ostr
+ ów Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241297/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-sokol-ostrow-mazowiecka
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241301@wozkosz
+DTSTAMP:20270305T230000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - Warsaw Basketb
+ all Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241301/sokol-ostrow-mazowiecka-warsaw-bask
+ etball-select
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241305@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - UKS GIM 92 Urs
+ ynów Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241305/sokol-ostrow-mazowiecka-uks-gim-92-
+ ursynow-warszawa
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241309@wozkosz
+DTSTAMP:20270403T133000Z
+DTSTART:20270403T133000Z
+DTEND:20270403T150000Z
+SUMMARY:GDS Wilki Radzymin - Sokół Ostrów Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241309/gds-w
+ ilki-radzymin-sokol-ostrow-mazowiecka
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241313@wozkosz
+DTSTAMP:20270416T220000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - UKS Kabacka Ak
+ ademia Koszykówki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241313/sokol-ostrow-mazowiecka-uks-kabacka
+ -akademia-koszykowki
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241317@wozkosz
+DTSTAMP:20270425T110000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T123000Z
+SUMMARY:SKS Basket Siedlce - Sokół Ostrów Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+I+
+ LO+im.+B.+Prusa%2C+Floria%C5%84ska+10%2C+08-110+Siedlce
+Szczegóły: http
+ s://wozkosz.pl/mecz/241317/sks-basket-siedlce-sokol-ostrow-mazowiecka
+LOCATION:Hala I LO im. B. Prusa\, Floriańska 10\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241321@wozkosz
+DTSTAMP:20270507T220000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - CarGlass Akade
+ mia Koszykówki HydroTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241321/sokol-ostrow-mazowiecka-carglass-ak
+ ademia-koszykowki-hydrotruck-ii-radom
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241325@wozkosz
+DTSTAMP:20270522T220000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Sokół Ostrów 
+ Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241325/warsaw-basketball-select-sokol-os
+ trow-mazowiecka
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
 END:VCALENDAR

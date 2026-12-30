@@ -95,4 +95,166 @@ SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - GDS Wilki Rad
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234196/carglass-akademia
  -koszykowki-hydrotruck-ii-radom-gds-wilki-radzymin
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241284@wozkosz
+DTSTAMP:20270108T230000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:(godzina nieustalona) Lajkers - GDS Wilki Radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241284/lajkers-gds-wilki-radzymin
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241285@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - GDS Wilki Radz
+ ymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241285/sokol-ostrow-mazowiecka-gds-wilki-r
+ adzymin
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241292@wozkosz
+DTSTAMP:20270123T143000Z
+DTSTART:20270123T143000Z
+DTEND:20270123T160000Z
+SUMMARY:GDS Wilki Radzymin - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241292/gds-w
+ ilki-radzymin-sks-basket-siedlce
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241294@wozkosz
+DTSTAMP:20270220T230000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - GDS Wilki Radzym
+ in
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241294/warsaw-basketball-select-gds-wilk
+ i-radzymin
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241299@wozkosz
+DTSTAMP:20270227T143000Z
+DTSTART:20270227T143000Z
+DTEND:20270227T160000Z
+SUMMARY:GDS Wilki Radzymin - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241299/gds-w
+ ilki-radzymin-uks-gim-92-ursynow-warszawa
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241303@wozkosz
+DTSTAMP:20270306T113000Z
+DTSTART:20270306T113000Z
+DTEND:20270306T130000Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - GDS Wilki Radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+gi
+ mnastyczna+SP+16%2C+ul.+Wilczy+D%C3%B3%C5%82+4%2C+02-798+Warszawa
+Szczeg
+ óły: https://wozkosz.pl/mecz/241303/uks-kabacka-akademia-koszykowki-gds
+ -wilki-radzymin
+LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241308@wozkosz
+DTSTAMP:20270313T143000Z
+DTSTART:20270313T143000Z
+DTEND:20270313T160000Z
+SUMMARY:GDS Wilki Radzymin - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241308/gds-w
+ ilki-radzymin-lajkers
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241309@wozkosz
+DTSTAMP:20270403T133000Z
+DTSTART:20270403T133000Z
+DTEND:20270403T150000Z
+SUMMARY:GDS Wilki Radzymin - Sokół Ostrów Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241309/gds-w
+ ilki-radzymin-sokol-ostrow-mazowiecka
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241316@wozkosz
+DTSTAMP:20270418T110000Z
+DTSTART:20270418T110000Z
+DTEND:20270418T123000Z
+SUMMARY:SKS Basket Siedlce - GDS Wilki Radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+I+
+ LO+im.+B.+Prusa%2C+Floria%C5%84ska+10%2C+08-110+Siedlce
+Szczegóły: http
+ s://wozkosz.pl/mecz/241316/sks-basket-siedlce-gds-wilki-radzymin
+LOCATION:Hala I LO im. B. Prusa\, Floriańska 10\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241318@wozkosz
+DTSTAMP:20270424T133000Z
+DTSTART:20270424T133000Z
+DTEND:20270424T150000Z
+SUMMARY:GDS Wilki Radzymin - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241318/gds-w
+ ilki-radzymin-warsaw-basketball-select
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241323@wozkosz
+DTSTAMP:20270508T101500Z
+DTSTART:20270508T101500Z
+DTEND:20270508T114500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - GDS Wilki Radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/241323/uks-gim-92-ursynow-warszawa-gds-wilki-radzymin
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241327@wozkosz
+DTSTAMP:20270522T133000Z
+DTSTART:20270522T133000Z
+DTEND:20270522T150000Z
+SUMMARY:GDS Wilki Radzymin - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241327/gds-w
+ ilki-radzymin-uks-kabacka-akademia-koszykowki
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
 END:VCALENDAR

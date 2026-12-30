@@ -57,4 +57,155 @@ SUMMARY:KKS Polonia Warszawa - Lajkers
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234165/kks-polonia-warsz
  awa-lajkers
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241284@wozkosz
+DTSTAMP:20270108T230000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:(godzina nieustalona) Lajkers - GDS Wilki Radzymin
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241284/lajkers-gds-wilki-radzymin
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241286@wozkosz
+DTSTAMP:20270117T120000Z
+DTSTART:20270117T120000Z
+DTEND:20270117T133000Z
+SUMMARY:SKS Basket Siedlce - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+I+
+ LO+im.+B.+Prusa%2C+Floria%C5%84ska+10%2C+08-110+Siedlce
+Szczegóły: http
+ s://wozkosz.pl/mecz/241286/sks-basket-siedlce-lajkers
+LOCATION:Hala I LO im. B. Prusa\, Floriańska 10\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241291@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) Lajkers - Warsaw Basketball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241291/lajkers-warsaw-basketball-select
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241295@wozkosz
+DTSTAMP:20270220T111500Z
+DTSTART:20270220T111500Z
+DTEND:20270220T124500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/241295/uks-gim-92-ursynow-warszawa-lajkers
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241298@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) Lajkers - UKS Kabacka Akademia Koszykówki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241298/lajkers-uks-kabacka-akademia-koszykowki
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241304@wozkosz
+DTSTAMP:20270307T120000Z
+DTSTART:20270307T120000Z
+DTEND:20270307T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241304/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-lajkers
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241308@wozkosz
+DTSTAMP:20270313T143000Z
+DTSTART:20270313T143000Z
+DTEND:20270313T160000Z
+SUMMARY:GDS Wilki Radzymin - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+przy+SP+nr+1%2C+ul.+11+Listopada+2+%28wej%C5%9Bcie+od+ul+S.Batoreg
+ o%29%2C+05-250+Radzymin
+Szczegóły: https://wozkosz.pl/mecz/241308/gds-w
+ ilki-radzymin-lajkers
+LOCATION:Hala Sportowa przy SP nr 1\, ul. 11 Listopada 2 (wejście od ul 
+ S.Batorego)\, 05-250 Radzymin
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241310@wozkosz
+DTSTAMP:20270402T220000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:(godzina nieustalona) Lajkers - SKS Basket Siedlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241310/lajkers-sks-basket-siedlce
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241315@wozkosz
+DTSTAMP:20270417T220000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241315/warsaw-basketball-select-lajkers
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241319@wozkosz
+DTSTAMP:20270423T220000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:(godzina nieustalona) Lajkers - UKS GIM 92 Ursynów Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241319/lajkers-uks-gim-92-ursynow-warszawa
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241322@wozkosz
+DTSTAMP:20270508T103000Z
+DTSTART:20270508T103000Z
+DTEND:20270508T120000Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+gi
+ mnastyczna+SP+16%2C+ul.+Wilczy+D%C3%B3%C5%82+4%2C+02-798+Warszawa
+Szczeg
+ óły: https://wozkosz.pl/mecz/241322/uks-kabacka-akademia-koszykowki-laj
+ kers
+LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241328@wozkosz
+DTSTAMP:20270521T220000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:(godzina nieustalona) Lajkers - CarGlass Akademia Koszykówki Hyd
+ roTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241328/lajkers-carglass-akademia-koszykowki-hydrotruck-ii-radom
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
 END:VCALENDAR

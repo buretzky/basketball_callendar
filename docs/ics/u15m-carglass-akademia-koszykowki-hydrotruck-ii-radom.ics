@@ -103,4 +103,177 @@ SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - GDS Wilki Rad
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234196/carglass-akademia
  -koszykowki-hydrotruck-ii-radom-gds-wilki-radzymin
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241283@wozkosz
+DTSTAMP:20270110T120000Z
+DTSTART:20270110T120000Z
+DTEND:20270110T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - SKS Basket Si
+ edlce
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241283/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-sks-basket-siedlce
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241287@wozkosz
+DTSTAMP:20270116T230000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:(godzina nieustalona) Warsaw Basketball Select - CarGlass Akademi
+ a Koszykówki HydroTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/241287/warsaw-basketball-select-carglass
+ -akademia-koszykowki-hydrotruck-ii-radom
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241290@wozkosz
+DTSTAMP:20270124T120000Z
+DTSTART:20270124T120000Z
+DTEND:20270124T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - UKS GIM 92 Ur
+ synów Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241290/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-uks-gim-92-ursynow-warszawa
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241296@wozkosz
+DTSTAMP:20270220T113000Z
+DTSTART:20270220T113000Z
+DTEND:20270220T130000Z
+SUMMARY:UKS Kabacka Akademia Koszykówki - CarGlass Akademia Koszykówki 
+ HydroTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+gi
+ mnastyczna+SP+16%2C+ul.+Wilczy+D%C3%B3%C5%82+4%2C+02-798+Warszawa
+Szczeg
+ óły: https://wozkosz.pl/mecz/241296/uks-kabacka-akademia-koszykowki-car
+ glass-akademia-koszykowki-hydrotruck-ii-radom
+LOCATION:Sala gimnastyczna SP 16\, ul. Wilczy Dół 4\, 02-798 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241297@wozkosz
+DTSTAMP:20270228T120000Z
+DTSTART:20270228T120000Z
+DTEND:20270228T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Sokół Ostr
+ ów Mazowiecka
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241297/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-sokol-ostrow-mazowiecka
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241304@wozkosz
+DTSTAMP:20270307T120000Z
+DTSTART:20270307T120000Z
+DTEND:20270307T133000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Lajkers
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241304/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-lajkers
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241307@wozkosz
+DTSTAMP:20270314T120000Z
+DTSTART:20270314T120000Z
+DTEND:20270314T133000Z
+SUMMARY:SKS Basket Siedlce - CarGlass Akademia Koszykówki HydroTruck II 
+ Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+I+
+ LO+im.+B.+Prusa%2C+Floria%C5%84ska+10%2C+08-110+Siedlce
+Szczegóły: http
+ s://wozkosz.pl/mecz/241307/sks-basket-siedlce-carglass-akademia-koszykowk
+ i-hydrotruck-ii-radom
+LOCATION:Hala I LO im. B. Prusa\, Floriańska 10\, 08-110 Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241311@wozkosz
+DTSTAMP:20270404T110000Z
+DTSTART:20270404T110000Z
+DTEND:20270404T123000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - Warsaw Basket
+ ball Select
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241311/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-warsaw-basketball-select
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241314@wozkosz
+DTSTAMP:20270417T101500Z
+DTSTART:20270417T101500Z
+DTEND:20270417T114500Z
+SUMMARY:UKS GIM 92 Ursynów Warszawa - CarGlass Akademia Koszykówki Hydr
+ oTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+SP+nr+303%2C+ul.+Koncertowa+4%2C+02-784+Warszawa
+Szczegóły: http
+ s://wozkosz.pl/mecz/241314/uks-gim-92-ursynow-warszawa-carglass-akademia-
+ koszykowki-hydrotruck-ii-radom
+LOCATION:Hala Sportowa SP nr 303\, ul. Koncertowa 4\, 02-784 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241320@wozkosz
+DTSTAMP:20270425T110000Z
+DTSTART:20270425T110000Z
+DTEND:20270425T123000Z
+SUMMARY:CarGlass Akademia Koszykówki HydroTruck II Radom - UKS Kabacka A
+ kademia Koszykówki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
+ 33+im.+Kawaler%C3%B3w+Orderu+U%C5%9Bmiechu%2C+ul.+Kolberga+5%2C+26-615+Ra
+ dom
+Szczegóły: https://wozkosz.pl/mecz/241320/carglass-akademia-koszyko
+ wki-hydrotruck-ii-radom-uks-kabacka-akademia-koszykowki
+LOCATION:PSP nr 33 im. Kawalerów Orderu Uśmiechu\, ul. Kolberga 5\, 26-
+ 615 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241321@wozkosz
+DTSTAMP:20270507T220000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:(godzina nieustalona) Sokół Ostrów Mazowiecka - CarGlass Akade
+ mia Koszykówki HydroTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Po
+ wiatowa+LO%2C+Ko%C5%9Bciuszki+36%2C+07-300+Ostr%C3%B3w+Mazowiecka
+Szczeg
+ óły: https://wozkosz.pl/mecz/241321/sokol-ostrow-mazowiecka-carglass-ak
+ ademia-koszykowki-hydrotruck-ii-radom
+LOCATION:Hala Powiatowa LO\, Kościuszki 36\, 07-300 Ostrów Mazowiecka
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241328@wozkosz
+DTSTAMP:20270521T220000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:(godzina nieustalona) Lajkers - CarGlass Akademia Koszykówki Hyd
+ roTruck II Radom
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=GOSiR%2
+ C+ul.+Sikorskiego+20%2C+05-500+Piaseczno
+Szczegóły: https://wozkosz.pl/
+ mecz/241328/lajkers-carglass-akademia-koszykowki-hydrotruck-ii-radom
+LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
+END:VEVENT
 END:VCALENDAR
