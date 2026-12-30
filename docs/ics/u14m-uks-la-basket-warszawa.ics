@@ -188,9 +188,9 @@ LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241199@wozkosz
-DTSTAMP:20270420T161500Z
-DTSTART:20270420T161500Z
-DTEND:20270420T174500Z
+DTSTAMP:20270420T163000Z
+DTSTART:20270420T163000Z
+DTEND:20270420T180000Z
 SUMMARY:GKK Grodzisk Mazowiecki - uks LA BASKET Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
  ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki

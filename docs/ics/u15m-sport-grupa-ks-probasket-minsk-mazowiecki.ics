@@ -95,4 +95,90 @@ SUMMARY:AZS UW-MBA Warszawa - Sport Grupa KS Probasket Mińsk Mazowiecki
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234197/azs-uw-mba-warsza
  wa-sport-grupa-ks-probasket-minsk-mazowiecki
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241330@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa II - Sport Grupa KS Pro
+ basket Mińsk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241330/wawerriors-warszawa-ii-sport-grupa-ks-probasket
+ -minsk-mazowiecki
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241334@wozkosz
+DTSTAMP:20270220T160000Z
+DTSTART:20270220T160000Z
+DTEND:20270220T173000Z
+SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - Legia Basket Schools
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/241334/sport-grup
+ a-ks-probasket-minsk-mazowiecki-legia-basket-schools
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241335@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa Orange -
+  Sport Grupa KS Probasket Mińsk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241335/akademia-mlodych-dzikow-warszawa-orange-s
+ port-grupa-ks-probasket-minsk-mazowiecki
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241338@wozkosz
+DTSTAMP:20270306T160000Z
+DTSTART:20270306T160000Z
+DTEND:20270306T173000Z
+SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - Wawerriors Warszawa 
+ II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/241338/sport-grup
+ a-ks-probasket-minsk-mazowiecki-wawerriors-warszawa-ii
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241342@wozkosz
+DTSTAMP:20270403T170000Z
+DTSTART:20270403T170000Z
+DTEND:20270403T183000Z
+SUMMARY:Legia Basket Schools - Sport Grupa KS Probasket Mińsk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/241342/legia-basket-schools-spo
+ rt-grupa-ks-probasket-minsk-mazowiecki
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241343@wozkosz
+DTSTAMP:20270417T150000Z
+DTSTART:20270417T150000Z
+DTEND:20270417T163000Z
+SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - Akademia Młodych Dz
+ ików Warszawa Orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/241343/sport-grup
+ a-ks-probasket-minsk-mazowiecki-akademia-mlodych-dzikow-warszawa-orange
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
+END:VEVENT
 END:VCALENDAR

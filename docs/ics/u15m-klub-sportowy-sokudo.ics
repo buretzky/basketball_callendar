@@ -95,4 +95,89 @@ SUMMARY:MUKS Piaseczno - Klub Sportowy SOKUDO
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234198/muks-piaseczno-kl
  ub-sportowy-sokudo
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241329@wozkosz
+DTSTAMP:20270115T230000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:(godzina nieustalona) Klub Sportowy SOKUDO - Legia Basket Schools
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Zespo%C5%82u+Szk%C3%B3%C5%82+Nr+2%2C+Pu%C5%82askiego+7%2C+05-400+O
+ twock
+Szczegóły: https://wozkosz.pl/mecz/241329/klub-sportowy-sokudo-le
+ gia-basket-schools
+LOCATION:Hala Sportowa Zespołu Szkół Nr 2\, Pułaskiego 7\, 05-400 Otw
+ ock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241332@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa Orange -
+  Klub Sportowy SOKUDO
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241332/akademia-mlodych-dzikow-warszawa-orange-k
+ lub-sportowy-sokudo
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241336@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) Klub Sportowy SOKUDO - Wawerriors Warszawa 
+ II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Zespo%C5%82u+Szk%C3%B3%C5%82+Nr+2%2C+Pu%C5%82askiego+7%2C+05-400+O
+ twock
+Szczegóły: https://wozkosz.pl/mecz/241336/klub-sportowy-sokudo-wa
+ werriors-warszawa-ii
+LOCATION:Hala Sportowa Zespołu Szkół Nr 2\, Pułaskiego 7\, 05-400 Otw
+ ock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241337@wozkosz
+DTSTAMP:20270306T180000Z
+DTSTART:20270306T180000Z
+DTEND:20270306T193000Z
+SUMMARY:Legia Basket Schools - Klub Sportowy SOKUDO
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+XX
+ I+LO+im.+Hugo+Ko%C5%82%C5%82%C4%85taja%2C+Gr%C3%B3jecka+93%2C+02-101+Wars
+ zawa
+Szczegóły: https://wozkosz.pl/mecz/241337/legia-basket-schools-klu
+ b-sportowy-sokudo
+LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
+ wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241340@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) Klub Sportowy SOKUDO - Akademia Młodych Dz
+ ików Warszawa Orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Zespo%C5%82u+Szk%C3%B3%C5%82+Nr+2%2C+Pu%C5%82askiego+7%2C+05-400+O
+ twock
+Szczegóły: https://wozkosz.pl/mecz/241340/klub-sportowy-sokudo-ak
+ ademia-mlodych-dzikow-warszawa-orange
+LOCATION:Hala Sportowa Zespołu Szkół Nr 2\, Pułaskiego 7\, 05-400 Otw
+ ock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241344@wozkosz
+DTSTAMP:20270416T220000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa II - Klub Sportowy SOKU
+ DO
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241344/wawerriors-warszawa-ii-klub-sportowy-sokudo
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
 END:VCALENDAR

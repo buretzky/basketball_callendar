@@ -89,9 +89,9 @@ LOCATION:GOSiR\, ul. Sikorskiego 20\, 05-500 Piaseczno
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241183@wozkosz
-DTSTAMP:20270126T171500Z
-DTSTART:20270126T171500Z
-DTEND:20270126T184500Z
+DTSTAMP:20270126T173000Z
+DTSTART:20270126T173000Z
+DTEND:20270126T190000Z
 SUMMARY:GKK Grodzisk Mazowiecki - MKS Ochota Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
  ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
@@ -117,9 +117,9 @@ LOCATION:SP nr 118 im. Przyjaciół Mazowsza\, ul. Myśliborska 25\, 03-1
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241188@wozkosz
-DTSTAMP:20270309T171500Z
-DTSTART:20270309T171500Z
-DTEND:20270309T184500Z
+DTSTAMP:20270309T173000Z
+DTSTART:20270309T173000Z
+DTEND:20270309T190000Z
 SUMMARY:GKK Grodzisk Mazowiecki - MKS Pruszków
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
  ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
@@ -131,9 +131,9 @@ LOCATION:Grodziska Hala Sportowa\, ul. Westfala 3A\, 05-825 Grodzisk Mazo
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241192@wozkosz
-DTSTAMP:20270316T171500Z
-DTSTART:20270316T171500Z
-DTEND:20270316T184500Z
+DTSTAMP:20270316T173000Z
+DTSTART:20270316T173000Z
+DTEND:20270316T190000Z
 SUMMARY:GKK Grodzisk Mazowiecki - Lajkers
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
  ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
@@ -158,9 +158,9 @@ LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241199@wozkosz
-DTSTAMP:20270420T161500Z
-DTSTART:20270420T161500Z
-DTEND:20270420T174500Z
+DTSTAMP:20270420T163000Z
+DTSTART:20270420T163000Z
+DTEND:20270420T180000Z
 SUMMARY:GKK Grodzisk Mazowiecki - uks LA BASKET Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
  ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki

@@ -107,15 +107,15 @@ LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240557@wozkosz
-DTSTAMP:20270124T090000Z
-DTSTART:20270124T090000Z
-DTEND:20270124T103000Z
-SUMMARY:MKS Pruszków - Warsaw Basketball Elite
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Pruszków
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
  Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
  w
-Szczegóły: https://wozkosz.pl/mecz/240557/mks-pruszkow-warsaw-basketb
- all-elite
+Szczegóły: https://wozkosz.pl/mecz/240557/warsaw-basketball-elite-mks
+ -pruszkow
 LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
  ów
 END:VEVENT
@@ -148,15 +148,15 @@ LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240566@wozkosz
-DTSTAMP:20270305T230000Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
-SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Pruszków
+DTSTAMP:20270307T090000Z
+DTSTART:20270307T090000Z
+DTEND:20270307T103000Z
+SUMMARY:MKS Pruszków - Warsaw Basketball Elite
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
  CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
 Szcz
- egóły: https://wozkosz.pl/mecz/240566/warsaw-basketball-elite-mks-prusz
- kow
+ egóły: https://wozkosz.pl/mecz/240566/mks-pruszkow-warsaw-basketball-el
+ ite
 LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
  szawa
 END:VEVENT

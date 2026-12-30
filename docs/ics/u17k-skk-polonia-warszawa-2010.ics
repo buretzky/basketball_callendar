@@ -79,15 +79,15 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233655/skk-polonia-warsz
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240551@wozkosz
-DTSTAMP:20270110T090000Z
-DTSTART:20270110T090000Z
-DTEND:20270110T103000Z
-SUMMARY:MKS Pruszków - SKK Polonia Warszawa 2010
+DTSTAMP:20270109T090000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T103000Z
+SUMMARY:SKK Polonia Warszawa 2010 - MKS Pruszków
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
  Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
  w
-Szczegóły: https://wozkosz.pl/mecz/240551/mks-pruszkow-skk-polonia-wa
- rszawa-2010
+Szczegóły: https://wozkosz.pl/mecz/240551/skk-polonia-warszawa-2010-m
+ ks-pruszkow
 LOCATION:LO im. Tadeusza Kościuszki\, ul. Kościuszki 38\, 05-800 Pruszk
  ów
 END:VEVENT
@@ -118,14 +118,14 @@ LOCATION:OSiR Huragan\, ul. Korsaka 4\, 05-200 Wołomin
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240560@wozkosz
-DTSTAMP:20270220T090000Z
-DTSTART:20270220T090000Z
-DTEND:20270220T103000Z
-SUMMARY:SKK Polonia Warszawa 2010 - MKS Pruszków
+DTSTAMP:20270221T090000Z
+DTSTART:20270221T090000Z
+DTEND:20270221T103000Z
+SUMMARY:MKS Pruszków - SKK Polonia Warszawa 2010
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sz
  kolna%2C+Konwiktorska+5%2F7%2C+00-219+Warszawa
 Szczegóły: https://wozko
- sz.pl/mecz/240560/skk-polonia-warszawa-2010-mks-pruszkow
+ sz.pl/mecz/240560/mks-pruszkow-skk-polonia-warszawa-2010
 LOCATION:Hala Szkolna\, Konwiktorska 5/7\, 00-219 Warszawa
 END:VEVENT
 BEGIN:VEVENT

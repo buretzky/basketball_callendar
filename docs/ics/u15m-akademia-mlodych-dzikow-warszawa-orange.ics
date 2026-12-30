@@ -97,4 +97,90 @@ SUMMARY:Akademia Młodych Dzików Warszawa Orange - UKS Kabacka Akademia
 DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234226/akademia-mlodych-
  dzikow-warszawa-orange-uks-kabacka-akademia-koszykowki
 END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241332@wozkosz
+DTSTAMP:20270122T230000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa Orange -
+  Klub Sportowy SOKUDO
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241332/akademia-mlodych-dzikow-warszawa-orange-k
+ lub-sportowy-sokudo
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241333@wozkosz
+DTSTAMP:20270219T230000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:(godzina nieustalona) Wawerriors Warszawa II - Akademia Młodych 
+ Dzików Warszawa Orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+sp
+ ortowa+SP124%2C+Bartoszycka+45%2F47%2C+04-761+Warszawa
+Szczegóły: https
+ ://wozkosz.pl/mecz/241333/wawerriors-warszawa-ii-akademia-mlodych-dzikow-
+ warszawa-orange
+LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241335@wozkosz
+DTSTAMP:20270226T230000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa Orange -
+  Sport Grupa KS Probasket Mińsk Mazowiecki
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241335/akademia-mlodych-dzikow-warszawa-orange-s
+ port-grupa-ks-probasket-minsk-mazowiecki
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241340@wozkosz
+DTSTAMP:20270312T230000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:(godzina nieustalona) Klub Sportowy SOKUDO - Akademia Młodych Dz
+ ików Warszawa Orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
+ ortowa+Zespo%C5%82u+Szk%C3%B3%C5%82+Nr+2%2C+Pu%C5%82askiego+7%2C+05-400+O
+ twock
+Szczegóły: https://wozkosz.pl/mecz/241340/klub-sportowy-sokudo-ak
+ ademia-mlodych-dzikow-warszawa-orange
+LOCATION:Hala Sportowa Zespołu Szkół Nr 2\, Pułaskiego 7\, 05-400 Otw
+ ock
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241341@wozkosz
+DTSTAMP:20270402T220000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:(godzina nieustalona) Akademia Młodych Dzików Warszawa Orange -
+  Wawerriors Warszawa II
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+LO
+ +LXIX%2C+ul.+S.+Skar%C5%BCy%C5%84skiego+8%2C+02-377+Warszawa
+Szczegóły:
+  https://wozkosz.pl/mecz/241341/akademia-mlodych-dzikow-warszawa-orange-w
+ awerriors-warszawa-ii
+LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-241343@wozkosz
+DTSTAMP:20270417T150000Z
+DTSTART:20270417T150000Z
+DTEND:20270417T163000Z
+SUMMARY:Sport Grupa KS Probasket Mińsk Mazowiecki - Akademia Młodych Dz
+ ików Warszawa Orange
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Miejskich+nr+1%2C+ul.+Kopernika+9%2C+05-300+Mi%
+ C5%84sk+Mazowiecki
+Szczegóły: https://wozkosz.pl/mecz/241343/sport-grup
+ a-ks-probasket-minsk-mazowiecki-akademia-mlodych-dzikow-warszawa-orange
+LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
+ k Mazowiecki
+END:VEVENT
 END:VCALENDAR

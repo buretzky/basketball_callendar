@@ -91,9 +91,9 @@ LOCATION:Międzyszkolny Ośrodek Sportowy nr 7\, ul. Geodetów 1\, 02-396
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241183@wozkosz
-DTSTAMP:20270126T171500Z
-DTSTART:20270126T171500Z
-DTEND:20270126T184500Z
+DTSTAMP:20270126T173000Z
+DTSTART:20270126T173000Z
+DTEND:20270126T190000Z
 SUMMARY:GKK Grodzisk Mazowiecki - MKS Ochota Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Grodzis
  ka+Hala+Sportowa%2C+ul.+Westfala+3A%2C+05-825+Grodzisk+Mazowiecki
