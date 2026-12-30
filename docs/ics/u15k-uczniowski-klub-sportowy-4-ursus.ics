@@ -63,12 +63,13 @@ DTSTAMP:20270109T150000Z
 DTSTART:20270109T150000Z
 DTEND:20270109T163000Z
 SUMMARY:Uczniowski Klub Sportowy 4 Ursus - Warsaw Basketball Select
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
- ortowa+Szkolna%2C+Zakrzewska+24%2C+00-737+Warszawa
-Szczegóły: https://w
- ozkosz.pl/mecz/240412/uczniowski-klub-sportowy-4-ursus-warsaw-basketball-
- select
-LOCATION:Hala Sportowa Szkolna\, Zakrzewska 24\, 00-737 Warszawa
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240412/uczniowski-klub-sportowy-4-ursus-
+ warsaw-basketball-select
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240407@wozkosz
