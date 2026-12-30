@@ -34,7 +34,7 @@ li{list-style:none;padding:.8rem 0;border-bottom:1px solid var(--line)}ul{paddin
 <button class="btn" id="copy">Kopiuj link do kalendarza</button></details>
 <h2 id="more">Kolejne mecze</h2><ul id="m"></ul></section>
 <p id="msg">Wczytuję drużyny…</p>
-<p>Narzędzie nieoficjalne. Wiążący jest terminarz na <a href="https://wozkosz.pl">wozkosz.pl</a>. Subskrybowany kalendarz może odświeżać się z opóźnieniem.</p>
+<p>Narzędzie nieoficjalne. Wiążący jest terminarz na <a href="https://wozkosz.pl">wozkosz.pl</a>. Dane pobieramy z niego zwykle co 4 godziny (czasem z opóźnieniem), a adresy hal mogą aktualizować się rzadziej. Twój kalendarz w telefonie odświeża się osobno, co może potrwać nawet dobę lub dłużej.</p>
 </main><script>
 const $=i=>document.getElementById(i);let T=[];
 const uniq=a=>[...new Set(a)].sort((x,y)=>x.localeCompare(y,'pl',{numeric:true}));
