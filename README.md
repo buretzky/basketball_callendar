@@ -1,8 +1,8 @@
-# Youth Basketball Match Calendar
+#Basketball Match Calendar - WOZKosz Leagues
 
 An unofficial tool that helps parents keep track of youth basketball games in the WOZKosz league (Warsaw and Mazovia, Poland).
 
-**Live page:** https://buretzky.github.io/basketball_callendar/
+**Live page:** https://buretzky.github.io/basketball_callendar_wozkosz/
 
 ## Features
 - Choose a club, age group and team
