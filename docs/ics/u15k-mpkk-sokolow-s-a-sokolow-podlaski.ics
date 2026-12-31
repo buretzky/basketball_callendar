@@ -76,21 +76,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233534/uks-la-basket-war
  szawa-mpkk-sokolow-s-a-sokolow-podlaski
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-240411@wozkosz
-DTSTAMP:20270108T230000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MPKK Sokołów S.
- A. Sokołów Podlaski
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
- CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
-Szcz
- egóły: https://wozkosz.pl/mecz/240411/warsaw-basketball-elite-mpkk-soko
- low-s-a-sokolow-podlaski
-LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
- szawa
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-240409@wozkosz
 DTSTAMP:20270110T100000Z
 DTSTART:20270110T100000Z
@@ -130,6 +115,20 @@ DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
 Szcz
  egóły: https://wozkosz.pl/mecz/240418/warsaw-basketball-select-mpkk-sok
  olow-s-a-sokolow-podlaski
+LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
+ szawa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-240411@wozkosz
+DTSTAMP:20270124T140000Z
+DTSTART:20270124T140000Z
+DTEND:20270124T153000Z
+SUMMARY:Warsaw Basketball Elite - MPKK Sokołów S.A. Sokołów Podlaski
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
+ CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
+Szcz
+ egóły: https://wozkosz.pl/mecz/240411/warsaw-basketball-elite-mpkk-soko
+ low-s-a-sokolow-podlaski
 LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
  szawa
 END:VEVENT

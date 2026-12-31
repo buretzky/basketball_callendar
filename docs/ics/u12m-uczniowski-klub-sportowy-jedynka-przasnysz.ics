@@ -51,20 +51,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236630/team-tigers-radom
  -uczniowski-klub-sportowy-jedynka-przasnysz
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-236633@wozkosz
-DTSTAMP:20270109T090000Z
-DTSTART:20270109T090000Z
-DTEND:20270109T103000Z
-SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy JEDYNKA Przasny
- sz
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
- +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
-Szczegóły: https://wozkosz.pl/m
- ecz/236633/uks-la-basket-warszawa-uczniowski-klub-sportowy-jedynka-przasn
- ysz
-LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-236628@wozkosz
 DTSTAMP:20270109T180000Z
 DTSTART:20270109T180000Z
@@ -92,5 +78,19 @@ Szczegóły: https://wozkosz.pl/mecz/236637/uczniowski-klub-spor
  towy-jedynka-przasnysz-muks-piaseczno
 LOCATION:HALA SPORTOWA PRZY SP NR1 W PRZASNYSZU\, UL. ŻWIRKI I WIGURY 4\
  , 06-300 PRZASNYSZ
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236633@wozkosz
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T103000Z
+SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy JEDYNKA Przasny
+ sz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236633/uks-la-basket-warszawa-uczniowski-klub-sportowy-jedynka-przasn
+ ysz
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 END:VCALENDAR

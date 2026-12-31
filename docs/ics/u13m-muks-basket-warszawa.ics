@@ -120,20 +120,6 @@ Szczegóły:
 LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-233198@wozkosz
-DTSTAMP:20270117T090000Z
-DTSTART:20270117T090000Z
-DTEND:20270117T103000Z
-SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
- %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
- arszawa
-Szczegóły: https://wozkosz.pl/mecz/233198/muks-basket-warszawa-
- ak-legii-warszawa-sj
-LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
- a
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-233199@wozkosz
 DTSTAMP:20270123T100000Z
 DTSTART:20270123T100000Z
@@ -144,6 +130,20 @@ DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=PSP+nr+
 Szczegóły: https://wozkosz.pl/m
  ecz/233199/mks-piotrowka-radom-muks-basket-warszawa
 LOCATION:PSP nr 3\, ul. Sobieskiego 12\, 26-600 Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233198@wozkosz
+DTSTAMP:20270125T173000Z
+DTSTART:20270125T173000Z
+DTEND:20270125T190000Z
+SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/233198/muks-basket-warszawa-
+ ak-legii-warszawa-sj
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233208@wozkosz

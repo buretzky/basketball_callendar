@@ -50,20 +50,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236631/muks-piaseczno-uk
  s-la-basket-warszawa
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-236633@wozkosz
-DTSTAMP:20270109T090000Z
-DTSTART:20270109T090000Z
-DTEND:20270109T103000Z
-SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy JEDYNKA Przasny
- sz
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
- +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
-Szczegóły: https://wozkosz.pl/m
- ecz/236633/uks-la-basket-warszawa-uczniowski-klub-sportowy-jedynka-przasn
- ysz
-LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-236636@wozkosz
 DTSTAMP:20270116T090000Z
 DTSTART:20270116T090000Z
@@ -76,6 +62,20 @@ Szczegóły: https://wozkosz.pl/mecz/236636/uks-probas
  ket-mosir-minsk-mazowiecki-uks-la-basket-warszawa
 LOCATION:Zespół Szkół Miejskich nr 1\, ul. Kopernika 9\, 05-300 Mińs
  k Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-236633@wozkosz
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T103000Z
+SUMMARY:uks LA BASKET Warszawa - Uczniowski Klub Sportowy JEDYNKA Przasny
+ sz
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Sala+SP
+ +377%2C+ul.+Trocka+4%2C+03-563+Warszawa
+Szczegóły: https://wozkosz.pl/m
+ ecz/236633/uks-la-basket-warszawa-uczniowski-klub-sportowy-jedynka-przasn
+ ysz
+LOCATION:Sala SP 377\, ul. Trocka 4\, 03-563 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-236640@wozkosz

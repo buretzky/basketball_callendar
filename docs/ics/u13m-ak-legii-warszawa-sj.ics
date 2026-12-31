@@ -119,20 +119,6 @@ Szczegóły: https://wozkosz.pl/mecz/233177/uks-bialoleka-warszawa
 LOCATION:Białołęcki Ośrodek Sportu\, Światowida 56\, 03-185 Warszawa
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-233198@wozkosz
-DTSTAMP:20270117T090000Z
-DTSTART:20270117T090000Z
-DTEND:20270117T103000Z
-SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
- %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
- arszawa
-Szczegóły: https://wozkosz.pl/mecz/233198/muks-basket-warszawa-
- ak-legii-warszawa-sj
-LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
- a
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-233200@wozkosz
 DTSTAMP:20270124T153000Z
 DTSTART:20270124T153000Z
@@ -145,6 +131,20 @@ Szczegóły: https://wozkosz.pl/mecz/233200/azs-uw-mba-warszawa-ak-l
  egii-warszawa-sj
 LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
  wa
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233198@wozkosz
+DTSTAMP:20270125T173000Z
+DTSTART:20270125T173000Z
+DTEND:20270125T190000Z
+SUMMARY:MUKS Basket Warszawa - AK Legii Warszawa SJ
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Zesp%C3
+ %B3%C5%82+Szk%C3%B3%C5%82+Nr+115%2C+ul.+Kr%C3%B3la+Maciusia+5%2C+04-526+W
+ arszawa
+Szczegóły: https://wozkosz.pl/mecz/233198/muks-basket-warszawa-
+ ak-legii-warszawa-sj
+LOCATION:Zespół Szkół Nr 115\, ul. Króla Maciusia 5\, 04-526 Warszaw
+ a
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233207@wozkosz
