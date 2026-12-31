@@ -106,11 +106,11 @@ LOCATION:Szkoła Podstawowa Nr 3\, ul. Repkowska 3\, 08-300 Sokołów Pod
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240414@wozkosz
-DTSTAMP:20270116T230000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - Uc
- zniowski Klub Sportowy 4 Ursus
+DTSTAMP:20270117T100000Z
+DTSTART:20270117T100000Z
+DTEND:20270117T113000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - Uczniowski Klub Sportowy
+  4 Ursus
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
  %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
  ski

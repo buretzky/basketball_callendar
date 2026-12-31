@@ -91,11 +91,11 @@ LOCATION:Białołęcki Ośrodek Sportu\, ul. Światowida 56\, 03-185 Wars
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241058@wozkosz
-DTSTAMP:20270115T230000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:(godzina nieustalona) MPKK Sokołów S.A. Sokołów Podlaski - UK
- S Białołęka Warszawa
+DTSTAMP:20270116T100000Z
+DTSTART:20270116T100000Z
+DTEND:20270116T113000Z
+SUMMARY:MPKK Sokołów S.A. Sokołów Podlaski - UKS Białołęka Warszaw
+ a
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Szko%C5
  %82a+Podstawowa+Nr+3%2C+ul.+Repkowska+3%2C+08-300+Soko%C5%82%C3%B3w+Podla
  ski
