@@ -91,11 +91,10 @@ LOCATION:Hala WKRA POMIECHÓWEK\, Kupiecka 10\, 05-180 Pomiechówek
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241174@wozkosz
-DTSTAMP:20270123T230000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:(godzina nieustalona) Warsaw Basketball Select - WKS MOSiR Sochac
- zew
+DTSTAMP:20270124T110000Z
+DTSTART:20270124T110000Z
+DTEND:20270124T123000Z
+SUMMARY:Warsaw Basketball Select - WKS MOSiR Sochaczew
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Gimnazj
  um+nr+95%2C+Lokajskiego+3%2C+05-077+Warszawa
 Szczegóły: https://wozkosz

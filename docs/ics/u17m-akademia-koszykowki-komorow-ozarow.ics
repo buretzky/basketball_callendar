@@ -109,20 +109,6 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233001/pge-znicz-basket-
  pruszkow-akademia-koszykowki-komorow-ozarow
 END:VEVENT
 BEGIN:VEVENT
-UID:mecz-233018@wozkosz
-DTSTAMP:20270102T090000Z
-DTSTART:20270102T090000Z
-DTEND:20270102T103000Z
-SUMMARY:Akademia Koszykówki Komorów - Ożarów - KS Legion Legionowo
-DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
- +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
- ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
-Szczegóły: https://wozkosz
- .pl/mecz/233018/akademia-koszykowki-komorow-ozarow-ks-legion-legionowo
-LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
- haczewska 218\, 05-850 Ożarów Mazowiecki
-END:VEVENT
-BEGIN:VEVENT
 UID:mecz-233019@wozkosz
 DTSTAMP:20270115T173000Z
 DTSTART:20270115T173000Z
@@ -176,6 +162,20 @@ DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
 Szczegóły: https://wozkosz
  .pl/mecz/233030/akademia-koszykowki-komorow-ozarow-carglass-akademia-kosz
  ykowki-hydrotruck-radom
+LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
+ haczewska 218\, 05-850 Ożarów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:mecz-233018@wozkosz
+DTSTAMP:20270216T152000Z
+DTSTART:20270216T152000Z
+DTEND:20270216T165000Z
+SUMMARY:Akademia Koszykówki Komorów - Ożarów - KS Legion Legionowo
+DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Centrum
+ +Widowiskowo-Sportowe+Gminy+O%C5%BCar%C3%B3w+Mazowiecki%2C+ul.+Sochaczews
+ ka+218%2C+05-850+O%C5%BCar%C3%B3w+Mazowiecki
+Szczegóły: https://wozkosz
+ .pl/mecz/233018/akademia-koszykowki-komorow-ozarow-ks-legion-legionowo
 LOCATION:Centrum Widowiskowo-Sportowe Gminy Ożarów Mazowiecki\, ul. Soc
  haczewska 218\, 05-850 Ożarów Mazowiecki
 END:VEVENT

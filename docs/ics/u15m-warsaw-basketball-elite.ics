@@ -133,9 +133,9 @@ LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-234115@wozkosz
-DTSTAMP:20270117T100000Z
-DTSTART:20270117T100000Z
-DTEND:20270117T113000Z
+DTSTAMP:20270117T110000Z
+DTSTART:20270117T110000Z
+DTEND:20270117T123000Z
 SUMMARY:Warsaw Basketball Elite - Wawerriors Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
  CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa

@@ -107,10 +107,10 @@ LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240557@wozkosz
-DTSTAMP:20270122T230000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - MKS Pruszków
+DTSTAMP:20270123T110000Z
+DTSTART:20270123T110000Z
+DTEND:20270123T123000Z
+SUMMARY:Warsaw Basketball Elite - MKS Pruszków
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+im.+
  Tadeusza+Ko%C5%9Bciuszki%2C+ul.+Ko%C5%9Bciuszki+38%2C+05-800+Pruszk%C3%B3
  w
