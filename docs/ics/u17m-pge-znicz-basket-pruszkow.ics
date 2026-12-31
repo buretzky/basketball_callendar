@@ -161,11 +161,10 @@ LOCATION:OSiR Warszawa Bemowo\, ul. Obrońców Tobruku 40\, 01-494 Warsza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-233024@wozkosz
-DTSTAMP:20270116T230000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:(godzina nieustalona) PGE Znicz Basket Pruszków - RKS Skra Warsz
- awa
+DTSTAMP:20270116T133000Z
+DTSTART:20270116T133000Z
+DTEND:20270116T150000Z
+SUMMARY:PGE Znicz Basket Pruszków - RKS Skra Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Zn
  icz%2C+ul.+Bohater%C3%B3w+Warszawy+4%2C+05-800+Pruszk%C3%B3w
 Szczegóły:
