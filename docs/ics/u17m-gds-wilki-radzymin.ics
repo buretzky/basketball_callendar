@@ -77,9 +77,9 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233132/warsaw-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241149@wozkosz
-DTSTAMP:20270110T133000Z
-DTSTART:20270110T133000Z
-DTEND:20270110T150000Z
+DTSTAMP:20270110T110000Z
+DTSTART:20270110T110000Z
+DTEND:20270110T123000Z
 SUMMARY:GDS Wilki Radzymin - Akademia Młodych Dzików Warszawa Orange
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
  ortowa+przy+ROKiS%2C+al.+Jana+Paw%C5%82a+II+20%2C+05-250+Radzymin
