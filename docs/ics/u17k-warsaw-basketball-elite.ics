@@ -79,15 +79,15 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/233652/warsaw-basketball
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-240549@wozkosz
-DTSTAMP:20270109T113000Z
-DTSTART:20270109T113000Z
-DTEND:20270109T130000Z
-SUMMARY:Uczniowski Klub Sportowy 4 Łomża - Warsaw Basketball Elite
+DTSTAMP:20270108T160000Z
+DTSTART:20270108T160000Z
+DTEND:20270108T173000Z
+SUMMARY:Warsaw Basketball Elite - Uczniowski Klub Sportowy 4 Łomża
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=II+LO+%
  C5%81om%C5%BCa%2C+Plac+Tadeusza+Ko%C5%9Bciuszki+3%2C+18-400+%C5%81om%C5%B
  Ca
-Szczegóły: https://wozkosz.pl/mecz/240549/uczniowski-klub-sportowy-4
- -lomza-warsaw-basketball-elite
+Szczegóły: https://wozkosz.pl/mecz/240549/warsaw-basketball-elite-uc
+ zniowski-klub-sportowy-4-lomza
 LOCATION:II LO Łomża\, Plac Tadeusza Kościuszki 3\, 18-400 Łomża
 END:VEVENT
 BEGIN:VEVENT
@@ -124,13 +124,13 @@ UID:mecz-240558@wozkosz
 DTSTAMP:20270219T230000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:(godzina nieustalona) Warsaw Basketball Elite - Uczniowski Klub S
- portowy 4 Łomża
+SUMMARY:(godzina nieustalona) Uczniowski Klub Sportowy 4 Łomża - Warsaw
+  Basketball Elite
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=LO+nr+X
  CIV+im.+gen.+S.+Maczka%2C+ul.+Gwia%C5%BAdzista+35%2C+01-651+Warszawa
 Szcz
- egóły: https://wozkosz.pl/mecz/240558/warsaw-basketball-elite-uczniowsk
- i-klub-sportowy-4-lomza
+ egóły: https://wozkosz.pl/mecz/240558/uczniowski-klub-sportowy-4-lomza-
+ warsaw-basketball-elite
 LOCATION:LO nr XCIV im. gen. S. Maczka\, ul. Gwiaździsta 35\, 01-651 War
  szawa
 END:VEVENT
