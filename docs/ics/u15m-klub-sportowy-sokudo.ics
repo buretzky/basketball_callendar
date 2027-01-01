@@ -125,11 +125,10 @@ LOCATION:Hala LO LXIX\, ul. S. Skarżyńskiego 8\, 02-377 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241336@wozkosz
-DTSTAMP:20270226T230000Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-SUMMARY:(godzina nieustalona) Klub Sportowy SOKUDO - Wawerriors Warszawa 
- II
+DTSTAMP:20270226T180000Z
+DTSTART:20270226T180000Z
+DTEND:20270226T193000Z
+SUMMARY:Klub Sportowy SOKUDO - Wawerriors Warszawa II
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
  ortowa+Zespo%C5%82u+Szk%C3%B3%C5%82+Nr+2%2C+Pu%C5%82askiego+7%2C+05-400+O
  twock
@@ -154,11 +153,10 @@ LOCATION:Hala XXI LO im. Hugo Kołłątaja\, Grójecka 93\, 02-101 Warsza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241340@wozkosz
-DTSTAMP:20270312T230000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:(godzina nieustalona) Klub Sportowy SOKUDO - Akademia Młodych Dz
- ików Warszawa Orange
+DTSTAMP:20270312T180000Z
+DTSTART:20270312T180000Z
+DTEND:20270312T193000Z
+SUMMARY:Klub Sportowy SOKUDO - Akademia Młodych Dzików Warszawa Orange
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
  ortowa+Zespo%C5%82u+Szk%C3%B3%C5%82+Nr+2%2C+Pu%C5%82askiego+7%2C+05-400+O
  twock

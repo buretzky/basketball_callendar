@@ -119,11 +119,10 @@ LOCATION:Hala sportowa SP124\, Bartoszycka 45/47\, 04-761 Warszawa
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241336@wozkosz
-DTSTAMP:20270226T230000Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-SUMMARY:(godzina nieustalona) Klub Sportowy SOKUDO - Wawerriors Warszawa 
- II
+DTSTAMP:20270226T180000Z
+DTSTART:20270226T180000Z
+DTEND:20270226T193000Z
+SUMMARY:Klub Sportowy SOKUDO - Wawerriors Warszawa II
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+Sp
  ortowa+Zespo%C5%82u+Szk%C3%B3%C5%82+Nr+2%2C+Pu%C5%82askiego+7%2C+05-400+O
  twock
