@@ -77,9 +77,9 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/234256/wawerriors-warsza
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241234@wozkosz
-DTSTAMP:20270109T123000Z
-DTSTART:20270109T123000Z
-DTEND:20270109T140000Z
+DTSTAMP:20270109T140000Z
+DTSTART:20270109T140000Z
+DTEND:20270109T153000Z
 SUMMARY:RKS Skra Warszawa - Wisła Płock Basketball
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=XXXIV+L
  iceum+Og%C3%B3lnokszta%C5%82c%C4%85ce+im.+Miguela+de+Cervantesa%2C+Zakrze
