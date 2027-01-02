@@ -104,10 +104,10 @@ DESCRIPTION:Szczegóły: https://wozkosz.pl/mecz/236020/lajkers-kks-polon
 END:VEVENT
 BEGIN:VEVENT
 UID:mecz-241227@wozkosz
-DTSTAMP:20270108T230000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:(godzina nieustalona) Rysie Sochaczew - KKS Polonia Warszawa
+DTSTAMP:20270109T120000Z
+DTSTART:20270109T120000Z
+DTEND:20270109T133000Z
+SUMMARY:Rysie Sochaczew - KKS Polonia Warszawa
 DESCRIPTION:Mapa: https://www.google.com/maps/search/?api=1&query=Hala+MO
  SIR%2C+ul.+Kusoci%C5%84skiego+2%2C+96-500+Sochaczew
 Szczegóły: https://
